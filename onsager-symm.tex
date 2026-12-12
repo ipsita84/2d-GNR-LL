@@ -1,0 +1,170 @@
+\documentclass[aps,prb,onecolumn,nofootinbib,citeautoscript,10pt]{revtex4-2} 
+
+
+\synctex=1 
+
+
+\usepackage{amsmath,amssymb,bm} 
+\usepackage{graphicx,comment}
+
+\usepackage[tight]{subfigure} 
+
+\usepackage[dvipsnames]{xcolor} 
+\usepackage[papersize={8.5in,11in}]{geometry}
+\usepackage[colorlinks=true]{hyperref}
+\hypersetup{
+    bookmarks=true,         % show bookmarks bar?
+    unicode=false,          % non-Latin characters 
+    pdftoolbar=true,        % show Acrobat
+    pdfmenubar=true,        % show Acrobat 
+    pdffitwindow=false,     % window fit to page when opened
+    pdfstartview={FitH},    % fits the width of the page to the window
+    pdfkeywords={keyword1} {key2} {key3}, % list of keywords
+    pdfnewwindow=true,      % links in new window
+    colorlinks=true,       % false: boxed links; true: colored links
+    linkcolor=magenta, %red,          % color of internal links (change box color with linkbordercolor)
+    citecolor=blue,        % color of links to bibliography
+    filecolor=magenta,      % color of file links
+    urlcolor=blue           % color of external links
+} 
+
+\geometry{top=1.5cm, left= 1.5 cm, right= 1.5 cm, bottom= 1.5 cm}        
+
+
+
+%======================
+\usepackage{dcolumn}
+\usepackage{color}
+\usepackage{amssymb,amsmath, makecell}
+\usepackage{tabularx, makecell}
+\usepackage{latexsym}
+\usepackage{colortbl}
+\usepackage{psfrag}
+\usepackage{bbm,bm,array,physics}
+\usepackage{dsfont}
+\usepackage{float, mathrsfs, upgreek}
+
+
+\def \nn{\nonumber \\}
+
+
+\DeclareRobustCommand{\bs}[1]{\bm{#1}}
+
+
+%=======================================================================
+\begin{document}
+\title{Onsager Reciprocity, Hall Response, and Chiral Anomaly}
+
+
+\author{Ipsita Mandal}
+\email{ipsita.mandal@snu.edu.in}
+
+
+
+\affiliation{Department of Physics, Shiv Nadar Institution of Eminence (SNIoE), Gautam Buddha Nagar, Uttar Pradesh 201314, India}
+
+\maketitle
+
+
+
+%========================= BODY OF THE ARTICLE =========================
+
+
+
+\section{Introduction}
+
+The Onsager reciprocity relation for the conductivity tensor is given by
+\begin{align}
+    \sigma_{\mu\nu}(\mathbf B)=\sigma_{\nu\mu}(-\mathbf B),
+\end{align}
+which follows from microscopic time-reversal symmetry, assuming that the underlying Hamiltonian is time-reversal invariant in the absence of an external magnetic field. At zero magnetic field, the conductivity tensor becomes symmetric, $ \sigma_{\mu\nu}(0)=\sigma_{\nu\mu}(0).$ Now, let us apply $\mathbf{E}= E_x\, \hat{\mathbf{x}},
+\quad \mathbf{B}=B_y \, \hat{\mathbf{y}}$. The longitudinal conductivity is an even function of the magnetic field, $ \sigma_{xx}(\mathbf B)=\sigma_{xx}(-\mathbf B).$
+The Onsager reciprocity relation for the conductivity tensor is given by
+\begin{align}
+    \sigma_{\mu\nu}(\mathbf B)=\sigma_{\nu\mu}(-\mathbf B),
+\end{align}
+which follows from microscopic time-reversal symmetry, assuming that the underlying Hamiltonian is time-reversal invariant in the absence of an external magnetic field. At zero magnetic field, the conductivity tensor becomes symmetric, $ \sigma_{\mu\nu}(0)=\sigma_{\nu\mu}(0).$ Now, let us apply $\mathbf{E}= E_x\, \hat{\mathbf{x}},
+\quad \mathbf{B}=B_y \, \hat{\mathbf{y}}$. The longitudinal conductivity is an even function of the magnetic field, $ \sigma_{xx}(\mathbf B)=\sigma_{xx}(-\mathbf B).$
+
+The classical Hall effect originates from the Lorentz force and gives rise to a current (or, equivalently, a voltage) transverse to both the applied electric and magnetic fields, with $\mathbf{J}_{\mathrm{H}}\propto\mathbf{E}\times\mathbf{B}$. Thus, the Hall voltage develops transverse to the applied electric field. 
+For this ordinary Hall conductivity, the Onsager relation gives
+$ \sigma_{zx}^{\mathrm{LF}}(\mathbf B)= \sigma_{xz}^{\mathrm{LF}}(-\mathbf B)$.
+Since the Lorentz-force Hall conductivity is antisymmetric, $\sigma_{xz}^{\mathrm{LF}}(\mathbf B) =
+-\sigma_{zx}^{\mathrm{LF}}(\mathbf B),$ then the above relations imply
+\begin{align}
+    \sigma_{zx}^{\mathrm{LF}}(\mathbf B)=-\,\sigma_{zx}^{\mathrm{LF}}(-\mathbf B),
+\end{align}
+demonstrating that the ordinary Hall conductivity is an odd function of the magnetic field. 
+
+
+\section{3d topological semimetals}
+
+The above discussion of the Hall response pertains to the ordinary Hall effect and should not be confused with the planar Hall effect (PHE) observed in topological semimetals. Consider a planar Hall measurement in which $\mathbf{E}$ is applied along the $x$-direction, while the magnetic field lies in the $xy$-plane at an angle $\theta$, $\mathbf{B}=B(\cos\theta,\sin\theta,0)$. Because the conductivity becomes anisotropic, the current and electric field are no longer exactly collinear. As a result, an in-plane transverse voltage develops ($E_y\neq0$), even though the magnetic field has no component perpendicular to the sample plane. This transverse voltage is called the PHE.
+%%%%%%%%%%%%%%%%
+Except for $\theta=0$, the magnetic field does possess a component perpendicular to the electric field. Nevertheless, the PHE signal does not originate from the conventional Lorentz-force Hall response associated with this perpendicular component. Instead, it arises from anisotropy in the longitudinal conductivity (or resistivity), which in topological semimetals is sourced by the Berry curvature. Accordingly, the in-plane conductivity measured in a PHE experiment generally contains both planar-Hall and Lorentz-force-operator (LFO) induced contributions: $\sigma_{xx}^{\mathrm{meas}} = \sigma_{xx}^{\mathrm{PHE}}+\sigma_{xx}^{\mathrm{FL}} $ and  $\sigma_{xy}^{\mathrm{meas}} = \sigma_{xy}^{\mathrm{PHE}}+\sigma_{xy}^{\mathrm{LF}}.$
+The PHE contribution is even under magnetic-field reversal,
+$\sigma_{xy}^{\mathrm{PHE}}( \mathbf B) = \sigma_{xy}^{\mathrm{PHE}}(-\mathbf B),$
+whereas the LFO-induced contribution is odd, $ \sigma_{xy}^{\mathrm{LF}}(\mathbf B)
+= -\, \sigma_{xy}^{\mathrm{LF}}(-\mathbf B).$
+Experimentally, these contributions could be separated by symmetrising and antisymmetrising the measured in-plane transverse signal with respect to magnetic-field reversal.
+
+There is also the chiral anomaly does not generate a Hall current. Instead, it enhances the longitudinal current, i.e., the component of the current parallel to the applied electric field. This enhancement is maximal when $\mathbf{E}\parallel\mathbf{B}$, since the anomaly is proportional to $\mathbf{E}\cdot\mathbf{B}$. Consequently, the conductivity that increases is the longitudinal conductivity (for example, $\sigma_{zz}$ when both fields are applied along the $z$-direction), giving rise to negative longitudinal magnetoresistance.
+The microscopic origin of the chiral anomaly can be understood as follows. When an electric field and a magnetic field are applied such that $\mathbf{E}\cdot\mathbf{B}\neq0$, the magnetic field quantises the electronic spectrum into Landau levels. The anomaly is most pronounced in the longitudinal configuration, $
+\mathbf{E}= E_x\, \hat{\mathbf{x}},
+\quad \mathbf{B}=B_x \, \hat{\mathbf{x}},$ for which $\mathbf{E}\parallel\mathbf{B}$. A unique feature of Weyl semimetals is that the zeroth Landau level is \emph{chiral}. Its energy varies linearly with the momentum $k_z$ along the magnetic field according to
+\[E_0(k_x)=\chi\, v_F \, k_x,\]
+where $\chi=\pm1$ denotes the chirality of the Weyl node. Consequently, the slope of the zeroth Landau level is positive at one Weyl node and negative at the other, implying that the corresponding states propagate in opposite directions along the magnetic-field direction. When an electric field is applied parallel to the magnetic field, electrons are continuously pumped from one Weyl node to the other, due to a nonequilibrium imbalance of their chemical potentials --- this maintains an imbalance between the populations of opposite chiralities. Although the total electric charge remains conserved, the numbers of left- and right-handed Weyl fermions are no longer separately conserved in the presence of parallel electric and magnetic fields. The transport consequence of this charge pumping is an enhancement of the longitudinal conductivity. In the above geometry, the conductivity component that increases is $\sigma_{xx}$, rather than the transverse Hall conductivity $\sigma_{yz}^{\mathrm LF}$. Thus, unlike the ordinary Hall effect, which produces a transverse current, the chiral anomaly enhances the current flowing parallel to both the applied electric and magnetic fields. In the semiclassical regime, where many Landau levels are occupied, Berry curvature modifies the semiclassical equations of motion by introducing anomalous velocity terms. Solving these equations yields
+\begin{align}
+\Delta\sigma_{xx}\propto B^2  \quad\Rightarrow\quad
+    \sigma_{xx}(B)=\sigma_{xx}(0)+\Delta\sigma_{xx}.
+\end{align}
+Consequently, $ \rho_{xx}(B)<\rho_{xx}(0),$
+giving rise to the characteristic negative longitudinal magnetoresistance.
+%%%%%%%%%%%
+
+Thus, although both the PHE and the chiral anomaly are closely related manifestations of anisotropic magnetotransport in topological semimetals, they represent distinct physical phenomena. The chiral anomaly manifests as an enhancement of the longitudinal conductivity when $\mathbf{E}\parallel\mathbf{B}$, whereas the PHE appears as an in-plane transverse voltage arising from the anisotropy of the conductivity tensor. Neither should be confused with the ordinary Hall effect, which is a Lorentz-force-induced transverse response described by an antisymmetric Hall conductivity.
+
+\section{Comments regarding validity}
+
+The chiral anomaly relevant to negative longitudinal magnetoresistance is intrinsically three-dimensional because isolated Weyl nodes, which act as monopoles of Berry curvature in the momentum space, can exist only in 3d. In two-dimensional Dirac systems such as graphene, Berry curvature can be finite in gapped phases, but isolated Berry-curvature monopoles and the associated chiral zeroth Landau level of a Weyl semimetal are absent. Consequently, the three-dimensional Adler--Bell--Jackiw anomaly associated with Weyl nodes, chiral charge pumping between opposite Weyl nodes, and negative longitudinal magnetoresistance does not occur in 2d condensed-matter Dirac systems.
+
+Finally, the qualifying phrase ``at weak magnetic fields'' refers to the semiclassical regime in which many Landau levels contribute to transport. As the field strength increases toward the quantum limit, where the transport becomes dominated by the lowest Landau levels and eventually by the chiral zeroth Landau level, the semiclassical description breaks down. The transport is governed by the full quantum Landau-level spectrum. In other words, In the weak-field regime, the Landau-level spacing is small compared with the Fermi energy, and many Landau levels are occupied. The sum over discrete Landau-level contributions to the density of states can then be replaced by an integral, recovering the zero-field Weyl density of states. As the field increases and the number of occupied Landau levels decreases, the semiclassical description fails and the DOS evolves into the quantum Landau-level form, eventually becoming dominated by the chiral zeroth Landau level.
+
+\section{Weak-field versus Landau-level DOS}
+
+For a Weyl node in a magnetic field $B\hat z$, the Landau-level spectrum is
+\[E_{n,\pm}(k_z)=\pm v_F\sqrt{k_z^2+\frac{2n}{l_B^2}},
+\qquad E_0(k_z)=\chi v_F k_z,
+\] with magnetic length $l_B=\sqrt{1/(eB)}$.
+The DOS per unit volume is
+\[D(E)=\frac{1}{2\pi l_B^2}
+\sum_n
+\int\frac{dk_z}{2\pi}
+\,\delta\!\bigl(E-E_n(k_z)\bigr),\]
+where $1/(2\pi l_B^2)=eB/(2\pi)$ is the Landau degeneracy.
+Performing the $k_z$ integral yields
+\[D_{\rm LL}(E)=
+\frac{eB}{2\pi^2 v_F}
+\left[1+2\sum_{n=1}^{n_{\max}}
+\frac{|E|}
+{\sqrt{E^2-2n v_F^2/l_B^2}}\right],\] with $n_{\max}=E^2l_B^2/(2v_F^2)$. The first term arises from the chiral $n=0$ Landau level.
+
+In the weak-field limit $B\to0$, one has $l_B\to\infty$ and therefore $n_{\max}\gg1$. Many Landau levels are occupied, so the discrete sum can be approximated by an integral,
+$2\sum_n \;\rightarrow\; 2\int dn .$
+Using $n=\frac{l_B^2}{2}\left(E^2/v_F^2-k_z^2\right)$, one obtains
+\[D_{\rm LL}(E)
+\;\xrightarrow[B\to0]{}\;
+\frac{E^2}{2\pi^2\,v_F^3},\] which is exactly the zero-field Weyl DOS, $D_0(E)=\frac{E^2}{2\pi^2\,v_F^3}.$
+Thus the Landau-level description continuously approaches the semiclassical continuum result:
+\[B\to 0
+\quad\Longrightarrow\quad
+\text{many LLs}
+\quad\Longrightarrow\quad
+D_{\rm LL}(E)\to D_0(E).\]
+The crossover occurs when
+\[n_{\max}=\frac{E_F^2}{2e  v_F^2 B}
+\gg 1,\]
+or equivalently when $ \omega_c\ll E_F$.
+
+
+\end{document}

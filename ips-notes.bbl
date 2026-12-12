@@ -1,0 +1,277 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{21}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Kubo}(1957)}]{kubo1957}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Kubo}},\ }\bibfield  {title} {\bibinfo {title} {Statistical-mechanical
+  theory of irreversible processes. i. general theory and simple applications
+  to magnetic and conduction problems},\ }\href
+  {https://doi.org/10.1143/JPSJ.12.570} {\bibfield  {journal} {\bibinfo
+  {journal} {Journal of the Physical Society of Japan}\ }\textbf {\bibinfo
+  {volume} {12}},\ \bibinfo {pages} {570} (\bibinfo {year} {1957})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Greenwood}(1958)}]{greenwood}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~A.}\ \bibnamefont
+  {Greenwood}},\ }\bibfield  {title} {\bibinfo {title} {The {B}oltzmann
+  equation in the theory of electrical conduction in metals},\ }\href
+  {https://doi.org/10.1088/0370-1328/71/4/306} {\bibfield  {journal} {\bibinfo
+  {journal} {Proceedings of the Physical Society}\ }\textbf {\bibinfo {volume}
+  {71}},\ \bibinfo {pages} {585} (\bibinfo {year} {1958})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Ashcroft}\ and\ \citenamefont
+  {Mermin}(2011)}]{mermin}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.~W.}\ \bibnamefont
+  {Ashcroft}}\ and\ \bibinfo {author} {\bibfnamefont {N.~D.}\ \bibnamefont
+  {Mermin}},\ }\href@noop {} {\emph {\bibinfo {title} {Solid State Physics}}},\
+  \bibinfo {edition} {reprint}\ ed.\ (\bibinfo  {publisher} {Cengage
+  Learning},\ \bibinfo {year} {2011})\ \bibinfo {note} {original publication:
+  1976, Holt, Rinehart and Winston}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bastin}\ \emph {et~al.}(1971)\citenamefont {Bastin},
+  \citenamefont {Lewiner}, \citenamefont {Betbeder-Matibet},\ and\
+  \citenamefont {Nozi{\`e}res}}]{bastin1971}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Bastin}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Lewiner}},
+  \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont {Betbeder-Matibet}},\ and\
+  \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Nozi{\`e}res}},\
+  }\bibfield  {title} {\bibinfo {title} {Quantum oscillations of the {H}all
+  effect of a fermion gas with random impurity scattering},\ }\href
+  {https://doi.org/10.1016/S0022-3697(71)80147-6} {\bibfield  {journal}
+  {\bibinfo  {journal} {Journal of Physics and Chemistry of Solids}\ }\textbf
+  {\bibinfo {volume} {32}},\ \bibinfo {pages} {1811} (\bibinfo {year}
+  {1971})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bonbien}\ and\ \citenamefont
+  {Manchon}(2020)}]{bonbien_manchon}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Bonbien}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Manchon}},\ }\bibfield  {title} {\bibinfo {title} {A symmetrized
+  decomposition of the {K}ubo--{B}astin formula},\ }\href
+  {https://doi.org/10.1103/PhysRevB.102.085113} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {102}},\ \bibinfo
+  {pages} {085113} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Smr\v{c}ka}\ and\ \citenamefont
+  {St\v{r}eda}(1977)}]{smrcka}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Smr\v{c}ka}}\ and\ \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {St\v{r}eda}},\ }\bibfield  {title} {\bibinfo {title} {Transport coefficients
+  in strong magnetic fields},\ }\href
+  {https://doi.org/10.1088/0022-3719/10/12/021} {\bibfield  {journal} {\bibinfo
+   {journal} {J. Phys. C: Solid State Phys.}\ }\textbf {\bibinfo {volume}
+  {10}},\ \bibinfo {pages} {2153} (\bibinfo {year} {1977})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Bruus}\ and\ \citenamefont
+  {Flensberg}(2016)}]{bruus}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Bruus}}\ and\ \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Flensberg}},\ }\href@noop {} {\emph {\bibinfo {title} {Many-Body Quantum
+  Theory in Condensed Matter Physics}}},\ \bibinfo {edition} {2nd}\ ed.\
+  (\bibinfo  {publisher} {Oxford University Press},\ \bibinfo {address}
+  {Oxford},\ \bibinfo {year} {2016})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rammer}(2007)}]{rammer}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Rammer}},\ }\href {https://doi.org/10.1017/CBO9780511619496} {\emph
+  {\bibinfo {title} {Quantum Field Theory of Non-equilibrium States}}}\
+  (\bibinfo  {publisher} {Cambridge University Press},\ \bibinfo {address}
+  {Cambridge},\ \bibinfo {year} {2007})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mahan}(2000)}]{mahan}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.~D.}\ \bibnamefont
+  {Mahan}},\ }\href@noop {} {\emph {\bibinfo {title} {Many-Particle
+  Physics}}},\ \bibinfo {edition} {3rd}\ ed.\ (\bibinfo  {publisher}
+  {Springer},\ \bibinfo {address} {New York},\ \bibinfo {year}
+  {2000})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Shon}\ and\ \citenamefont {Ando}(1998)}]{ando-scba}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.~H.}\ \bibnamefont
+  {Shon}}\ and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Ando}},\
+  }\bibfield  {title} {\bibinfo {title} {Quantum transport in two-dimensional
+  graphite system},\ }\href {https://doi.org/10.1143/JPSJ.67.2421} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Phys. Soc. Jpn.}\ }\textbf {\bibinfo
+  {volume} {67}},\ \bibinfo {pages} {2421} (\bibinfo {year}
+  {1998})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Morpurgo}\ \emph {et~al.}(2025)\citenamefont
+  {Morpurgo}, \citenamefont {Berthod},\ and\ \citenamefont
+  {Giamarchi}}]{giamarchi-scba}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Morpurgo}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Berthod}},\
+  and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Giamarchi}},\
+  }\bibfield  {title} {\bibinfo {title} {{Universal low-density power laws of
+  the dc conductivity and Hall constant in the self-consistent Born
+  approximation}},\ }\href {https://doi.org/10.1103/nzrk-yfqk} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Res.}\ }\textbf {\bibinfo {volume}
+  {7}},\ \bibinfo {pages} {033038} (\bibinfo {year} {2025})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Barati}\ \emph {et~al.}(2025)\citenamefont {Barati},
+  \citenamefont {Rahimpoor},\ and\ \citenamefont
+  {Abedinpour}}]{barati-nlsm-qhe}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Barati}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Rahimpoor}},\
+  and\ \bibinfo {author} {\bibfnamefont {S.~H.}\ \bibnamefont {Abedinpour}},\
+  }\bibfield  {title} {\bibinfo {title} {Quantum {H}all effect and optical
+  magnetoconductivity of two-dimensional topological nodal-line semimetals},\
+  }\href {https://doi.org/10.1103/PhysRevB.111.075125} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {111}},\
+  \bibinfo {pages} {075125} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Qiang}\ \emph {et~al.}(2025)\citenamefont {Qiang},
+  \citenamefont {Xu}, \citenamefont {Tong}, \citenamefont {Li}, \citenamefont
+  {Gao}, \citenamefont {Zhao},\ and\ \citenamefont {Lu}}]{dirac-qtm}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {X.-B.}\ \bibnamefont
+  {Qiang}}, \bibinfo {author} {\bibfnamefont {H.-Y.}\ \bibnamefont {Xu}},
+  \bibinfo {author} {\bibfnamefont {R.-J.}\ \bibnamefont {Tong}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Li}}, \bibinfo {author}
+  {\bibfnamefont {Z.-X.}\ \bibnamefont {Gao}}, \bibinfo {author} {\bibfnamefont
+  {P.-L.}\ \bibnamefont {Zhao}},\ and\ \bibinfo {author} {\bibfnamefont
+  {H.-Z.}\ \bibnamefont {Lu}},\ }\bibfield  {title} {\bibinfo {title} {Linear
+  magnetoresistance of two-dimensional massless {D}irac fermions in the quantum
+  limit},\ }\href {https://doi.org/10.1103/71gt-mjjf} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {112}},\
+  \bibinfo {pages} {224208} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Thouless}\ \emph {et~al.}(1982)\citenamefont
+  {Thouless}, \citenamefont {Kohmoto}, \citenamefont {Nightingale},\ and\
+  \citenamefont {den Nijs}}]{tknn_iqh}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~J.}\ \bibnamefont
+  {Thouless}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Kohmoto}},
+  \bibinfo {author} {\bibfnamefont {M.~P.}\ \bibnamefont {Nightingale}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {den Nijs}},\ }\bibfield
+  {title} {\bibinfo {title} {Quantized {H}allconductance in a two-dimensional
+  periodic potential},\ }\href {https://doi.org/10.1103/PhysRevLett.49.405}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf
+  {\bibinfo {volume} {49}},\ \bibinfo {pages} {405} (\bibinfo {year}
+  {1982})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Nagaosa}\ \emph {et~al.}(2010)\citenamefont
+  {Nagaosa}, \citenamefont {Sinova}, \citenamefont {Onoda}, \citenamefont
+  {MacDonald},\ and\ \citenamefont {Ong}}]{nagaosa2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Nagaosa}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Sinova}},
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Onoda}}, \bibinfo
+  {author} {\bibfnamefont {A.~H.}\ \bibnamefont {MacDonald}},\ and\ \bibinfo
+  {author} {\bibfnamefont {N.~P.}\ \bibnamefont {Ong}},\ }\bibfield  {title}
+  {\bibinfo {title} {Anomalous {H}all effect},\ }\href
+  {https://doi.org/10.1103/RevModPhys.82.1539} {\bibfield  {journal} {\bibinfo
+  {journal} {Rev. Mod. Phys.}\ }\textbf {\bibinfo {volume} {82}},\ \bibinfo
+  {pages} {1539} (\bibinfo {year} {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gusynin}\ and\ \citenamefont
+  {Sharapov}(2005)}]{Gusynin2005PRL}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.~P.}\ \bibnamefont
+  {Gusynin}}\ and\ \bibinfo {author} {\bibfnamefont {S.~G.}\ \bibnamefont
+  {Sharapov}},\ }\bibfield  {title} {\bibinfo {title} {Unconventional integer
+  quantum {H}all effect in graphene},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.95.146801} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {95}},\
+  \bibinfo {pages} {146801} (\bibinfo {year} {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zheng}\ and\ \citenamefont
+  {Ando}(2002)}]{Zheng2002PRB}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Zheng}}\ and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Ando}},\
+  }\bibfield  {title} {\bibinfo {title} {{Hall conductivity of a
+  two-dimensional graphite system}},\ }\href
+  {https://doi.org/10.1103/PhysRevB.65.245420} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {65}},\ \bibinfo
+  {pages} {245420} (\bibinfo {year} {2002})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Fuchs}\ \emph {et~al.}(2010)\citenamefont {Fuchs},
+  \citenamefont {Pi{\'e}chon}, \citenamefont {Goerbig},\ and\ \citenamefont
+  {Montambaux}}]{fuchs-bc-graphene}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~N.}\ \bibnamefont
+  {Fuchs}}, \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont {Pi{\'e}chon}},
+  \bibinfo {author} {\bibfnamefont {M.~O.}\ \bibnamefont {Goerbig}},\ and\
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Montambaux}},\ }\bibfield
+   {title} {\bibinfo {title} {{Topological Berry phase and semiclassical
+  quantization of cyclotron orbits for two dimensional electrons in coupled
+  band models}},\ }\href {https://doi.org/10.1140/epjb/e2010-00259-2}
+  {\bibfield  {journal} {\bibinfo  {journal} {Eur. Phys. J. Plus}\ }\textbf
+  {\bibinfo {volume} {77}},\ \bibinfo {pages} {351} (\bibinfo {year}
+  {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Chen}\ and\ \citenamefont
+  {Zhu}(2022)}]{disordered-Dirac-visco}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.}~\bibnamefont
+  {Chen}}\ and\ \bibinfo {author} {\bibfnamefont {W.}~\bibnamefont {Zhu}},\
+  }\bibfield  {title} {\bibinfo {title} {Viscosity of disordered {D}irac
+  electrons},\ }\href {https://doi.org/10.1103/PhysRevB.106.014205} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume}
+  {106}},\ \bibinfo {pages} {014205} (\bibinfo {year} {2022})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Gradshteyn}\ and\ \citenamefont
+  {Ryzhik}(2015)}]{gradshteyn}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.~S.}\ \bibnamefont
+  {Gradshteyn}}\ and\ \bibinfo {author} {\bibfnamefont {I.~M.}\ \bibnamefont
+  {Ryzhik}},\ }\href {https://doi.org/10.1016/B978-0-12-384933-5.00001-1}
+  {\emph {\bibinfo {title} {Table of Integrals, Series, and Products}}},\
+  \bibinfo {edition} {8th}\ ed.\ (\bibinfo  {publisher} {Academic Press},\
+  \bibinfo {year} {2015})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Girvin}\ and\ \citenamefont
+  {Jach}(1984)}]{girvin-jach}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~M.}\ \bibnamefont
+  {Girvin}}\ and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Jach}},\
+  }\bibfield  {title} {\bibinfo {title} {{Formalism for the quantum Hall
+  effect: Hilbert space of analytic functions}},\ }\href
+  {https://doi.org/10.1103/PhysRevB.29.5617} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {29}},\ \bibinfo
+  {pages} {5617} (\bibinfo {year} {1984})}\BibitemShut {NoStop}%
+\end{thebibliography}%

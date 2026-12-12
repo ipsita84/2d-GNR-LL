@@ -1,0 +1,190 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[      6035,        182]
+NotebookOptionsPosition[      5016,        156]
+NotebookOutlinePosition[      5419,        172]
+CellTagsIndexPosition[      5376,        169]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"Exp", "[", 
+     RowBox[{"-", 
+      RowBox[{"x", "^", "2"}]}], "]"}], 
+    RowBox[{"HermiteH", "[", 
+     RowBox[{"n", ",", "x"}], "]"}], " ", 
+    RowBox[{"HermiteH", "[", 
+     RowBox[{"n", ",", "x"}], "]"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", 
+     RowBox[{"-", "\[Infinity]"}], ",", "\[Infinity]"}], "}"}]}], 
+  "]"}]], "Input",
+ CellChangeTimes->{{3.985957181393717*^9, 3.985957194304941*^9}, {
+  3.985957245478759*^9, 3.985957276274949*^9}},
+ CellLabel->"In[4]:=",ExpressionUUID->"d8c80014-62a1-4780-8332-fd78d4b33ee4"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Integrate", "idiv", 
+   "\"Integral of \\!\\(\\*RowBox[{SuperscriptBox[\\\"\[ExponentialE]\\\", \
+RowBox[{\\\"-\\\", SuperscriptBox[\\\"x\\\", \\\"2\\\"]}]], \\\" \\\", \
+SuperscriptBox[RowBox[{\\\"HermiteH\\\", \\\"[\\\", RowBox[{\\\"n\\\", \
+\\\",\\\", \\\"x\\\"}], \\\"]\\\"}], \\\"2\\\"]}]\\) does not converge on \\!\
+\\(\\*RowBox[{\\\"{\\\", RowBox[{RowBox[{\\\"-\\\", \\\"\[Infinity]\\\"}], \\\
+\",\\\", \\\"\[Infinity]\\\"}], \\\"}\\\"}]\\).\"", 2, 4, 1, 
+   33403532950676230216, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9859572859402437`*^9},
+ CellLabel->
+  "During evaluation of \
+In[4]:=",ExpressionUUID->"8a316976-d535-41eb-b937-3cc946756682"],
+
+Cell[BoxData[
+ RowBox[{
+  SubsuperscriptBox["\[Integral]", 
+   RowBox[{"-", "\[Infinity]"}], "\[Infinity]"], 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["\[ExponentialE]", 
+     RowBox[{"-", 
+      SuperscriptBox["x", "2"]}]], " ", 
+    SuperscriptBox[
+     RowBox[{"HermiteH", "[", 
+      RowBox[{"n", ",", "x"}], "]"}], "2"]}], 
+   RowBox[{"\[DifferentialD]", "x"}]}]}]], "Output",
+ CellChangeTimes->{
+  3.985957195530657*^9, {3.985957253492607*^9, 3.985957286044119*^9}},
+ CellLabel->"Out[4]=",ExpressionUUID->"89547593-f0b5-437f-98da-5a8c9ad67785"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"\[Psi]", "[", 
+    RowBox[{"n_", ",", "x_"}], "]"}], ":=", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"HermiteH", "[", 
+       RowBox[{"n", ",", "x"}], "]"}], " ", 
+      RowBox[{"E", "^", 
+       RowBox[{"(", 
+        RowBox[{"-", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"x", "^", "2"}], "/", "2"}], ")"}]}], ")"}]}]}], ")"}], "/", 
+    RowBox[{"Sqrt", "[", 
+     RowBox[{
+      RowBox[{"2", "^", "n"}], " ", 
+      RowBox[{"n", "!"}], " ", 
+      RowBox[{"Sqrt", "[", "\[Pi]", "]"}]}], "]"}]}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  SubsuperscriptBox["\[Integral]", 
+   RowBox[{"-", "\[Infinity]"}], "\[Infinity]"], 
+  RowBox[{
+   SuperscriptBox["x", "2"], " ", 
+   SuperscriptBox[
+    RowBox[{"Abs", "[", 
+     RowBox[{"\[Psi]", "[", 
+      RowBox[{"10", ",", "x"}], "]"}], "]"}], "2"], 
+   RowBox[{"\[DifferentialD]", "x"}]}]}]}], "Input",
+ CellChangeTimes->{{3.9859573413169003`*^9, 3.985957381705179*^9}},
+ CellLabel->"In[7]:=",ExpressionUUID->"5953a24c-0349-4913-9d68-9ba4680b8ffb"],
+
+Cell[BoxData[
+ FractionBox["21", "2"]], "Output",
+ CellChangeTimes->{3.985957383646646*^9},
+ CellLabel->"Out[8]=",ExpressionUUID->"0c780aa7-47bb-4cbd-993c-5dabcbfe9498"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  SubsuperscriptBox["\[Integral]", 
+   RowBox[{"-", "\[Infinity]"}], "\[Infinity]"], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"\[Psi]", "[", 
+      RowBox[{"1", ",", "x"}], "]"}], ")"}], "^", "2"}], "  ", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"\[Psi]", "[", 
+      RowBox[{"2", ",", "x"}], "]"}], ")"}], "^", "2"}], " ", 
+   RowBox[{"\[DifferentialD]", "x"}]}]}]], "Input",
+ CellChangeTimes->{{3.985957405043791*^9, 3.985957430134934*^9}, {
+  3.985996763029457*^9, 3.985996803829895*^9}},
+ CellLabel->"In[2]:=",ExpressionUUID->"cb9675c1-fddc-4aa8-8e8f-ad875f401087"],
+
+Cell[BoxData[
+ RowBox[{
+  SubsuperscriptBox["\[Integral]", 
+   RowBox[{"-", "\[Infinity]"}], "\[Infinity]"], 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox[
+     RowBox[{"\[Psi]", "[", 
+      RowBox[{"1", ",", "x"}], "]"}], "2"], " ", 
+    SuperscriptBox[
+     RowBox[{"\[Psi]", "[", 
+      RowBox[{"2", ",", "x"}], "]"}], "2"]}], 
+   RowBox[{"\[DifferentialD]", "x"}]}]}]], "Output",
+ CellChangeTimes->{{3.98595742691336*^9, 3.9859574337638397`*^9}, {
+  3.985996778179442*^9, 3.985996804309524*^9}},
+ CellLabel->"Out[2]=",ExpressionUUID->"cd099d42-2132-49b1-8cec-fe284b0f2137"]
+}, Open  ]]
+},
+WindowSize->{1051.5, 755.25},
+WindowMargins->{{-2.25, Automatic}, {Automatic, -22.5}},
+FrontEndVersion->"14.2 for Linux x86 (64-bit) (March 16, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"d891c4aa-d746-44d7-bcf9-3825dd75538e"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 616, 17, 30, "Input",ExpressionUUID->"d8c80014-62a1-4780-8332-fd78d4b33ee4"],
+Cell[1199, 41, 732, 15, 28, "Message",ExpressionUUID->"8a316976-d535-41eb-b937-3cc946756682"],
+Cell[1934, 58, 551, 15, 55, "Output",ExpressionUUID->"89547593-f0b5-437f-98da-5a8c9ad67785"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2522, 78, 1082, 32, 68, "Input",ExpressionUUID->"5953a24c-0349-4913-9d68-9ba4680b8ffb"],
+Cell[3607, 112, 169, 3, 60, "Output",ExpressionUUID->"0c780aa7-47bb-4cbd-993c-5dabcbfe9498"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3813, 120, 610, 16, 41, "Input",ExpressionUUID->"cb9675c1-fddc-4aa8-8e8f-ad875f401087"],
+Cell[4426, 138, 574, 15, 48, "Output",ExpressionUUID->"cd099d42-2132-49b1-8cec-fe284b0f2137"]
+}, Open  ]]
+}
+]
+*)
+
