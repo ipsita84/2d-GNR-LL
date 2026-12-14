@@ -52,6 +52,8 @@
 
 
 %=======================================================================
+% To remove the colour, change the definition just before \begin{document} to \newcommand{\corr}[1]{#1}
+\newcommand{\corr}[1]{\textcolor{red}{#1}}
 \begin{document}
 \title{Magnetoconductivity of two-dimensional Dirac cones and gapped nodal rings under impurity potentials in the ultraquantum limit}
 
@@ -123,7 +125,7 @@ We take the field $\boldsymbol B = B\,\hat{\boldsymbol z}$ perpendicular to the 
 a = \frac{1}{\sqrt 2}\,(\xi + \partial_\xi) \,, \quad
 a^\dagger = \frac{1}{\sqrt 2}\,(\xi - \partial_\xi) \,, \quad
 [a,a^\dagger] = 1 \,, \quad
-a^\dagger a\,\phi_n(y) = n\,\phi_n(y)\,,
+a^\dagger a\,\phi_n(y\corr{-\ell_B^2\,k_x}) = n\,\phi_n(y\corr{-\ell_B^2\,k_x})\,,
 \end{align}
 where
 \begin{align}
@@ -133,17 +135,17 @@ where
 \end{align}
 is the harmonic-oscillator wavefunction, written in terms of the Hermite polynomial $H_n$ and normalised as $\int dy \, \{\phi_n(y)\}^2 = 1$. Both Hamiltonians depend on $\boldsymbol k$ only through the combinations $k_x + e\,A_x \pm i\,k_y$, which become proportional to $a^\dagger$ and $a$, respectively. Each Bloch Hamiltonian thus turns into a $2\times2$ matrix in $(a,a^\dagger)$ within a fixed $k_x$ sector, whose diagonalisation yields the LLs.
 
-For the Dirac cone, this substitution gives $H_{\rm D} \to \omega_B\,(a^\dagger\,\sigma_- + a\,\sigma_+)$, with $\sigma_\pm = (\sigma_x \pm i\,\sigma_y)/2$ and $\omega_B = v_F\,\sqrt{2\,e\,B}$. The LL energies are $E_{n,s} = s\,\omega_B\,\sqrt{n}$, with $n\in\mathbb{Z}^+$ and $s = \pm$, and the eigenspinors are
+For the Dirac cone, this substitution gives $H_{\rm D} \to \corr{-\,}\omega_B\,(a^\dagger\,\sigma_- + a\,\sigma_+)$, with $\sigma_\pm = (\sigma_x \pm i\,\sigma_y)/2$ and $\omega_B = v_F\,\sqrt{2\,e\,B}$. The LL energies are $E_{n,s} = s\,\omega_B\,\sqrt{n}$, with $n\in\mathbb{Z}^+$ and $s = \pm$, and the eigenspinors are
 \begin{align}
 \label{eq:dirac-eigenspinor}
 |k_x,n,s\rangle = \frac{e^{i\,k_x\,x}}{\sqrt{L_x}}\,
 \frac{1}{\sqrt{2}}
-\begin{bmatrix} \phi_{n-1}(y) \\ s\,\phi_n(y) \end{bmatrix} .
+\begin{bmatrix} \phi_{n-1}(y\corr{-\ell_B^2\,k_x}) \\ \corr{-\,}s\,\phi_n(y\corr{-\ell_B^2\,k_x}) \end{bmatrix} .
 \end{align}
 The anomalous zeroth LL carries no $s$ label, has $E_0=0$, and is given by
 \begin{align}
 \label{eq:dirac-eigenspinor-LLL}
-|k_x,0\rangle = \frac{e^{i\,k_x\,x}}{\sqrt{L_x}}\,(0,\,\phi_0(y))^{\rm T}\,.
+|k_x,0\rangle = \frac{e^{i\,k_x\,x}}{\sqrt{L_x}}\,(0,\,\phi_0(y\corr{-\ell_B^2\,k_x}))^{\rm T}\,.
 \end{align}
 
 For the GNR, the same substitution replaces $k^2/(2\,m^*)$ by $\varepsilon_n \equiv \varepsilon_c\,(n+\tfrac12)$, where $\varepsilon_c = e\,B/m^*$ is the cyclotron energy. Within each $n$-sector, $H_{\rm GNR} \to a_n\,\sigma_x + \Delta\,\sigma_z$, with $a_n\equiv\varepsilon_n-\varepsilon_r$ and $\varepsilon_r = k_0^2/(2\,m^*)$. The LL energies are $E_{n,s} = s\,E_n$, with
@@ -158,7 +160,7 @@ and the eigenspinors are
 \label{eq:gnr-eigenspinor}
 |k_x,n,s\rangle = \frac{e^{i\,k_x\,x}}{\sqrt{L_x}} \,\frac{1}{\sqrt 2}
 \begin{bmatrix}
-A_n^{s+} \\ s\,\mathrm{sgn}(\sin\theta_n)\,A_n^{s-} \end{bmatrix} \phi_n(y) \,,
+A_n^{s+} \\ s\,\mathrm{sgn}(\sin\theta_n)\,A_n^{s-} \end{bmatrix} \phi_n(y\corr{-\ell_B^2\,k_x}) \,,
 \quad A_n^{s\pm} = \sqrt{1\pm s\cos\theta_n } \,.
 \end{align}
 Here, $\theta_n = \arctan(a_n/\Delta)$ is the mixing angle, satisfying $\cos\theta_n = \Delta/E_n$ and $\sin\theta_n = a_n/E_n$. Unlike the Dirac spinor, both components of the GNR spinor carry the same orbital $\phi_n$.
@@ -237,7 +239,7 @@ We evaluate the disorder-averaged Green's functions within the SCBA~\cite{ando-s
 \label{eq:KB}
 \sigma_{\mu \nu} = \frac{e^2}{2\,\pi\, \mathcal{V}}
 \int dE \left( -\frac{\partial f}{\partial E} \right)
-\mathrm{Re}\,\mathrm{Tr} \!\left[ v_\nu \,G^R(E) \,v_\mu \left\{G^A(E)-G^R(E)\right\} \right] ,
+\mathrm{Re}\,\mathrm{Tr} \!\left[ \corr{v_\mu} \,G^R(E) \,\corr{v_\nu} \left\{G^A(E)-G^R(E)\right\} \right] ,
 \end{align}
 where $G^{R}$ ($G^{A}$) denotes the disorder-averaged retarded (advanced) Green's function. This is the Fermi-surface term $\sigma^{\rm I}_{\mu\nu}$ of the Smr\v{c}ka--\v{S}treda decomposition~\cite{smrcka, bonbien_manchon}, which coincides with the full conductivity for $\mu=\nu$. For $\mu=\nu$, the retarded--retarded part supplies half of the result at the centre of a LL. For $\mu\neq\nu$, it vanishes identically in the LL problems considered here (see Appendix~\ref{appcond}).
 
@@ -250,7 +252,7 @@ whose width is set by the disorder broadening $\Gamma \sim 1/\tau$, with $\tau$ 
 \label{eq:sig-general}
 & \sigma_{xx} (\upmu) = \frac{e^2}{4\,\pi\,\mathcal V}
 \sum_{n,m}|\langle n|v_x|m\rangle|^2\,\mathcal A_m(\upmu)\,\mathcal A_n(\upmu)\,,\quad
-\sigma_{xy} (\upmu) = -\,\frac{e^2}{8\,\pi\,\mathcal V}\sum_{n,m}\,\mathrm{sgn}(m-n)\,
+\corr{\sigma_{yx}} (\upmu) = -\,\frac{e^2}{8\,\pi\,\mathcal V}\sum_{n,m}\,\mathrm{sgn}(m-n)\,
 |\langle n|v_x|m\rangle|^2\,
 \Big\{\mathcal B_m(\upmu)\,\mathcal A_n(\upmu) - \mathcal A_m(\upmu)\,\mathcal B_n(\upmu)\Big\}\,,
 \nn
@@ -260,7 +262,7 @@ whose width is set by the disorder broadening $\Gamma \sim 1/\tau$, with $\tau$ 
 D_n(\upmu) \equiv \upmu - E_n - \mathrm{Re}[\Sigma^R_n(\upmu)]\,,\quad
 \Gamma_{n}(\upmu) = - \,\mathrm{Im}[\Sigma^R_{n}(\upmu) ] \,,
 \end{align}
-where $\Sigma^R_{n}(\upmu)$ is the retarded self-energy of the $n$th LL, and the relation between the $v_y$ and $v_x$ matrix elements of Eq.~\eqref{eq:vyvx_matrix_element} has been used. The form of $\sigma_{xy}$ is not specific to the GNR. It follows from Eq.~\eqref{eq:KB} once the velocity matrix elements satisfy Eq.~\eqref{eq:vyvx_matrix_element}, which holds for the Dirac LLs as well, and the model dependence enters only through the LL spectrum and the matrix elements. We drop the superscript $R$ of $\Sigma^R_{n}$ henceforth.
+where $\Sigma^R_{n}(\upmu)$ is the retarded self-energy of the $n$th LL, and the relation between the $v_y$ and $v_x$ matrix elements of Eq.~\eqref{eq:vyvx_matrix_element} has been used. \corr{Rotational symmetry about $\hat{\boldsymbol z}$ gives $\sigma_{xy}=-\,\corr{\sigma_{yx}}$, and we quote the Hall response through $\corr{\sigma_{yx}}$.} The form of $\corr{\sigma_{yx}}$ is not specific to the GNR. It follows from Eq.~\eqref{eq:KB} once the velocity matrix elements satisfy Eq.~\eqref{eq:vyvx_matrix_element}, which holds for the Dirac LLs as well, and the model dependence enters only through the LL spectrum and the matrix elements. We drop the superscript $R$ of $\Sigma^R_{n}$ henceforth.
 
 In the ultraquantum limit, the LLL is partially occupied and $\upmu \simeq E_g$. The effective integration window is then set by the disorder broadening $\Gamma$ rather than by thermal smearing, and the above forms remain accurate as long as $T \lesssim \Gamma$. Eq.~\eqref{eq:sig-general} applies to disorder models that, after ensemble averaging, preserve translational invariance and rotational isotropy, such that the Green's functions remain diagonal in the eigenbasis of the clean Hamiltonian.
 
@@ -496,19 +498,19 @@ with $2\,E_g$, which is the spacing between $E_g$ and the hole partner at $-\,E_
 
 For the GNR, the current operators are
 \begin{align}
-j_x = -\,\sqrt{\frac{e^2\, \varepsilon_c}{2\,m^*}}\; (a+a^\dagger)\, \sigma_x \,,\quad
-j_y = -\,i\,\sqrt{\frac{e^2\, \varepsilon_c}{2\,m^*}}\; (a-a^\dagger)\, \sigma_x \,.
+j_x = \corr{\sqrt{\frac{e^2\, \varepsilon_c}{2\,m^*}}}\; (a+a^\dagger)\, \sigma_x \,,\quad
+j_y = \corr{i\,\sqrt{\frac{e^2\, \varepsilon_c}{2\,m^*}}}\; (a-a^\dagger)\, \sigma_x \,.
 \end{align}
 The plane-wave normalisations $1/\sqrt{L_x}$ of the two states give $1/L_x$, which combines with $\int dx\, e^{i\,(k_x-\tilde k_x) \,x}=L_x\,\delta_{k_x,\tilde k_x}$. Hence,
 \begin{align}
 \label{eqmat0}
 & \langle \tilde{k}_x,\tilde{n},\tilde{s}| \,v_x \, |k_x,n,s\rangle
-= \delta_{k_x,\tilde k_x}\,
+= \corr{-\,}\delta_{k_x,\tilde k_x}\,
 \sqrt{\frac{\varepsilon_c}{2\,m^*}}
 \left ( \sqrt{n}\; \delta_{\tilde{n},n-1}+\sqrt{n+1}\; \delta_{\tilde{n},n+1} \right)
 \langle \tilde{s}|\sigma_x|s\rangle\,,
 \nn & \langle \tilde{k}_x,\tilde{n},\tilde{s}| \,v_y \, |k_x,n,s\rangle
-= i\,\delta_{k_x,\tilde k_x}\,
+= \corr{-\,}i\,\delta_{k_x,\tilde k_x}\,
 \sqrt{\frac{\varepsilon_c}{2\,m^*}}
 \left ( \sqrt{n}\; \delta_{\tilde{n},n-1}-\sqrt{n+1}\; \delta_{\tilde{n},n+1} \right)
 \langle \tilde{s}|\sigma_x|s\rangle\,.
@@ -586,11 +588,11 @@ Within the truncation of Sec.~\ref{secdis}, $\mathrm{Re}[\Sigma_{n,s}(\upmu)] = 
 \end{align}
 where the superscript ``$ql$'' denotes the quantum limit, and $\mathcal{A}_{n, s}$ and $\mathcal{B}_{n, s}$ follow from Eq.~\eqref{eq:sig-general} with $D_{n,s}=\upmu-s\,E_n$. Here, $\tilde \sigma_{xx}^{n_0; n, s}$ is the contribution of an unordered pair of levels, in which the ordered pairs $(n_0,n)$ and $(n,n_0)$ of Eq.~\eqref{eq:sig-general} are combined, and each unordered pair enters the sum once. Similarly, the Hall conductivity is
 \begin{align}
-\sigma_{xy}^{ql}(\upmu) = - \sum_{n_0\in\{n_g\}}
+\corr{\sigma_{yx}^{ql}}(\upmu) = - \sum_{n_0\in\{n_g\}}
 \sum_{(n,s)}\mathrm{sgn}(n-n_0)\;
-\tilde\sigma_{xy}^{n_0;n,s}(\upmu)\,,
+\corr{\tilde\sigma_{yx}^{n_0;n,s}}(\upmu)\,,
 \quad
-\tilde\sigma_{xy}^{n_0;n,s} = \frac{ e^2} {4\,\pi\,\mathcal V}
+\corr{\tilde\sigma_{yx}^{n_0;n,s}} = \frac{ e^2} {4\,\pi\,\mathcal V}
 \sum_{k_x,\,k_x'}
 \big|\langle \tilde k_x,n_0,+|\,v_x\,|k_x,n,s\rangle\big|^2\,
 \Big(\mathcal B_{n,s}\,\mathcal A_{n_0,+}
@@ -599,7 +601,7 @@ where the superscript ``$ql$'' denotes the quantum limit, and $\mathcal{A}_{n, s
 \end{align}
 Since $\mathrm{Re}[\Sigma_{n_g,+}(\upmu)]=0$ and $\upmu \simeq E_g$, $D_{n_g,+}(\upmu)\approx0$ and $\mathcal B_{n_g,+}(\upmu)\approx0$. The dispersive kernel of the LLL thus drops out, leaving
 \begin{align}
-\sigma_{xy}^{ql}(\upmu) =
+\corr{\sigma_{yx}^{ql}}(\upmu) =
 -\,\frac{e^4\,B^2}{32\,\pi^2\,(m^*)^2}\sum_{n_0\in\{n_g\}}\sum_{(n,s)}\mathrm{sgn}(n-n_0)\,\max(n_0,n)\,
 \mathcal Q_{n n_0}^{s+}\,
 \mathcal A_{n_0,+}(\upmu)\,\mathcal B_{n,s}(\upmu)\,.
@@ -697,7 +699,7 @@ Fig.~\ref{figsxx} shows $\sigma_{xx}^{ql}$ of Eq.~\eqref{eq:sigxx-ql} for the th
 \subfigure[]{\includegraphics[width=\linewidth]{sxy-delta}\label{figsxy1}}
 \subfigure[]{\includegraphics[width=\linewidth]{sxy-gauss}\label{figsxy2}}
 \subfigure[]{\includegraphics[width=\linewidth]{sxy-yukawa}\label{figsxy3}}
-\caption{GNR: $\sigma_{xy}^{ql}/e^2$ versus $\rho$ and $B$, with (a)~pointlike, (b)~Gaussian, and (c)~Yukawa impurities, for the parameters of Fig.~\ref{figsxx}. The light vertical lines mark $\rho=2N$.\label{figsxy}}
+\caption{GNR: $\corr{\sigma_{yx}^{ql}}/e^2$ versus $\rho$ and $B$, with (a)~pointlike, (b)~Gaussian, and (c)~Yukawa impurities, for the parameters of Fig.~\ref{figsxx}. The light vertical lines mark $\rho=2N$.\label{figsxy}}
 \end{figure}
 %%%%%%%%%%%%%%%%%%%%
 
@@ -708,9 +710,9 @@ The same cancellation operates for the long-ranged potentials, and Figs.~\ref{fi
 
 
 
-Fig.~\ref{figsxy} shows $\sigma_{xy}^{ql}$ of Eq.~\eqref{eq:sigxy-ql-final}. The Hall conductivity changes sign at every integer $\rho$, in two distinct ways. At an odd integer, the two neighbours $n_g\pm1$ are degenerate. Their contributions enter with opposite signs of $\mathrm{sgn}(n-n_0)$ and equal weights, and $\sigma_{xy}^{ql}$ passes smoothly through zero. At an even integer, the role of the LLL passes to the lower index, and the sign of $\mathrm{sgn}(n-n_0)$ for the dominant neighbour is reversed abruptly. The curve then jumps from one sign to the other. Between the integers, a single neighbour dominates, and the curve traces a tooth whose sign is set by the side of $n_g$ on which that neighbour sits. This mechanism differs from that of $\sigma_{xx}^{ql}$, because only $\mathcal A_{n_0,+}$ is resonant, while $\mathcal B_{n,s}$ is dispersive and changes sign with the detuning $\upmu-s\,E_n$. The sign changes sit at the same integers for all gaps and all three impurity potentials.
+Fig.~\ref{figsxy} shows $\corr{\sigma_{yx}^{ql}}$ of Eq.~\eqref{eq:sigxy-ql-final}. The Hall conductivity changes sign at every integer $\rho$, in two distinct ways. At an odd integer, the two neighbours $n_g\pm1$ are degenerate. Their contributions enter with opposite signs of $\mathrm{sgn}(n-n_0)$ and equal weights, and $\corr{\sigma_{yx}^{ql}}$ passes smoothly through zero. At an even integer, the role of the LLL passes to the lower index, and the sign of $\mathrm{sgn}(n-n_0)$ for the dominant neighbour is reversed abruptly. The curve then jumps from one sign to the other. Between the integers, a single neighbour dominates, and the curve traces a tooth whose sign is set by the side of $n_g$ on which that neighbour sits. This mechanism differs from that of $\sigma_{xx}^{ql}$, because only $\mathcal A_{n_0,+}$ is resonant, while $\mathcal B_{n,s}$ is dispersive and changes sign with the detuning $\upmu-s\,E_n$. The sign changes sit at the same integers for all gaps and all three impurity potentials.
 
-In contrast with $\sigma_{xx}^{ql}$, the Hall response depends strongly on the disorder. Away from the integers, $\mathcal A_{n_g,+}\,\mathcal B_{n,+}\simeq4/(\Gamma_{n_g,+}\,\Delta_\pm)$, and $\sigma_{xy}^{ql}$ scales as $1/\Gamma_{n_g,+}\propto n_{\rm imp}^{-1/2}$. Accordingly, the teeth in Fig.~\ref{figsxy1} shrink as $n_{\rm imp}$ increases. For the long-ranged potentials, a larger $R$ or a larger $\kappa$ reduces the kernel $K_{n_gn_g}$ and hence $\Gamma_{n_g,+}$, and the teeth grow taller with $R$ and $\kappa$ in Figs.~\ref{figsxy2} and \ref{figsxy3}. The range of the potential thus affects the Hall response far more than the longitudinal one. A larger gap reduces the amplitude, as for $\sigma_{xx}^{ql}$. The envelope of the teeth, however, behaves differently. It rises as the field decreases for the smallest gap, flattens for the intermediate gap, and falls for the largest gap. The growth of $\sigma_{xy}^{ql}$ as $\Gamma_{n_g,+}$ decreases reflects the fact that the Fermi-surface term alone is not bounded in the clean limit. The overlap contribution of the symmetrised Smr\v{c}ka--\v{S}treda decomposition~\cite{bonbien_manchon}, which links it to the Fermi-sea term, is required for the total Hall response in that limit.
+In contrast with $\sigma_{xx}^{ql}$, the Hall response depends strongly on the disorder. Away from the integers, $\mathcal A_{n_g,+}\,\mathcal B_{n,+}\simeq4/(\Gamma_{n_g,+}\,\Delta_\pm)$, and $\corr{\sigma_{yx}^{ql}}$ scales as $1/\Gamma_{n_g,+}\propto n_{\rm imp}^{-1/2}$. Accordingly, the teeth in Fig.~\ref{figsxy1} shrink as $n_{\rm imp}$ increases. For the long-ranged potentials, a larger $R$ or a larger $\kappa$ reduces the kernel $K_{n_gn_g}$ and hence $\Gamma_{n_g,+}$, and the teeth grow taller with $R$ and $\kappa$ in Figs.~\ref{figsxy2} and \ref{figsxy3}. The range of the potential thus affects the Hall response far more than the longitudinal one. A larger gap reduces the amplitude, as for $\sigma_{xx}^{ql}$. The envelope of the teeth, however, behaves differently. It rises as the field decreases for the smallest gap, flattens for the intermediate gap, and falls for the largest gap. The growth of $\corr{\sigma_{yx}^{ql}}$ as $\Gamma_{n_g,+}$ decreases reflects the fact that the Fermi-surface term alone is not bounded in the clean limit. The overlap contribution of the symmetrised Smr\v{c}ka--\v{S}treda decomposition~\cite{bonbien_manchon}, which links it to the Fermi-sea term, is required for the total Hall response in that limit.
 
 \subsection{Comparison with the Dirac cone}
 \label{sec:dirac-contrast}
@@ -725,17 +727,17 @@ In contrast with $\sigma_{xx}^{ql}$, the Hall response depends strongly on the d
 
 The Dirac cone (see Appendix~\ref{appdirac} for details) provides the counterpoint, because its LLL sits at $n=0$ for every value of the field, and the pair of neighbouring levels $(1,\pm)$ never changes. The two systems share the same truncation of the self-energy, and in both the vv selection rule restricts the contributing pairs to adjacent orbital indices. Both systems also share the weak dependence of $\sigma_{xx}^{ql}$ on the disorder strength. For pointlike disorder, the neighbour linewidth of the Dirac cone is half that of the LLL, and $\sigma_{xx}^{ql}$ of Eq.~\eqref{eqdiracxx} depends on $n_{\rm imp}$ only through a correction that vanishes in the weak-disorder limit. This ratio is universal, because the zero mode occupies one spinor component, every other Dirac level splits its weight evenly between the two, and a scalar potential connects only matching components. The two components of a GNR spinor carry weights that vary continuously with $\rho$ and $\Delta$ through the mixing angle $\theta_n$, and the corresponding ratio, $f_\pm$, is not universal.
 
-The two systems differ in how the field and the disorder type enter. The Dirac resistivity is a smooth monotonic function of $B$, whose form is dictated by the disorder type [cf.~Eq.~\eqref{eq:rho-scaling}]. It is field-independent for pointlike disorder. For the Gaussian potential, it approaches a constant with a linear-in-$B$ correction when $R$ is short compared with $\ell_B$, and it grows linearly in $B$ when $R$ exceeds $\ell_B$. For the Yukawa potential, it grows logarithmically with $B$ at a fixed screening length, and it approaches a constant with a $1/B$ correction when the screening is determined through the random-phase approximation (RPA). Fig.~\ref{figdirac} shows $\sigma_{xx}^{ql}$ for the Gaussian and Yukawa potentials, with the impurity parameters of Fig.~\ref{figsxx}, while the field-independent pointlike case is not shown. The curves vary smoothly and monotonically with $B$, without the oscillations of the GNR. Unlike for the GNR, the Dirac conductivity depends strongly on $R$, which enters directly through $S=1+2\,R^2/\ell_B^2$. For the GNR, the field dependence is instead dominated by the oscillations tied to the integer values of $\rho$, which are fixed by the spectrum and are common to the three potentials, while the disorder type changes the magnitude only weakly. The Hall responses differ even more sharply. For the Dirac cone, $\sigma_{xy}^{ql}$ vanishes identically for all three potentials, because the two levels $(1,\pm)$ flanking the zero mode are particle--hole symmetric, and their contributions cancel. For the GNR, the neighbours of the LLL are generically asymmetric. The cancellation then occurs only at odd $\rho$, and the Hall conductivity alternates in sign, with an amplitude controlled by the disorder strength and range. Since these features trace back to the migration of the LLL through the checkmark spectrum, they persist across all the parameters explored in Figs.~\ref{figsxx} and \ref{figsxy}.
+The two systems differ in how the field and the disorder type enter. The Dirac resistivity is a smooth monotonic function of $B$, whose form is dictated by the disorder type [cf.~Eq.~\eqref{eq:rho-scaling}]. It is field-independent for pointlike disorder. For the Gaussian potential, it approaches a constant with a linear-in-$B$ correction when $R$ is short compared with $\ell_B$, and it grows linearly in $B$ when $R$ exceeds $\ell_B$. For the Yukawa potential, it grows logarithmically with $B$ at a fixed screening length, and it approaches a constant with a $1/B$ correction when the screening is determined through the random-phase approximation (RPA). Fig.~\ref{figdirac} shows $\sigma_{xx}^{ql}$ for the Gaussian and Yukawa potentials, with the impurity parameters of Fig.~\ref{figsxx}, while the field-independent pointlike case is not shown. The curves vary smoothly and monotonically with $B$, without the oscillations of the GNR. Unlike for the GNR, the Dirac conductivity depends strongly on $R$, which enters directly through $S=1+2\,R^2/\ell_B^2$. For the GNR, the field dependence is instead dominated by the oscillations tied to the integer values of $\rho$, which are fixed by the spectrum and are common to the three potentials, while the disorder type changes the magnitude only weakly. The Hall responses differ even more sharply. For the Dirac cone, $\corr{\sigma_{yx}^{ql}}$ vanishes identically for all three potentials, because the two levels $(1,\pm)$ flanking the zero mode are particle--hole symmetric, and their contributions cancel. For the GNR, the neighbours of the LLL are generically asymmetric. The cancellation then occurs only at odd $\rho$, and the Hall conductivity alternates in sign, with an amplitude controlled by the disorder strength and range. Since these features trace back to the migration of the LLL through the checkmark spectrum, they persist across all the parameters explored in Figs.~\ref{figsxx} and \ref{figsxy}.
 
-The two errors of Ref.~\cite{dirac-qtm}, identified in Appendix~\ref{appdirac}, affect the Dirac results in different ways. Counting each pair of levels once halves the conductivity at every field. Solving the neighbour self-energy self-consistently makes the neighbour linewidth $\sqrt{\vartheta_1}$ independent of the LLL linewidth, instead of $\vartheta_1/\Gamma_0$, and it changes how the kernels and the field enter $\sigma_{xx}^{ql}$. For pointlike disorder, the resistivity remains field-independent, and only its clean-limit value and the size of its disorder correction change. For the Gaussian potential, the field dependence itself changes. When $R$ exceeds $\ell_B$, the corrected resistivity grows linearly in $B$, instead of as $\sqrt B$. When $R$ is short compared with $\ell_B$, both treatments give a constant with a linear-in-$B$ correction, but the slope of the correction changes sign at a larger disorder strength here. A positive linear magnetoresistance therefore persists over a wider range of disorder strengths, and the slopes used in Ref.~\cite{dirac-qtm} to fit the graphene data of Ref.~\cite{xin_graphene_expt} change. For the Yukawa potential with the RPA-determined $\kappa$, the functional form, a constant with a $1/B$ correction, survives, while its coefficients change through both errors and through the additional sign error of Ref.~\cite{dirac-qtm}. The vanishing of $\sigma_{xy}^{ql}$ is unaffected, because it follows from particle--hole symmetry alone.
+The two errors of Ref.~\cite{dirac-qtm}, identified in Appendix~\ref{appdirac}, affect the Dirac results in different ways. Counting each pair of levels once halves the conductivity at every field. Solving the neighbour self-energy self-consistently makes the neighbour linewidth $\sqrt{\vartheta_1}$ independent of the LLL linewidth, instead of $\vartheta_1/\Gamma_0$, and it changes how the kernels and the field enter $\sigma_{xx}^{ql}$. For pointlike disorder, the resistivity remains field-independent, and only its clean-limit value and the size of its disorder correction change. For the Gaussian potential, the field dependence itself changes. When $R$ exceeds $\ell_B$, the corrected resistivity grows linearly in $B$, instead of as $\sqrt B$. When $R$ is short compared with $\ell_B$, both treatments give a constant with a linear-in-$B$ correction, but the slope of the correction changes sign at a larger disorder strength here. A positive linear magnetoresistance therefore persists over a wider range of disorder strengths, and the slopes used in Ref.~\cite{dirac-qtm} to fit the graphene data of Ref.~\cite{xin_graphene_expt} change. For the Yukawa potential with the RPA-determined $\kappa$, the functional form, a constant with a $1/B$ correction, survives, while its coefficients change through both errors and through the additional sign error of Ref.~\cite{dirac-qtm}. The vanishing of $\corr{\sigma_{yx}^{ql}}$ is unaffected, because it follows from particle--hole symmetry alone.
 
 %%%%%%%%%%%%%%%%%%%
 \section{Summary and concluding remarks}
 \label{seccon}
 
-We have studied the dc magnetoconductivity of 2D Dirac cones and GNRs in the ultraquantum limit, where only the LLL is partially occupied. Within the Kubo--Bastin formalism and the SCBA, truncated to the LLL as the intermediate state, we have obtained the longitudinal and Hall conductivities for pointlike, Gaussian, and Yukawa impurity potentials. For the Dirac cone, the LLL sits at $n=0$ for every field, the resistivity is a smooth monotonic function of $B$ whose form depends on the disorder type, and the disorder-broadened Hall conductivity vanishes for all three potentials owing to the particle--hole symmetry of the two levels adjacent to the LLL. Correcting the neighbour self-energy and the pair counting of Ref.~\cite{dirac-qtm} changes the clean-limit conductivity for pointlike disorder and the field dependence of the resistivity for Gaussian disorder. The GNR behaves differently, because its Landau spectrum is non-monotonic in the level index. As the field grows, the level playing the role of the LLL steps down to successively lower indices. At every integer value of $\rho$, two levels adjacent to the LLL become degenerate, the longitudinal conductivity dips, and the Hall conductivity changes sign. The sign change is smooth when the two neighbours of the LLL are degenerate and abrupt when the LLL itself is a degenerate pair. Between these points, $\sigma_{xy}^{ql}$ traces a sawtooth whose sign is fixed by the dominant neighbouring level. This oscillatory structure is common to the three impurity potentials and follows from the field-driven migration of the LLL. The pseudospin texture of the GNR eigenstates makes the neighbouring levels narrower than the LLL, even for white noise. In both systems, the neighbour linewidth is proportional to that of the LLL, which makes $\sigma_{xx}^{ql}$ nearly insensitive to the disorder strength. For the GNR, it is also nearly insensitive to the range of the potential, whereas $\sigma_{xy}^{ql}$ scales inversely with the LLL linewidth and is therefore sensitive to both. A larger gap reduces both responses and the depth of the oscillations, without shifting their positions. These results offer a clean diagnostic. A smooth monotonic longitudinal conductivity paired with a vanishing disorder-broadened Hall response points to a Dirac-like node, while a longitudinal conductivity with minima at the integer values of $\rho$, paired with a sign-alternating Hall sawtooth, is the signature of a GNR. Candidate materials for the latter include Kagome-honeycomb lattices~\cite{lu_kagome_honeycomb}, Be$_2$C and BeH$_2$ monolayers~\cite{yang_lieb_be2c_beh2}, and the MX family of compounds~\cite{jin_mx_nodeline}. The effect should be most pronounced deep in the quantum limit, at the highest attainable fields.
+We have studied the dc magnetoconductivity of 2D Dirac cones and GNRs in the ultraquantum limit, where only the LLL is partially occupied. Within the Kubo--Bastin formalism and the SCBA, truncated to the LLL as the intermediate state, we have obtained the longitudinal and Hall conductivities for pointlike, Gaussian, and Yukawa impurity potentials. For the Dirac cone, the LLL sits at $n=0$ for every field, the resistivity is a smooth monotonic function of $B$ whose form depends on the disorder type, and the disorder-broadened Hall conductivity vanishes for all three potentials owing to the particle--hole symmetry of the two levels adjacent to the LLL. Correcting the neighbour self-energy and the pair counting of Ref.~\cite{dirac-qtm} changes the clean-limit conductivity for pointlike disorder and the field dependence of the resistivity for Gaussian disorder. The GNR behaves differently, because its Landau spectrum is non-monotonic in the level index. As the field grows, the level playing the role of the LLL steps down to successively lower indices. At every integer value of $\rho$, two levels adjacent to the LLL become degenerate, the longitudinal conductivity dips, and the Hall conductivity changes sign. The sign change is smooth when the two neighbours of the LLL are degenerate and abrupt when the LLL itself is a degenerate pair. Between these points, $\corr{\sigma_{yx}^{ql}}$ traces a sawtooth whose sign is fixed by the dominant neighbouring level. This oscillatory structure is common to the three impurity potentials and follows from the field-driven migration of the LLL. The pseudospin texture of the GNR eigenstates makes the neighbouring levels narrower than the LLL, even for white noise. In both systems, the neighbour linewidth is proportional to that of the LLL, which makes $\sigma_{xx}^{ql}$ nearly insensitive to the disorder strength. For the GNR, it is also nearly insensitive to the range of the potential, whereas $\corr{\sigma_{yx}^{ql}}$ scales inversely with the LLL linewidth and is therefore sensitive to both. A larger gap reduces both responses and the depth of the oscillations, without shifting their positions. These results offer a clean diagnostic. A smooth monotonic longitudinal conductivity paired with a vanishing disorder-broadened Hall response points to a Dirac-like node, while a longitudinal conductivity with minima at the integer values of $\rho$, paired with a sign-alternating Hall sawtooth, is the signature of a GNR. Candidate materials for the latter include Kagome-honeycomb lattices~\cite{lu_kagome_honeycomb}, Be$_2$C and BeH$_2$ monolayers~\cite{yang_lieb_be2c_beh2}, and the MX family of compounds~\cite{jin_mx_nodeline}. The effect should be most pronounced deep in the quantum limit, at the highest attainable fields.
 
-The $\sigma_{xy}^{ql}$ computed here is only part of the full dc Hall response. In the Smr\v{c}ka--\v{S}treda decomposition~\cite{smrcka, bonbien_manchon}, $\sigma_{xy}=\sigma_{xy}^{\rm I}+\sigma_{xy}^{\rm II}$. The Kubo--Bastin trace of Eq.~\eqref{eq:KB} is built from the resonant $G^R\,G^A$ channel weighted by the thermal window $-\partial_E f$, and it gives exclusively $\sigma_{xy}^{\rm I}$, the disorder-broadened Fermi-surface response. The Fermi-sea term $\sigma_{xy}^{\rm II}$ is built from $G^R$ alone, weighted by the full Fermi function, and survives as the disorder broadening vanishes. It is the LL counterpart of the Berry-curvature sum over the filled Fermi sea~\cite{tknn_iqh}, and, measured from charge neutrality, it gives a quantised count through the \v{S}treda formula. For the GNR, this clean-limit topological term, with its Chern number set by two field-dependent turning indices on the checkmark spectrum and its bumpy plateaux as $B$ is swept at fixed $\upmu$, has been worked out in Ref.~\cite{barati-nlsm-qhe}, and Appendix~\ref{app:sigmaII} recasts it in our language.
+The $\corr{\sigma_{yx}^{ql}}$ computed here is only part of the full dc Hall response. In the Smr\v{c}ka--\v{S}treda decomposition~\cite{smrcka, bonbien_manchon}, $\corr{\sigma_{yx}}=\corr{\sigma_{yx}^{\rm I}}+\corr{\sigma_{yx}^{\rm II}}$. The Kubo--Bastin trace of Eq.~\eqref{eq:KB} is built from the resonant $G^R\,G^A$ channel weighted by the thermal window $-\partial_E f$, and it gives exclusively $\corr{\sigma_{yx}^{\rm I}}$, the disorder-broadened Fermi-surface response. The Fermi-sea term $\corr{\sigma_{yx}^{\rm II}}$ is built from $G^R$ alone, weighted by the full Fermi function, and survives as the disorder broadening vanishes. It is the LL counterpart of the Berry-curvature sum over the filled Fermi sea~\cite{tknn_iqh}, and, measured from charge neutrality, it gives a quantised count through the \v{S}treda formula. For the GNR, this clean-limit topological term, with its Chern number set by two field-dependent turning indices on the checkmark spectrum and its bumpy plateaux as $B$ is swept at fixed $\upmu$, has been worked out in Ref.~\cite{barati-nlsm-qhe}, and Appendix~\ref{app:sigmaII} recasts it in our language.
 
 Several extensions follow naturally. The calculation rests on a noninteracting picture of the GNR, and it would be worth checking how much of the oscillatory structure survives a momentum-dependent scattering rate or electron--electron interactions, along the lines of the collision-integral treatments developed for other Landau-quantised systems~\cite{vavilov_aleiner_qbe, pongsangangan_ll_kinetic}. Tilt or anisotropy~\cite{ips-kush, ips-ruiz, ips_tilted_dirac, ips-sanskar, ips-kush-review, ips-tilted, yadav23_magneto} might distort the sawtooth and shift the resonance positions, offering a further handle for identifying a specific material realisation. Extending the treatment to 3D nodal-ring semimetals and their gapped counterparts, whose Fermi surfaces are toroidal~\cite{yang_review_nlsm, ips-nlsm-ph, ips-dipole-vnr, ips-gnr-strain}, is a natural next step, which could be compared directly with magnetotransport data on candidate compounds.
 
@@ -753,7 +755,7 @@ Within the LL-overlap approximation, the Green's functions are diagonal in the L
 \label{eq:sig-finiteT}
 \sigma_{\mu\nu}
 =\frac{e^2}{2\,\pi\,\mathcal V}\int dE\left( -\partial_E f\right)
-\sum_{n,m}\mathrm{Re}\left[\langle n|\,v_\nu\,|m\rangle\,\langle m|\,v_\mu\,|n\rangle\,G_m^R(E)\left\{G_n^A(E)-G_n^R(E)\right\}\right].
+\sum_{n,m}\mathrm{Re}\left[\langle n|\,\corr{v_\mu}\,|m\rangle\,\langle m|\,\corr{v_\nu}\,|n\rangle\,G_m^R(E)\left\{G_n^A(E)-G_n^R(E)\right\}\right].
 \end{equation}
 The thermal kernel,
 \begin{equation}
@@ -769,24 +771,24 @@ and $\mathcal A_n$ and $\mathcal B_n$ of Eq.~\eqref{eq:sig-general}, we obtain $
 \begin{align}
 G_m^R\left(G_n^A-G_n^R\right)=\frac{1}{2}\left(\mathcal A_m\,\mathcal A_n+i\,\mathcal B_m\,\mathcal A_n\right).
 \end{align}
-For the longitudinal conductivity, $\langle n|\,v_x\,|m\rangle\,\langle m|\,v_x\,|n\rangle=|\langle n|\,v_x\,|m\rangle|^2$ is real, and the real part retains $\mathcal A_m\,\mathcal A_n/2$, which yields the first expression in Eq.~\eqref{eq:sig-general}. The products $\mathcal B_m\,\mathcal B_n$, present in $\mathrm{Re}(G_m^R\,G_n^A)$, cancel against the retarded--retarded term. For the Hall conductivity, Eq.~\eqref{eq:vyvx_matrix_element} shows that $\langle n|\,v_y\,|m\rangle\,\langle m|\,v_x\,|n\rangle=i\,\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2$ is purely imaginary. The retarded--retarded term then gives $i\sum_{n,m}\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2\,G_m^R\,G_n^R=0$, because $\mathrm{sgn}(m-n)$ is antisymmetric under $n\leftrightarrow m$, while the rest of the summand is symmetric. The real part of the remaining term is $-\,\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2\,\mathcal B_m\,\mathcal A_n/2$, and its antisymmetrisation under $n\leftrightarrow m$ yields the second expression in Eq.~\eqref{eq:sig-general}.
+For the longitudinal conductivity, $\langle n|\,v_x\,|m\rangle\,\langle m|\,v_x\,|n\rangle=|\langle n|\,v_x\,|m\rangle|^2$ is real, and the real part retains $\mathcal A_m\,\mathcal A_n/2$, which yields the first expression in Eq.~\eqref{eq:sig-general}. The products $\mathcal B_m\,\mathcal B_n$, present in $\mathrm{Re}(G_m^R\,G_n^A)$, cancel against the retarded--retarded term. For the Hall conductivity $\corr{\sigma_{yx}}$, \corr{for which $\mu=y$ and $\nu=x$}, Eq.~\eqref{eq:vyvx_matrix_element} shows that $\langle n|\,v_y\,|m\rangle\,\langle m|\,v_x\,|n\rangle=i\,\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2$ is purely imaginary. The retarded--retarded term then gives $i\sum_{n,m}\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2\,G_m^R\,G_n^R=0$, because $\mathrm{sgn}(m-n)$ is antisymmetric under $n\leftrightarrow m$, while the rest of the summand is symmetric. The real part of the remaining term is $-\,\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2\,\mathcal B_m\,\mathcal A_n/2$, and its antisymmetrisation under $n\leftrightarrow m$ yields the second expression in Eq.~\eqref{eq:sig-general}.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%
-\section{The Fermi-sea contribution $\sigma_{xy}^{\rm II}$}
+\section{The Fermi-sea contribution $\corr{\sigma_{yx}^{\rm II}}$}
 \label{app:sigmaII}
 
-The Smr\v{c}ka--\v{S}treda decomposition splits the Hall conductivity as $\sigma_{xy}=\sigma_{xy}^{\rm I}+\sigma_{xy}^{\rm II}$, where $\sigma_{xy}^{\rm I}$ is given by Eq.~\eqref{eq:KB}, and
+The Smr\v{c}ka--\v{S}treda decomposition splits the Hall conductivity as $\corr{\sigma_{yx}}=\corr{\sigma_{yx}^{\rm I}}+\corr{\sigma_{yx}^{\rm II}}$, where $\corr{\sigma_{yx}^{\rm I}}$ is given by Eq.~\eqref{eq:KB}, and
 \begin{align}
 \label{eq:sigmaII-general}
-\sigma_{xy}^{\rm II} = \frac{e^2} {\mathcal V}
+\corr{\sigma_{yx}^{\rm II}} = \frac{e^2} {\mathcal V}
 \sum_{E_\alpha<\upmu}\;\sum_{\beta\neq\alpha}
-\frac{2\,\mathrm{Im}\!\left(\langle\alpha|\;v_x\;|\beta\rangle
-\,\langle\beta|\;v_y\;|\alpha\rangle\right)} {(E_\alpha-E_\beta)^2}
+\frac{2\,\mathrm{Im}\!\left(\langle\alpha|\;\corr{v_y}\;|\beta\rangle
+\,\langle\beta|\;\corr{v_x}\;|\alpha\rangle\right)} {(E_\alpha-E_\beta)^2}
 \end{align}
-is the clean-limit Kubo--TKNN sum over the filled Fermi sea. It is built from retarded Green's functions alone, weighted by the full Fermi function rather than by $-\partial_E f$, and it remains finite as $\Gamma\to0$. For LL states $\alpha=(n,s)$ and $\beta=(m,\tilde s)$, the sum diverges term by term, because the hole branch is filled at every $n$. The inner sum runs over every $\beta\neq\alpha$ regardless of occupation, and the divergent piece is therefore the same at any $\upmu$ and at charge neutrality ($\upmu=0$). Subtracting the two leaves a finite sum over the levels occupied between $\upmu=0$ and $\upmu$. For the Dirac cone, this regularisation, combined with the \v{S}treda formula $\sigma_{xy}^{\rm II}=-\,e\,\partial \Delta n/\partial B|_\upmu$, where $\Delta n(\upmu,B)=n(\upmu,B)-n(0,B)$, gives
+is the clean-limit Kubo--TKNN sum over the filled Fermi sea. It is built from retarded Green's functions alone, weighted by the full Fermi function rather than by $-\partial_E f$, and it remains finite as $\Gamma\to0$. For LL states $\alpha=(n,s)$ and $\beta=(m,\tilde s)$, the sum diverges term by term, because the hole branch is filled at every $n$. The inner sum runs over every $\beta\neq\alpha$ regardless of occupation, and the divergent piece is therefore the same at any $\upmu$ and at charge neutrality ($\upmu=0$). Subtracting the two leaves a finite sum over the levels occupied between $\upmu=0$ and $\upmu$. For the Dirac cone, this regularisation, combined with the \v{S}treda formula $\corr{\sigma_{yx}^{\rm II}}=\corr{e\,}\partial \Delta n/\partial B|_\upmu$, where $\Delta n(\upmu,B)=n(\upmu,B)-n(0,B)$, gives
 \begin{align}
-\sigma_{xy}^{\rm II}(\upmu) = -\,\frac{e^2} {2 \, \pi}
+\corr{\sigma_{yx}^{\rm II}}(\upmu) = \corr{\frac{e^2} {2 \, \pi}}
 \left\{ N(\upmu)+\tfrac12 \right\} \mathrm{sgn}(\upmu)\,,\quad N(\upmu)
 =\left\lfloor\frac{\upmu^2}{\omega_B^2}\right\rfloor .
 \end{align}
@@ -794,19 +796,19 @@ The half-integer shift traces back to the zero mode, shared between the two bran
 
 For the GNR, the newly occupied conduction levels, $n\in\mathcal N(\upmu)=\{n\geq0:E_n<\upmu\}$, form a band of consecutive indices, because the spectrum is non-monotonic in $n$. Each couples to its same-branch and opposite-branch neighbours $m=n\pm1$. The $k_x$ sum contributes the degeneracy factor $\mathcal V/(2\,\pi\,\ell_B^2)$, which cancels the $1/\mathcal V$ prefactor, and the regularised sum retains an intraband and an interband piece,
 \begin{align}
-\sigma_{xy}^{\rm II}(\upmu) = -\,\frac{e^2\,\varepsilon_c^2}{4\,\pi}
+\corr{\sigma_{yx}^{\rm II}}(\upmu) = \corr{\frac{e^2\,\varepsilon_c^2}{4\,\pi}}
 \sum_{n\in\mathcal N(\upmu)}\sum_{m=n\pm1}
 \mathrm{sgn}(m-n)\,\max(n,m) \left\{
 \frac{\mathcal Q_{nm}^{++}}{(E_n-E_m)^2}
 + \frac{\mathcal Q_{nm}^{+-}}{(E_n+E_m)^2} \right\} ,
 \end{align}
-with $\mathcal Q_{nm}^{s\tilde s}$ of Eq.~\eqref{eq:vx_matrix_element}. For $\Delta\to0$ and $\varepsilon_r\to0$, the Hamiltonian commutes with $\sigma_x$, the electron and hole branches decouple, and the model reduces to two parabolic bands. The interband term then vanishes, and $\sum_{m=n\pm1}\mathrm{sgn}(m-n)\max(n,m)=1$ leaves the integer Hall sequence of the nonrelativistic electron gas, without a half-integer shift. The Dirac sequence is therefore not a limit of the GNR. For the GNR, the interband term is generically nonzero, and the sum evaluates to $-\,e^2\,\mathcal C/(2\,\pi)$ for every $\upmu$ in a gap of the LL spectrum, with the integer $\mathcal C$ given below.
+with $\mathcal Q_{nm}^{s\tilde s}$ of Eq.~\eqref{eq:vx_matrix_element}. For $\Delta\to0$ and $\varepsilon_r\to0$, the Hamiltonian commutes with $\sigma_x$, the electron and hole branches decouple, and the model reduces to two parabolic bands. The interband term then vanishes, and $\sum_{m=n\pm1}\mathrm{sgn}(m-n)\max(n,m)=1$ leaves the integer Hall sequence of the nonrelativistic electron gas, without a half-integer shift. The Dirac sequence is therefore not a limit of the GNR. For the GNR, the interband term is generically nonzero, and the sum evaluates to $\corr{e^2\,\mathcal C/(2\,\pi)}$ for every $\upmu$ in a gap of the LL spectrum, with the integer $\mathcal C$ given below.
 
 The closed form follows more simply from \v{S}treda-formula level counting~\cite{smrcka}. Since the checkmark spectrum is non-monotonic, $E_n<\upmu$ admits two solutions on the conduction branch, one on the descending side ($\varepsilon_n<\varepsilon_r$) and one on the ascending side ($\varepsilon_n>\varepsilon_r$). The filled conduction levels form a band between two field-dependent turning indices, $n_{\rm F}^{<}$ and $n_{\rm F}^{>}$, which are the highest-occupied LLs of the descending and ascending sets, respectively~\cite{barati-nlsm-qhe}. Counting this band gives
 \begin{align}
-\sigma_{xy}^{\rm II} = -\,\frac{e^2\,\mathcal C}{2 \, \pi}\,,\quad \mathcal C = n_{\rm F}^{>}+1-n_{\rm F}^{<}\,,
+\corr{\sigma_{yx}^{\rm II}} = \corr{\frac{e^2\,\mathcal C}{2 \, \pi}}\,,\quad \mathcal C = n_{\rm F}^{>}+1-n_{\rm F}^{<}\,,
 \end{align}
-where $\mathcal C$ is the Chern number of the filled particle-branch LLs defined in Ref.~\cite{barati-nlsm-qhe}. As $B$ is varied at fixed $\upmu$, $\mathcal C$ steps between consecutive integers each time a level crosses $\upmu$, producing the bumpy Hall plateaux of Ref.~\cite{barati-nlsm-qhe}. These are superposed on, and independent of, the disorder-broadened $\sigma_{xy}^{\rm I}$ computed in this paper.
+where $\mathcal C$ is the Chern number of the filled particle-branch LLs defined in Ref.~\cite{barati-nlsm-qhe}. As $B$ is varied at fixed $\upmu$, $\mathcal C$ steps between consecutive integers each time a level crosses $\upmu$, producing the bumpy Hall plateaux of Ref.~\cite{barati-nlsm-qhe}. \corr{For $\upmu$ in a gap of the LL spectrum, Eq.~\eqref{eq:sigmaII-general} is the full Hall conductivity of the clean system. At finite broadening, $\corr{\sigma_{yx}^{\rm I}}$ and $\corr{\sigma_{yx}^{\rm II}}$ are linked by the overlap term of Ref.~\cite{bonbien_manchon}, and these clean-limit values cannot simply be added to the disorder-broadened $\corr{\sigma_{yx}^{\rm I}}$ computed in this paper.}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Conductivity of the Dirac cone}
@@ -815,9 +817,9 @@ where $\mathcal C$ is the Chern number of the filled particle-branch LLs defined
 For the Dirac cone, the velocity operators are $v_x=v_F\,\sigma_x$ and $v_y=v_F\,\sigma_y$, which act only on the pseudospin. The pseudospin matrix elements between the spinors of Eq.~\eqref{eq:dirac-eigenspinor} are
 \begin{align}
 \langle \tilde n,\tilde s|\,\sigma_x\,|n,s\rangle
-= \frac12 \,\Big( s\,\delta_{\tilde n,n+1} + \tilde s\,\delta_{\tilde n,n-1} \Big )\,,\quad
- \langle \tilde n,\tilde s|\,\sigma_y\,|n,s\rangle = \frac{i}{2}\,
- \Big ( -\, s\,\delta_{\tilde n,n+1} + \tilde s\,\delta_{\tilde n,n-1} \Big )\,.
+= \corr{-\,}\frac12 \,\Big( s\,\delta_{\tilde n,n+1} + \tilde s\,\delta_{\tilde n,n-1} \Big )\,,\quad
+ \langle \tilde n,\tilde s|\,\sigma_y\,|n,s\rangle = \corr{-\,}\frac{i}{2}\,
+ \Big ( -\, s\,\delta_{\tilde n,n+1} + \tilde s\,\delta_{\tilde n,n-1} \Big )\,\corr{\text{ for } n,\,\tilde n\geq1}\,.
 \end{align}
 As for the GNR, the plane-wave overlap gives $\delta_{k_x,\tilde k_x}$, which makes the guiding centres coincide, and the oscillator overlaps reduce to $\int dy\,\phi_m(y)\,\phi_{m'}(y)=\delta_{mm'}$. Hence, $\langle \tilde k_x,\tilde n,\tilde s|\,v_{x}\,|k_x,n,s\rangle = \delta_{k_x,\tilde k_x}\,v_F\,\langle \tilde n,\tilde s|\,\sigma_{x}\,|n,s\rangle$, and likewise for $v_y$. The Dirac cone thus obeys the same vv selection rule as the GNR. In the ultraquantum limit, $\upmu$ cuts the zeroth LL, and Eqs.~\eqref{eq:dirac-eigenspinor} and \eqref{eq:dirac-eigenspinor-LLL} give
 \begin{align}
@@ -830,19 +832,19 @@ The $k_x$ sum contributes the Landau degeneracy $\mathcal V/(2\,\pi\,\ell_B^2)$,
 \begin{align}
 & \sigma_{xx}^{ql}(\upmu)
 =\sum_{s=\pm}\frac{e^2\,v_F^2}{8\,\pi^2\,\ell_B^2}\,\mathcal A_{0}(\upmu)\,\mathcal A_{1,s}(\upmu)\,,\quad
-\sigma_{xy}^{ql}(\upmu) = -\sum_{s=\pm}\frac{e^2\,v_F^2}{16\,\pi^2\,\ell_B^2}
+\corr{\sigma_{yx}^{ql}}(\upmu) = -\sum_{s=\pm}\frac{e^2\,v_F^2}{16\,\pi^2\,\ell_B^2}
 \left\{ \mathcal B_{1,s}(\upmu)\, \mathcal A_{0}(\upmu) - \mathcal A_{1,s}(\upmu)
 \, \mathcal B_{0}(\upmu) \right\},
 \end{align}
-with $D_0=\upmu$ and $D_{1,s}=\upmu-s\,\omega_B$ in Eq.~\eqref{eq:sig-general}. Since the LLL is pinned at zero energy, the chemical potential in the ultraquantum limit sits at $\upmu=0$, which gives $\mathcal B_{0}(0)= 0$ and $\mathcal A_{0}(0) = 2/ \Gamma_0$. The levels $(1,\pm)$, at $\pm\,\omega_B$, are particle--hole symmetric, and their linewidths coincide, $\Gamma_{1,\pm}\equiv\Gamma_1$. Since $\mathcal B_{1,s}(0)\propto -\,s\,\omega_B$, the two terms of $\sigma_{xy}^{ql}$ cancel, and
+with $D_0=\upmu$ and $D_{1,s}=\upmu-s\,\omega_B$ in Eq.~\eqref{eq:sig-general}. Since the LLL is pinned at zero energy, the chemical potential in the ultraquantum limit sits at $\upmu=0$, which gives $\mathcal B_{0}(0)= 0$ and $\mathcal A_{0}(0) = 2/ \Gamma_0$. The levels $(1,\pm)$, at $\pm\,\omega_B$, are particle--hole symmetric, and their linewidths coincide, $\Gamma_{1,\pm}\equiv\Gamma_1$. Since $\mathcal B_{1,s}(0)\propto -\,s\,\omega_B$, the two terms of $\corr{\sigma_{yx}^{ql}}$ cancel, and
 \begin{align}
 \sigma_{xx}^{ql}(0)= \frac{e^2 \, v_F^2 \, \Gamma_1}
 {\pi^2 \, \ell_B^2
 \, \Gamma_0 \, (\omega_B^2+\Gamma_1^2)}\,,
 \quad \omega_B^2= \frac{2 \, v_F^2 } {\ell_B^2}\,,
-\quad \sigma_{xy}^{ql}(0) = 0\,,
+\quad \corr{\sigma_{yx}^{ql}}(0) = 0\,,
 \end{align}
-independent of the impurity model. The disorder-broadened $\sigma_{xy}^{\rm I}$ therefore vanishes. The Fermi-sea contribution $\sigma_{xy}^{\rm II}$ (Appendix~\ref{app:sigmaII}) evaluates to $\mp\,e^2/(4\,\pi)$ for $\upmu$ just above or below the broadened zero mode, which is the half-integer-shifted Hall sequence of a single Dirac cone~\cite{Gusynin2005PRL, Zheng2002PRB}. Within the broadened zero mode, $\sigma_{xy}^{\rm II}$ crosses over smoothly between these values, and particle--hole symmetry makes the total Hall conductivity vanish at $\upmu=0$.
+independent of the impurity model. The disorder-broadened $\corr{\sigma_{yx}^{\rm I}}$ therefore vanishes. The Fermi-sea contribution $\corr{\sigma_{yx}^{\rm II}}$ (Appendix~\ref{app:sigmaII}) evaluates to $\corr{\pm\,e^2/(4\,\pi)}$ for $\upmu$ just above or below the broadened zero mode, which is the half-integer-shifted Hall sequence of a single Dirac cone~\cite{Gusynin2005PRL, Zheng2002PRB}. Within the broadened zero mode, $\corr{\sigma_{yx}^{\rm II}}$ crosses over smoothly between these values, and particle--hole symmetry makes the total Hall conductivity vanish at $\upmu=0$.
 
 The linewidths follow from Eq.~\eqref{eqsel_LLL}. The zero mode is self-consistent, while $\Sigma_1(\upmu)=\vartheta_1/\{\upmu-\Sigma_0(\upmu)\}$ is evaluated with the already determined $\Sigma_0$. At $\upmu=0$, this gives
 \begin{align}
@@ -895,7 +897,7 @@ In Ref.~\cite{dirac-qtm}, $\kappa$ is determined self-consistently through the R
 \end{align}
 which follows from the Lindhard function of a 2D Dirac system at $\boldsymbol{q}\to0$, with the chemical potential pinned at the zeroth LL. Then $\zeta = \kappa_{\rm rpa}^2\,\ell_B^2/2 = \alpha_{\rm eff}^2/2$, with the effective fine-structure constant $\alpha_{\rm eff} = e^2/(2\, \pi\, \epsilon \, v_F)$. Hence, $\zeta$, $\vartheta_0$, and $\vartheta_1$ are field-independent, and the field enters $\sigma_{xx}^{ql}$ only through $\gamma_y\propto\ell_B^2$.
 
-The asymptotic field dependence of the resistivity, $\rho_{xx}^{ql}=1/\sigma_{xx}^{ql}$ (since $\sigma_{xy}^{ql} = 0$), follows from Eq.~\eqref{eqdiracxx}:
+The asymptotic field dependence of the resistivity, $\rho_{xx}^{ql}=1/\sigma_{xx}^{ql}$ (since $\corr{\sigma_{yx}^{ql}} = 0$), follows from Eq.~\eqref{eqdiracxx}:
 \begin{enumerate}
 
 \item Pointlike disorder: $\rho_{xx}^{ql}$ is field-independent.

@@ -1,0 +1,26 @@
+\contentsline {title}{Magnetoconductivity of two-dimensional Dirac cones and gapped nodal rings under impurity potentials in the ultraquantum limit}{1}{section*.2}%
+\contentsline {abstract}{Abstract}{1}{section*.1}%
+\tocdepth@munge 
+\contentsline {section}{\numberline {}Contents}{1}{section*.3}%
+\tocdepth@restore 
+\contentsline {section}{\numberline {I}Introduction}{2}{section*.4}%
+\contentsline {section}{\numberline {II}Model Hamiltonians and Landau levels}{3}{section*.5}%
+\contentsline {subsection}{\numberline {A}Landau quantisation}{3}{section*.6}%
+\contentsline {subsection}{\numberline {B}Non-monotonic LL structure of the GNR}{4}{section*.7}%
+\contentsline {section}{\numberline {III}Formalism to compute conductivity}{4}{section*.8}%
+\contentsline {subsection}{\numberline {A}Kubo--Bastin description}{5}{section*.9}%
+\contentsline {subsection}{\numberline {B}Disorder-induced self-energy}{6}{section*.10}%
+\contentsline {subsection}{\numberline {C}Impurity potentials}{7}{section*.11}%
+\contentsline {section}{\numberline {IV}Selection rules in the ultraquantum limit}{9}{section*.12}%
+\contentsline {subsection}{\numberline {A}Velocity matrix elements}{9}{section*.13}%
+\contentsline {subsection}{\numberline {B}Expressions for conductivity}{10}{section*.14}%
+\contentsline {section}{\numberline {V}Results and discussions}{11}{section*.15}%
+\contentsline {subsection}{\numberline {A}Longitudinal conductivity}{11}{section*.16}%
+\contentsline {subsection}{\numberline {B}Hall conductivity}{13}{section*.17}%
+\contentsline {subsection}{\numberline {C}Comparison with the Dirac cone}{13}{section*.18}%
+\contentsline {section}{\numberline {VI}Summary and concluding remarks}{15}{section*.19}%
+\appendix 
+\contentsline {section}{\numberline {A}Spectral form of the Kubo--Bastin conductivity}{16}{section*.20}%
+\contentsline {section}{\numberline {B}The Fermi-sea contribution $\textcolor {red}{\sigma _{yx}^{\rm II}}$}{16}{section*.21}%
+\contentsline {section}{\numberline {C}Conductivity of the Dirac cone}{17}{section*.22}%
+\contentsline {section}{\numberline {}References}{19}{section*.23}%
