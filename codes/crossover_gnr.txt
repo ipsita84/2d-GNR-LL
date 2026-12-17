@@ -1,0 +1,40 @@
+peak: Gamma 1e-03  max 4pi*sigma 9.839  at rho-2N 0.06438  delta/Gamma 0.927
+peak: Gamma 3e-04  max 4pi*sigma 10.162  at rho-2N 0.01981  delta/Gamma 0.954
+peak: Gamma 1e-04  max 4pi*sigma 10.247  at rho-2N 0.00665  delta/Gamma 0.961
+peak: Gamma 3e-05  max 4pi*sigma 10.276  at rho-2N 0.00200  delta/Gamma 0.964
+Gamma 0.001
+  rho 30.0000 delta/Gamma    0.000  4pi*sigma 1.9081
+  rho 30.0005 delta/Gamma    0.007  4pi*sigma 2.0298
+  rho 30.0020 delta/Gamma    0.029  4pi*sigma 2.3941
+  rho 30.0050 delta/Gamma    0.072  4pi*sigma 3.1155
+  rho 30.0100 delta/Gamma    0.145  4pi*sigma 4.2775
+  rho 30.0200 delta/Gamma    0.289  4pi*sigma 6.3385
+  rho 30.0500 delta/Gamma    0.721  4pi*sigma 9.5750
+  rho 30.1000 delta/Gamma    1.437  4pi*sigma 9.0342
+  rho 30.2000 delta/Gamma    2.853  4pi*sigma 5.9399
+  rho 30.5000 delta/Gamma    6.963  4pi*sigma 2.5999
+  rho 31.0000 delta/Gamma   13.286  4pi*sigma 0.9090
+Gamma 0.0003
+  rho 30.0000 delta/Gamma    0.000  4pi*sigma 1.9724
+  rho 30.0005 delta/Gamma    0.024  4pi*sigma 2.3798
+  rho 30.0020 delta/Gamma    0.096  4pi*sigma 3.5862
+  rho 30.0050 delta/Gamma    0.241  4pi*sigma 5.8092
+  rho 30.0100 delta/Gamma    0.482  4pi*sigma 8.5142
+  rho 30.0200 delta/Gamma    0.963  4pi*sigma 10.1619
+  rho 30.0500 delta/Gamma    2.402  4pi*sigma 7.2827
+  rho 30.1000 delta/Gamma    4.788  4pi*sigma 4.4209
+  rho 30.2000 delta/Gamma    9.509  4pi*sigma 2.6512
+  rho 30.5000 delta/Gamma   23.211  4pi*sigma 1.4915
+  rho 31.0000 delta/Gamma   44.287  4pi*sigma 0.9725
+Gamma 0.0001
+  rho 30.0000 delta/Gamma    0.000  4pi*sigma 1.9908
+  rho 30.0005 delta/Gamma    0.072  4pi*sigma 3.2078
+  rho 30.0020 delta/Gamma    0.289  4pi*sigma 6.4937
+  rho 30.0050 delta/Gamma    0.723  4pi*sigma 9.9084
+  rho 30.0100 delta/Gamma    1.445  4pi*sigma 9.5499
+  rho 30.0200 delta/Gamma    2.889  4pi*sigma 6.5740
+  rho 30.0500 delta/Gamma    7.207  4pi*sigma 3.4044
+  rho 30.1000 delta/Gamma   14.365  4pi*sigma 2.1840
+  rho 30.2000 delta/Gamma   28.526  4pi*sigma 1.5560
+  rho 30.5000 delta/Gamma   69.634  4pi*sigma 1.1642
+  rho 31.0000 delta/Gamma  132.860  4pi*sigma 0.9908

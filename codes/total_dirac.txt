@@ -1,0 +1,19 @@
+omega_B = 1.4142135623730951
+Gamma 0.02
+  mu/Gamma    0.00  4pi sI   0.00000  4pi sII  -0.00000  total  -0.00000
+  mu/Gamma    0.10  4pi sI   0.06301  4pi sII   0.06345  total   0.12646
+  mu/Gamma    0.50  4pi sI   0.25457  4pi sII   0.29517  total   0.54974
+  mu/Gamma    1.00  4pi sI   0.31831  4pi sII   0.50000  total   0.81831
+  mu/Gamma    2.00  4pi sI   0.25495  4pi sII   0.70483  total   0.95979
+  mu/Gamma    5.00  4pi sI   0.12361  4pi sII   0.87432  total   0.99794
+  mu/Gamma   20.00  4pi sI   0.03757  4pi sII   0.96744  total   1.00501
+  mu/Gamma   25.00  4pi sI   0.03335  4pi sII   0.97296  total   1.00632
+Gamma 0.005
+  mu/Gamma    0.00  4pi sI   0.00000  4pi sII  -0.00000  total  -0.00000
+  mu/Gamma    0.10  4pi sI   0.06303  4pi sII   0.06345  total   0.12648
+  mu/Gamma    0.50  4pi sI   0.25464  4pi sII   0.29517  total   0.54981
+  mu/Gamma    1.00  4pi sI   0.31831  4pi sII   0.50000  total   0.81831
+  mu/Gamma    2.00  4pi sI   0.25467  4pi sII   0.70483  total   0.95950
+  mu/Gamma    5.00  4pi sI   0.12250  4pi sII   0.87433  total   0.99683
+  mu/Gamma   20.00  4pi sI   0.03207  4pi sII   0.96819  total   1.00026
+  mu/Gamma  100.00  4pi sI   0.00836  4pi sII   0.99324  total   1.00159

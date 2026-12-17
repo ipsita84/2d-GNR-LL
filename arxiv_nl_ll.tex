@@ -67,7 +67,7 @@
 
 \begin{abstract}
 %%%%%%%%%%%%
-We study the dc magnetoconductivity of two-dimensional Dirac cones and gapped nodal rings (GNRs) in the ultraquantum limit, where only the lowest Landau level (LLL) is partially occupied. Using the Kubo--Bastin formalism and the self-consistent Born approximation, we compute the longitudinal and Hall conductivities for pointlike, Gaussian, and Yukawa impurity potentials. For the Dirac cone, we correct two errors of an earlier work, which has solved the neighbour self-energy self-consistently, instead of through scattering into the LLL, and has counted each pair of levels once. The corrections change even the field dependence for Gaussian disorder. The two systems contrast sharply. The Dirac conductivity varies smoothly and monotonically with the field, in a form set by the disorder type and sensitive to the range of the potential, while the disorder-broadened Hall conductivity vanishes by particle--hole symmetry. The non-monotonic Landau spectrum of the GNR instead makes the LLL migrate to lower indices as the field increases. The longitudinal conductivity then oscillates, dipping each time two levels adjacent to the LLL become degenerate, and the Hall conductivity alternates in sign, crossing zero smoothly when the two neighbours of the LLL are degenerate and jumping when the LLL is a degenerate pair. This pattern is fixed by the spectrum, and the range barely affects the GNR longitudinal response. In both systems, the neighbour linewidth scales with that of the LLL, which makes the longitudinal response nearly insensitive to the disorder strength, whereas the Hall response of the GNR scales as the inverse LLL linewidth.
+We investigate the dc magnetoconductivity of two-dimensional Dirac cones and gapped nodal rings (GNRs) in the ultraquantum limit, where only the lowest Landau level (LLL) is partially occupied. Using the Kubo--Bastin formalism, we calculate the longitudinal and Hall conductivities for pointlike, Gaussian, and Yukawa impurity potentials. For the Dirac cone, we identify two errors in an earlier treatment: the self-energy of the Landau levels neighbouring the LLL must follow from scattering into the LLL rather than self-consistently, and both orderings of each LLL--neighbouring-level pair must enter the conductivity. Correcting them, together with a sign error in the Yukawa result, changes the overall conductivity and the field dependence for Gaussian disorder. For the Dirac cone, the conductivities vary smoothly with the field, in a form set by the impurity potential, and the Hall conductivity vanishes at charge neutrality owing to particle--hole symmetry. For the GNR, the non-monotonic Landau-level spectrum shifts the LLL index with increasing field, producing oscillations in both conductivities. The longitudinal conductivity has minima where the two neighbours of the LLL are degenerate and jumps where the LLL itself is degenerate, whereas the Hall conductivity alternates in sign and grows inversely with the LLL linewidth. The oscillations are insensitive to the range of the impurity potential. The Fermi-sea contribution cancels the leading-order oscillations of the Fermi-surface Hall conductivity at the LLL centre. The total Hall conductivity is independent of the magnetic field and the disorder, to leading order in the ratio of the LLL linewidth to the level spacing.
 %%%%%%%%%%%%
 \end{abstract}
 
@@ -84,17 +84,17 @@ We study the dc magnetoconductivity of two-dimensional Dirac cones and gapped no
 \section{Introduction}
 \label{sec:intro}
 
-Magnetoresistance, the change of the resistivity of a material under a magnetic field $\boldsymbol B$, is normally small and quadratic in $B$, and departures from this behaviour probe the underlying electronic structure. Nodal-point semimetals, whose bands cross at isolated points of the Brillouin zone (BZ), occur in two and three dimensions~\cite{castro_neto_graphene_review, armitage_weyl_dirac_review}, with graphene as the archetypal two-dimensional (2D) example and Weyl and Dirac semimetals as its three-dimensional (3D) counterparts. At weak fields, the chiral anomaly of 3D nodes, tied to the Berry curvature that they carry, produces a negative magnetoresistance~\cite{son_spivak_chiral, ips-internode}. Landau quantisation is present at any nonzero field. For Dirac-like quasiparticles, the spacing of consecutive Landau levels (LLs) depends on their energy $E_n$. At low fields, this spacing is small compared with $E_n$, and a semiclassical Boltzmann treatment suffices. As the field increases, the spacing becomes resolvable, Shubnikov--de Haas oscillations appear, and the quantum Hall effect eventually sets in~\cite{klitzing_qhe}. 2D systems have long been the natural setting for this high-field regime. Once the field depopulates all but the lowest Landau level (LLL), transport is governed by that single level~\cite{tsui_stormer_gossard}. In graphene, whose LLs follow $E_n\propto\mathrm{sgn}(n)\sqrt{|n|}$ instead of the equally spaced ladder of an ordinary 2D electron gas, this extreme quantum limit has been studied extensively~\cite{girvin-jach, fuchs-bc-graphene, ando-scba, gusynin06_magneto, goerbig_review, dirac-qtm}. In the ultraquantum limit, reached once only the LLL remains occupied, a positive magnetoresistance growing linearly with $B$ has long been regarded as a hallmark of 3D Weyl semimetals (WSMs)~\cite{abrikosov_qtm_mr}.
+Magnetoresistance, the change of the resistivity of a material under a magnetic field $\boldsymbol B$, is normally small and quadratic in $B$, and departures from this behaviour probe the underlying electronic structure. Nodal-point semimetals, whose bands cross at isolated points of the Brillouin zone, occur in two and three dimensions~\cite{castro_neto_graphene_review, armitage_weyl_dirac_review}, with graphene as the archetypal two-dimensional (2D) example and Weyl and Dirac semimetals as its three-dimensional (3D) counterparts. At weak fields, the chiral anomaly of 3D nodes, tied to the Berry curvature that they carry, produces a negative magnetoresistance~\cite{son_spivak_chiral, ips-internode}. Landau quantisation is present at any nonzero field. For Dirac-like quasiparticles, the spacing of consecutive Landau levels (LLs) depends on their energy $E_n$. At low fields, this spacing is small compared with $E_n$, and a semiclassical Boltzmann treatment suffices. As the field increases, the spacing becomes resolvable, Shubnikov--de Haas oscillations appear, and the quantum Hall effect eventually sets in~\cite{klitzing_qhe}. 2D systems have long been the natural setting for this high-field regime. Once the field depopulates all but the lowest Landau level (LLL), the system reaches the ultraquantum limit, and transport is governed by that single level~\cite{tsui_stormer_gossard}. In graphene, whose LLs follow $E_n\propto\mathrm{sgn}(n)\sqrt{|n|}$ instead of the equally spaced ladder of an ordinary 2D electron gas, this extreme quantum limit has been studied extensively~\cite{girvin-jach, fuchs-bc-graphene, ando-scba, gusynin06_magneto, goerbig_review, dirac-qtm}. In the ultraquantum limit, a positive magnetoresistance growing linearly with $B$ has long been regarded as a hallmark of 3D Weyl semimetals (WSMs)~\cite{abrikosov_qtm_mr}.
 
-A pronounced linear magnetoresistance has been observed in graphene under ultrahigh fields, with the Fermi level pinned at the zeroth LL, i.e., at the charge-neutrality point~\cite{xin_graphene_expt}. Since the LLs of graphene, unlike those of a 3D WSM, do not disperse along $\boldsymbol B$, the first-order Born treatment developed for the 3D case cannot describe this behaviour~\cite{dirac-qtm}. Ref.~\cite{dirac-qtm} has addressed the problem within the self-consistent Born approximation (SCBA), combining the self-energies of the LLL and of its two neighbours through the Kubo formula for $\delta$-function (white-noise), Gaussian, and Yukawa (screened Coulomb) impurity potentials. It has reported a field-independent resistivity for white noise, a linear magnetoresistance for a Gaussian potential whose range is smaller than the magnetic length, in quantitative agreement with the data of Ref.~\cite{xin_graphene_expt}, and a $B^{-1}$ dependence for the Yukawa potential. That derivation, however, contains two errors. First, the neighbouring levels lie away from the chemical potential and acquire their linewidths by scattering into the LLL. Their self-energies therefore follow from the already determined LLL propagator. Ref.~\cite{dirac-qtm} retains the LLL as the dominant intermediate state but assigns to it the self-energy of the neighbour, and it solves the resulting equation self-consistently. This is inconsistent with the truncation that it adopts. Second, each pair formed by the LLL and a neighbour enters the Kubo formula in both orders, whereas Ref.~\cite{dirac-qtm} counts it once, which halves its conductivity. The second error thus changes the conductivity by an overall factor, while the first also changes its dependence on the field and on the disorder strength (Sec.~\ref{sec:dirac-contrast}). These errors, together with a sign error in the Yukawa result of Ref.~\cite{dirac-qtm}, motivate us to revisit the Dirac cone, for which we also supply the Hall conductivity.
+A pronounced linear magnetoresistance has been observed in graphene under ultrahigh fields, with the Fermi level pinned at the zeroth LL, i.e., at the charge-neutrality point~\cite{xin_graphene_expt}. Since the LLs of graphene, unlike those of a 3D WSM, do not disperse along $\boldsymbol B$, the first-order Born treatment developed for the 3D case cannot describe this behaviour~\cite{dirac-qtm}. Ref.~\cite{dirac-qtm} has addressed the problem within the self-consistent Born approximation (SCBA), combining the self-energies of the LLL and of its two neighbours through the Kubo formula for $\delta$-function (white-noise), Gaussian, and Yukawa (screened Coulomb) impurity potentials. It has reported a field-independent resistivity for white noise, a linear magnetoresistance for a Gaussian potential whose range is smaller than the magnetic length, in quantitative agreement with the data of Ref.~\cite{xin_graphene_expt}, and a $B^{-1}$ dependence for the Yukawa potential. That derivation, however, contains two errors. First, the neighbouring levels lie away from the chemical potential and acquire their linewidths by scattering into the LLL, so that their self-energies follow from the already determined LLL propagator. Ref.~\cite{dirac-qtm} instead assigns to the LLL propagator the self-energy of the neighbour and solves the resulting equation self-consistently, which contradicts the truncation that it adopts. Second, each pair formed by the LLL and a neighbour enters the Kubo formula in both orders, whereas Ref.~\cite{dirac-qtm} counts it once, which halves its conductivity. The second error thus changes the conductivity by an overall factor, while the first also changes its dependence on the field and on the disorder strength [cf. Eq.~\eqref{eq:rho-scaling}]. Together with a sign error in the Yukawa result of Ref.~\cite{dirac-qtm}, these errors motivate us to revisit the Dirac cone, for which we also supply the Hall conductivity.
 
 Tilt and other anisotropic deformations of a Dirac cone, which arise generically from lattice anisotropy or strain-induced pseudomagnetic fields, modify its linear response, and the resulting thermoelectric and magneto-optical coefficients have been studied extensively~\cite{ips_tilted_dirac, ips-sanskar, ips-kush, ips-kush-review, yadav23_magneto, ips_cd, ips-ruiz, ips-tilted}. Beyond the weak-field limit, these studies remain confined to band structures whose LL spinors contain a fixed pair of adjacent harmonic-oscillator orbitals, $|n-1\rangle$ and $|n\rangle$, with tilt or anisotropy only reshaping the mixing weights and the LL energies. A gapped nodal ring (GNR) provides a structurally richer setting. Each LL index $n\geq 0$ hosts two levels, $(n,+)$ and $(n,-)$, built from the same orbital, rather than the single level that each $n\in\mathbb{Z}$ labels for a Dirac cone. 2D GNRs have been proposed in Kagome-honeycomb lattices~\cite{lu_kagome_honeycomb}, Be$_2$C and BeH$_2$ monolayers~\cite{yang_lieb_be2c_beh2}, and MX (M\,=\,Pd, Pt and X\,=\,S, Se, Te) compounds~\cite{jin_mx_nodeline}. Hybridisation between the positive- and negative-energy bands opens a gap $\Delta$ at the ring, which persists in a nonzero $\boldsymbol B$.
 
-At low fields, 3D GNRs with toroidal Fermi surfaces have been studied within the Boltzmann formalism for planar-Hall configurations~\cite{yang_review_nlsm, ips-nlsm-ph}, also in the presence of strain-induced axial gauge fields~\cite{ips-gnr-strain}. At high fields, the LL energies of a 2D GNR follow a non-monotonic ``stretched checkmark'' as functions of $n$, in contrast with the $\sqrt{|n|}$ ladder of a 2D Dirac cone. For this spectrum, the longitudinal and Hall optical conductivities have been obtained in closed form in the clean limit~\cite{barati-nlsm-qhe}. As $B$ is varied at a fixed chemical potential $\upmu$, levels from one side of the spectrum are filled while those from the other side are vacated. The dc Hall conductivity thus swings between consecutive integer Chern numbers $\mathcal C$, giving bumpy quantum Hall plateaux, and the longitudinal optical conductivity displays distinct series of Shubnikov--de Haas peaks from transitions within and between the descending and ascending sets of LLs. The dc conductivity arising from disorder broadening in the ultraquantum limit has not been addressed, and it is not obvious a priori how the self-energies of the electron and hole branches organise themselves into it.
+At low fields, 3D GNRs with toroidal Fermi surfaces (FSs) have been studied within the Boltzmann formalism for planar-Hall configurations~\cite{yang_review_nlsm, ips-nlsm-ph}, also in the presence of strain-induced axial gauge fields~\cite{ips-gnr-strain}. At high fields, the LL energies of a 2D GNR follow a non-monotonic ``stretched checkmark'' as functions of $n$, in contrast with the $\sqrt{|n|}$ ladder of a 2D Dirac cone. For this spectrum, the longitudinal and Hall optical conductivities have been obtained in closed form in the clean limit~\cite{barati-nlsm-qhe}. As $B$ is varied at a fixed chemical potential $\upmu$, levels from one side of the spectrum are filled while those from the other side are vacated. The dc Hall conductivity thus swings between consecutive integer Chern numbers $\mathcal C$, giving bumpy quantum Hall plateaux, and the longitudinal optical conductivity displays distinct series of Shubnikov--de Haas peaks from transitions within and between the descending and ascending sets of LLs. The dc conductivity arising from disorder broadening in the ultraquantum limit has not been addressed, and it is not obvious a priori how the self-energies of the electron and hole branches organise themselves into it.
 
-The present work computes the longitudinal and Hall dc conductivities of the 2D Dirac cone and of the GNR in the ultraquantum limit, using the Kubo--Bastin formalism, the method of choice for disorder problems of this kind. Unlike that of the Dirac cone, the LLL of the GNR is not pinned at $n=0$~\cite{barati-nlsm-qhe}. Owing to the checkmark spectrum, its index $n_g$ depends on $B$ through the ratio $\rho=2\,\varepsilon_r/\varepsilon_c$, where $\varepsilon_r$ is the energy scale set by the radius of the parent nodal ring and $\varepsilon_c$ is the cyclotron energy, and two levels become degenerate at special values of $\rho$. At each $B$, we identify $n_g(B)$, together with any degeneracy, and apply the Kubo--Bastin formula to that level and its neighbours. As $B$ increases, $n_g(B)$ decreases through successive integers. This migration of the LLL produces a pronounced oscillatory structure in both the longitudinal and the Hall conductivities, for short- as well as long-ranged impurity potentials, in sharp contrast with the smooth monotonic magnetoresistance of the Dirac cone.
+In this paper, we compute the longitudinal and Hall dc conductivities of the 2D Dirac cone and of the GNR in the ultraquantum limit, using the Kubo--Bastin formalism, which is well suited to disorder problems of this kind. Unlike that of the Dirac cone, the LLL of the GNR is not pinned at $n=0$~\cite{barati-nlsm-qhe}. Owing to the checkmark spectrum, its index $n_g$ depends on $B$ through the ratio $\rho=2\,\varepsilon_r/\varepsilon_c$, where $\varepsilon_r$ is the energy scale set by the radius of the parent nodal ring and $\varepsilon_c$ is the cyclotron energy, and two levels become degenerate at special values of $\rho$. At each $B$, we identify $n_g(B)$, together with any degeneracy, and apply the Kubo--Bastin formula to that level and its neighbours. As $B$ increases, $n_g(B)$ decreases through successive integers. This migration of the LLL produces a pronounced oscillatory structure in the longitudinal conductivity and in the FS part of the Hall conductivity, for short- as well as long-ranged impurity potentials, in sharp contrast with the smooth monotonic magnetoresistance of the Dirac cone. The measured Hall response also contains the Fermi-sea part, which we evaluate at the same broadening.
 
-The paper is organised as follows. Sec.~\ref{sec:model-ham} introduces the two model Hamiltonians, their LL spectra, and their eigenstates. Sec.~\ref{secform} sets up the Kubo--Bastin formalism and the self-consistent Born treatment of pointlike, Gaussian, and Yukawa impurity potentials. Sec.~\ref{sec:selrules-ql} derives the velocity matrix elements and the selection rules that determine which LLs contribute to the conductivity of the GNR. Sec.~\ref{secres} presents the longitudinal and Hall conductivities of the GNR, compares them with those of the Dirac cone, and discusses how the errors of Ref.~\cite{dirac-qtm} affect the latter. Sec.~\ref{seccon} summarises our findings and outlines some natural extensions. Appendix~\ref{appcond} derives the spectral form of the Kubo--Bastin conductivity, Appendix~\ref{app:sigmaII} relates it to the clean-limit Fermi-sea contribution of Ref.~\cite{barati-nlsm-qhe}, and Appendix~\ref{appdirac} works out the conductivity of the Dirac cone and compares it with Ref.~\cite{dirac-qtm}. We work in natural units, $\hbar=c=k_B=1$. The field enters through $e\,B$, measured in eV$^2$, with $e\,B=59.16$ eV$^2$ corresponding to $B=1$ Tesla.
+The paper is organised as follows. Sec.~\ref{sec:model-ham} introduces the two model Hamiltonians, their LL spectra, and their eigenstates. Sec.~\ref{secform} sets up the Kubo--Bastin formalism and the self-consistent Born treatment of pointlike, Gaussian, and Yukawa impurity potentials. Sec.~\ref{sec:selrules-ql} derives the velocity matrix elements and the selection rules that determine which LLs contribute to the conductivity of the GNR. Sec.~\ref{secres} presents the FS contributions to the longitudinal and Hall conductivities of the GNR, adds the Fermi-sea term to obtain the total Hall conductivity, and compares the GNR with the Dirac cone, discussing how the errors of Ref.~\cite{dirac-qtm} affect the latter. Sec.~\ref{seccon} summarises our findings and outlines some natural extensions. Appendix~\ref{appcond} derives the spectral form of the Kubo--Bastin conductivity. Appendix~\ref{app:sigmaII} evaluates the Fermi-sea contribution at finite broadening, relates it to the clean-limit result of Ref.~\cite{barati-nlsm-qhe}, and combines it with the FS part. Appendix~\ref{appdirac} works out the conductivities of the Dirac cone, including its Hall response away from charge neutrality, and compares them with Ref.~\cite{dirac-qtm}. We work in natural units, $\hbar=c=k_B=1$. The field enters through $e\,B$, measured in eV$^2$, with $e\,B=59.16$ eV$^2$ corresponding to $B=1$ Tesla.
 
 
 
@@ -125,7 +125,7 @@ We take the field $\boldsymbol B = B\,\hat{\boldsymbol z}$ perpendicular to the 
 a = \frac{1}{\sqrt 2}\,(\xi + \partial_\xi) \,, \quad
 a^\dagger = \frac{1}{\sqrt 2}\,(\xi - \partial_\xi) \,, \quad
 [a,a^\dagger] = 1 \,, \quad
-a^\dagger a\,\phi_n(y\corr{-\ell_B^2\,k_x}) = n\,\phi_n(y\corr{-\ell_B^2\,k_x})\,,
+a^\dagger a\,\phi_n(y -\ell_B^2\,k_x) = n\,\phi_n(y -\ell_B^2\,k_x )\,,
 \end{align}
 where
 \begin{align}
@@ -135,24 +135,28 @@ where
 \end{align}
 is the harmonic-oscillator wavefunction, written in terms of the Hermite polynomial $H_n$ and normalised as $\int dy \, \{\phi_n(y)\}^2 = 1$. Both Hamiltonians depend on $\boldsymbol k$ only through the combinations $k_x + e\,A_x \pm i\,k_y$, which become proportional to $a^\dagger$ and $a$, respectively. Each Bloch Hamiltonian thus turns into a $2\times2$ matrix in $(a,a^\dagger)$ within a fixed $k_x$ sector, whose diagonalisation yields the LLs.
 
-For the Dirac cone, this substitution gives $H_{\rm D} \to \corr{-\,}\omega_B\,(a^\dagger\,\sigma_- + a\,\sigma_+)$, with $\sigma_\pm = (\sigma_x \pm i\,\sigma_y)/2$ and $\omega_B = v_F\,\sqrt{2\,e\,B}$. The LL energies are $E_{n,s} = s\,\omega_B\,\sqrt{n}$, with $n\in\mathbb{Z}^+$ and $s = \pm$, and the eigenspinors are
+For the Dirac cone, this substitution gives $H_{\rm D} \to \corr{-\,}\omega_B\,(a^\dagger\,\sigma_- + a\,\sigma_+)$, with $\sigma_\pm = (\sigma_x \pm i\,\sigma_y)/2$ and $\omega_B = v_F\,\sqrt{2\,e\,B}$. The LL energies are $E_{n,s} = s\,\omega_B\,\sqrt{n}$, with $n=1,2,\dots$ and $s=\pm$, and the eigenspinors are
 \begin{align}
 \label{eq:dirac-eigenspinor}
 |k_x,n,s\rangle = \frac{e^{i\,k_x\,x}}{\sqrt{L_x}}\,
-\frac{1}{\sqrt{2}}
-\begin{bmatrix} \phi_{n-1}(y\corr{-\ell_B^2\,k_x}) \\ \corr{-\,}s\,\phi_n(y\corr{-\ell_B^2\,k_x}) \end{bmatrix} .
+\frac{1}{\sqrt{2}} \begin{bmatrix} 
+\phi_{n-1}(y - \ell_B^2\,k_x) \\ -\,s\,\phi_n(y - \ell_B^2\,k_x) 
+\end{bmatrix} .
 \end{align}
 The anomalous zeroth LL carries no $s$ label, has $E_0=0$, and is given by
 \begin{align}
 \label{eq:dirac-eigenspinor-LLL}
-|k_x,0\rangle = \frac{e^{i\,k_x\,x}}{\sqrt{L_x}}\,(0,\,\phi_0(y\corr{-\ell_B^2\,k_x}))^{\rm T}\,.
+|k_x,0\rangle = \frac{e^{i\,k_x\,x}}{\sqrt{L_x}}
+\begin{bmatrix}
+0 \\ \phi_0(y - \ell_B^2\,k_x)
+\end{bmatrix} .
 \end{align}
 
 For the GNR, the same substitution replaces $k^2/(2\,m^*)$ by $\varepsilon_n \equiv \varepsilon_c\,(n+\tfrac12)$, where $\varepsilon_c = e\,B/m^*$ is the cyclotron energy. Within each $n$-sector, $H_{\rm GNR} \to a_n\,\sigma_x + \Delta\,\sigma_z$, with $a_n\equiv\varepsilon_n-\varepsilon_r$ and $\varepsilon_r = k_0^2/(2\,m^*)$. The LL energies are $E_{n,s} = s\,E_n$, with
 \begin{align}
 \label{eq:gnr-spectrum}
 E_n = \sqrt{ \frac{\varepsilon_c^2} {4}\, ( 2\,n+ 1- \rho )^2+\Delta^2}\,,\quad
-\rho = \frac{2\,\varepsilon_r} {\varepsilon_c} \,, \quad n\in 0 \cup \mathbb{Z}^+ \,,
+\rho = \frac{2\,\varepsilon_r} {\varepsilon_c} \,, \quad n=0,1,2,\dots\,,
 \quad s =\pm\,,
 \end{align}
 and the eigenspinors are
@@ -160,10 +164,10 @@ and the eigenspinors are
 \label{eq:gnr-eigenspinor}
 |k_x,n,s\rangle = \frac{e^{i\,k_x\,x}}{\sqrt{L_x}} \,\frac{1}{\sqrt 2}
 \begin{bmatrix}
-A_n^{s+} \\ s\,\mathrm{sgn}(\sin\theta_n)\,A_n^{s-} \end{bmatrix} \phi_n(y\corr{-\ell_B^2\,k_x}) \,,
+A_n^{s+} \\ s\,\mathrm{sgn}(\sin\theta_n)\,A_n^{s-} \end{bmatrix} \phi_n(y - \ell_B^2\,k_x) \,,
 \quad A_n^{s\pm} = \sqrt{1\pm s\cos\theta_n } \,.
 \end{align}
-Here, $\theta_n = \arctan(a_n/\Delta)$ is the mixing angle, satisfying $\cos\theta_n = \Delta/E_n$ and $\sin\theta_n = a_n/E_n$. Unlike the Dirac spinor, both components of the GNR spinor carry the same orbital $\phi_n$.
+Here, $\theta_n = \arctan\!\left(a_n/\Delta\right)$ is the mixing angle, satisfying $\cos\theta_n = \Delta/E_n$ and $\sin\theta_n = a_n/E_n$. Unlike the Dirac spinor, both components of the GNR spinor carry the same orbital $\phi_n$.
 
 The two spectra differ qualitatively because $\varepsilon_n$ enters $E_n$ of the GNR through $a_n^2$, whereas $\omega_B\sqrt{n}$ sets the Dirac energies directly. The Dirac ladder is monotonic in $n$, while the GNR ladder first decreases and then increases as $\varepsilon_n$ sweeps past $\varepsilon_r$. The latter forms the ``stretched checkmark'' pattern of Ref.~\cite{barati-nlsm-qhe}.
 
@@ -172,22 +176,22 @@ The two spectra differ qualitatively because $\varepsilon_n$ enters $E_n$ of the
 \subsection{Non-monotonic LL structure of the GNR}
 \label{sec:selrules}
 
-Fig.~\ref{figll} shows the LLs of the GNR as functions of $\rho$. The spectrum is symmetric about zero energy, $E_{n,-} = -E_{n,+}$, and has no level inside the gap $(-\Delta,\Delta)$. The lowest positive level, which we call the LLL, minimises $|\rho - 2\,n-1|$ over $n\geq0$. It therefore sits at the index $n_g= \mathrm{nint}\big\{(\rho -1)/2\big\}$, where $\mathrm{nint}(x)$ is the integer closest to $x$, with half-integers rounded down. Depending on $\rho$, the levels are non-degenerate or doubly degenerate:
+Fig.~\ref{figll} shows the LLs of the GNR as functions of $\rho$. The spectrum is symmetric about zero energy, $E_{n,-} = -E_{n,+}$, and has no level inside the gap $(-\Delta,\Delta)$. The lowest positive level, which we call the LLL, minimises $|\rho - 2\,n-1|$ over $n\geq0$. It therefore sits at the index $n_g=\mathrm{nint}\!\left(\frac{\rho-1}{2}\right)$, where $\mathrm{nint}$ denotes the nearest integer, with half-integers rounded down. Depending on $\rho$, the levels are non-degenerate or doubly degenerate:
 \begin{enumerate}
 
 \item Non-integer $\rho$: no LL is degenerate.
 
-\item Odd $\rho=2\,N+1$, with $N \in 0 \cup \mathbb{Z}^+$: the LLL sits at $n_g = N$ with $E_g = \Delta$. Since $(2\,n+ 1- \rho)^2/4 = (n-N)^2$, the levels obey $E_{n_g + N'} = E_{n_g - N'}$. Doubly degenerate pairs therefore flank the LLL symmetrically as long as $n_g - N'\geq 0$, while $E_{n_g + N'}$ is non-degenerate for $N' > n_g$.
+\item Odd $\rho=2\,N+1$, with $N=0,1,2,\dots$: the LLL sits at $n_g = N$ with $E_g = \Delta$. Since $(2\,n+ 1- \rho)^2/4 = (n-N)^2$, the levels obey $E_{n_g + N'} = E_{n_g - N'}$. Doubly degenerate pairs therefore flank the LLL symmetrically as long as $n_g - N'\geq 0$, while $E_{n_g + N'}$ is non-degenerate for $N' > n_g$.
 
 %%%%% fig LLs %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{figure}[t!]
     \centering
 \includegraphics[width= 0.4 \linewidth]{lls}
-\caption{GNR with $m^* = 2 \times 10^4$ eV, $k_0 = 200$ eV, and $\Delta = 34$ meV: LL energies versus $\rho$. The dashed lines mark the gap edges, $\pm\Delta$, and the light vertical lines mark $\rho=2N$.\label{figll}}
+\caption{GNR with $m^* = 2 \times 10^4$ eV, $k_0 = 200$ eV, and $\Delta = 34$ meV: LL energies versus $\rho$. The dashed lines mark the gap edges, $\pm\Delta$, and the light-coloured vertical lines mark $\rho=2N$.\label{figll}}
 \end{figure}
 %%%%%%%%%%
 
-\item Even $\rho = 2\, N$, with $N \in \mathbb{Z}^+$: the indices $n_1 = N-1$ and $n_2 = N$ have the same energy, because $\{2\,(N-1)+1 -\rho \}^2 = (2\,N+1 -\rho )^2 = 1$, and form a doubly degenerate LLL. Since $(2\,n+ 1- \rho)^2 = \{2\,(n-N)+1\}^2$, the levels obey $E_{n_1 + N'} = E_{n_1+1 - N'}$. Doubly degenerate pairs therefore flank the LLL pair as long as $n_1+1 - N' \geq 0$, while $E_{n_1 + N'}$ is non-degenerate for $N' > n_1 + 1$.
+\item Even $\rho = 2\, N$, with $N=1,2,\dots$: the indices $n_1 = N-1$ and $n_2 = N$ have the same energy, because $\{2\,(N-1)+1 -\rho \}^2 = (2\,N+1 -\rho )^2 = 1$, and form a doubly degenerate LLL. Since $(2\,n+ 1- \rho)^2 = \{2\,(n-N)+1\}^2$, the levels obey $E_{n_1 + N'} = E_{n_1+1 - N'}$. Doubly degenerate pairs therefore flank the LLL pair as long as $n_1+1 - N' \geq 0$, while $E_{n_1 + N'}$ is non-degenerate for $N' > n_1 + 1$.
 
 \end{enumerate}
 We denote the set of LLL indices by $\lbrace n_g \rbrace$, with $s=+$ and energy $E_g$. It contains $n_g$ alone for $\rho\neq2N$, and $\lbrace n_1, n_2 \rbrace$ for $\rho = 2N$.
@@ -220,7 +224,7 @@ where $c_n^\dagger$ ($c_n$) creates (annihilates) a fermion in $|n\rangle$. The 
 \frac{f_n-f_m}{E_m-E_n} \; \frac{ \langle m|\,j_\nu\,|n\rangle \,\langle n| \, j_\mu\, |m\rangle }
 {\omega+i \, \eta-( E_m- E_n)}\,,
 \end{align}
-where $f(E) = \{e^{\beta\,(E-\upmu)}+1\}^{-1}$ is the Fermi--Dirac distribution and $f_n \equiv f (E_n)$. For a Bloch Hamiltonian $H(\boldsymbol k)$, $\boldsymbol{j} = -e\,\boldsymbol v$ with $\boldsymbol v=\nabla_{\boldsymbol k} H(\boldsymbol k)$. For the longitudinal component, the matrix elements and occupation factors in the sum are real. Using $u=\omega-(E_m-E_n)$ and $1/(u +i\,\eta)= \mathcal{P}(1/u)-i\,\pi\,\delta(u)$, and relabelling $m\leftrightarrow n$, we obtain
+where $f(E) = \{e^{\beta\,(E-\upmu)}+1\}^{-1}$ is the Fermi--Dirac distribution and $f_n \equiv f (E_n)$. For a Bloch Hamiltonian $H(\boldsymbol k)$, $\boldsymbol{j} = -e\,\boldsymbol v$ with $\boldsymbol v=\nabla_{\boldsymbol k} H(\boldsymbol k)$. For the longitudinal component, the matrix elements and occupation factors in the sum are real. Using $\{\omega+i\,\eta-(E_m-E_n)\}^{-1}=\mathcal P\{\omega-(E_m-E_n)\}^{-1}-i\,\pi\,\delta\{\omega-(E_m-E_n)\}$ and relabelling $m\leftrightarrow n$, we obtain
 \begin{align}
 \mathrm{Re}[\sigma_{xx}(\omega)]
 =\frac{\pi \, e^2}{\mathcal V} \sum_{m,n} \frac{f_m-f_n}{E_n-E_m}\,
@@ -234,14 +238,15 @@ In the dc limit, only the real (dissipative) part contributes, and we write $\si
 \subsection{Kubo--Bastin description}
 \label{sec:kubo}
 
-We evaluate the disorder-averaged Green's functions within the SCBA~\cite{ando-scba, giamarchi-scba}, which is appropriate for weak short-ranged impurity-scatterings. In the ultraquantum limit, the SCBA sum over intermediate states is truncated to the LLL, which dominates the spectral weight at $\upmu$. Only the LLL self-energy is then determined self-consistently. The levels flanking the LLL acquire their self-energies by scattering into the already broadened LLL, and these are evaluated non-self-consistently, as detailed in Sec.~\ref{secdis}. We retain only the bare-bubble contribution to the current--current correlation function and neglect the ladder vertex corrections.\footnote{Ladder diagrams describe repeated impurity-scattering events that renormalise the current vertex. Summing them is equivalent to solving the Bethe--Salpeter equation for the dressed current vertex~\cite{mahan, bruus}.} For weak disorder in a magnetic field and at $T=0$, or more generally for $T/\upmu\ll 1$, these corrections are subleading~\cite{mermin}. Within these approximations, the dc conductivity takes the Kubo--Bastin form~\cite{bruus, mahan, rammer}
+We evaluate the disorder-averaged Green's functions within the SCBA~\cite{ando-scba, giamarchi-scba}, which is appropriate for weak short-ranged impurity scattering. In the ultraquantum limit, the SCBA sum over intermediate states is truncated to the LLL, which dominates the spectral weight at $\upmu$. Only the LLL self-energy is then determined self-consistently. The levels flanking the LLL acquire their self-energies by scattering into the already broadened LLL, and these are evaluated non-self-consistently [cf. Eq.~\eqref{eqsel_LLL}]. We retain only the bare-bubble contribution to the current--current correlation function and neglect the ladder vertex corrections.\footnote{Ladder diagrams describe repeated impurity-scattering events that renormalise the current vertex. Summing them is equivalent to solving the Bethe--Salpeter equation for the dressed current vertex~\cite{mahan, bruus}.} For weak disorder in a magnetic field and at $T=0$, or more generally for $T/\upmu\ll 1$, these corrections are subleading~\cite{mermin}. Within these approximations, the dc conductivity takes the Kubo--Bastin form~\cite{bruus, mahan, rammer}
 \begin{align}
 \label{eq:KB}
 \sigma_{\mu \nu} = \frac{e^2}{2\,\pi\, \mathcal{V}}
 \int dE \left( -\frac{\partial f}{\partial E} \right)
-\mathrm{Re}\,\mathrm{Tr} \!\left[ \corr{v_\mu} \,G^R(E) \,\corr{v_\nu} \left\{G^A(E)-G^R(E)\right\} \right] ,
+\mathrm{Re}\,\mathrm{Tr} \!\left[  v_\mu \,G^R(E) \,v_\nu \left\{G^A(E)-G^R(E)\right\} \right] ,
 \end{align}
-where $G^{R}$ ($G^{A}$) denotes the disorder-averaged retarded (advanced) Green's function. This is the Fermi-surface term $\sigma^{\rm I}_{\mu\nu}$ of the Smr\v{c}ka--\v{S}treda decomposition~\cite{smrcka, bonbien_manchon}, which coincides with the full conductivity for $\mu=\nu$. For $\mu=\nu$, the retarded--retarded part supplies half of the result at the centre of a LL. For $\mu\neq\nu$, it vanishes identically in the LL problems considered here (see Appendix~\ref{appcond}).
+%%%%%%%%%%%%%%%%%%%%
+where $G^{R}$ ($G^{A}$) denotes the disorder-averaged retarded (advanced) Green's function. This is the FS term $\sigma^{\rm I}_{\mu\nu}$ of the Smr\v{c}ka--\v{S}treda decomposition~\cite{smrcka, bonbien_manchon}, which coincides with the full conductivity for $\mu=\nu$. For $\mu\neq\nu$, the Fermi-sea term $\sigma^{\rm II}_{\mu\nu}$ has to be added, and we treat it in Sec.~\ref{sectotal} and Appendix~\ref{app:sigmaII}. Accordingly, we denote the Hall result obtained from Eq.~\eqref{eq:KB} by $\sigma_{yx}^{\rm I}$. For $\mu=\nu$, the retarded--retarded part supplies half of the result at the centre of a LL. For $\mu\neq\nu$, it vanishes identically in the LL problems considered here (see Appendix~\ref{appcond}).
 
 The spectral function of the $n$th LL is
 \begin{align}
@@ -252,7 +257,7 @@ whose width is set by the disorder broadening $\Gamma \sim 1/\tau$, with $\tau$ 
 \label{eq:sig-general}
 & \sigma_{xx} (\upmu) = \frac{e^2}{4\,\pi\,\mathcal V}
 \sum_{n,m}|\langle n|v_x|m\rangle|^2\,\mathcal A_m(\upmu)\,\mathcal A_n(\upmu)\,,\quad
-\corr{\sigma_{yx}} (\upmu) = -\,\frac{e^2}{8\,\pi\,\mathcal V}\sum_{n,m}\,\mathrm{sgn}(m-n)\,
+\sigma_{yx}^{\rm I} (\upmu) = \frac{ -\, e^2}{8\,\pi\,\mathcal V}\sum_{n,m}\,\mathrm{sgn}(m-n)\,
 |\langle n|v_x|m\rangle|^2\,
 \Big\{\mathcal B_m(\upmu)\,\mathcal A_n(\upmu) - \mathcal A_m(\upmu)\,\mathcal B_n(\upmu)\Big\}\,,
 \nn
@@ -262,7 +267,7 @@ whose width is set by the disorder broadening $\Gamma \sim 1/\tau$, with $\tau$ 
 D_n(\upmu) \equiv \upmu - E_n - \mathrm{Re}[\Sigma^R_n(\upmu)]\,,\quad
 \Gamma_{n}(\upmu) = - \,\mathrm{Im}[\Sigma^R_{n}(\upmu) ] \,,
 \end{align}
-where $\Sigma^R_{n}(\upmu)$ is the retarded self-energy of the $n$th LL, and the relation between the $v_y$ and $v_x$ matrix elements of Eq.~\eqref{eq:vyvx_matrix_element} has been used. \corr{Rotational symmetry about $\hat{\boldsymbol z}$ gives $\sigma_{xy}=-\,\corr{\sigma_{yx}}$, and we quote the Hall response through $\corr{\sigma_{yx}}$.} The form of $\corr{\sigma_{yx}}$ is not specific to the GNR. It follows from Eq.~\eqref{eq:KB} once the velocity matrix elements satisfy Eq.~\eqref{eq:vyvx_matrix_element}, which holds for the Dirac LLs as well, and the model dependence enters only through the LL spectrum and the matrix elements. We drop the superscript $R$ of $\Sigma^R_{n}$ henceforth.
+where $\Sigma^R_{n}(\upmu)$ is the retarded self-energy of the $n$th LL, and the relation between the $v_y$ and $v_x$ matrix elements of Eq.~\eqref{eq:vyvx_matrix_element} has been used. Rotational symmetry about $\hat{\boldsymbol z}$ gives $\sigma_{xy}=-\, \sigma_{yx} $, and we characterise the Hall response through $\sigma_{yx}$. The form of $ \sigma_{yx}^{\rm I} $ holds for the Dirac LLs as well, because their velocity matrix elements also satisfy Eq.~\eqref{eq:vyvx_matrix_element}, and the model dependence enters only through the LL spectrum and the matrix elements. We drop the superscript $R$ of $\Sigma^R_{n}$ henceforth.
 
 In the ultraquantum limit, the LLL is partially occupied and $\upmu \simeq E_g$. The effective integration window is then set by the disorder broadening $\Gamma$ rather than by thermal smearing, and the above forms remain accurate as long as $T \lesssim \Gamma$. Eq.~\eqref{eq:sig-general} applies to disorder models that, after ensemble averaging, preserve translational invariance and rotational isotropy, such that the Green's functions remain diagonal in the eigenbasis of the clean Hamiltonian.
 
@@ -271,19 +276,19 @@ In the ultraquantum limit, the LLL is partially occupied and $\upmu \simeq E_g$.
 \subsection{Disorder-induced self-energy}
 \label{secdis}
 
-The disorder-averaged Green's function $\langle G_{\alpha\alpha'}(\varepsilon)\rangle$ is related to the unperturbed one, $G^{(0)}_\alpha(\varepsilon) = (\varepsilon - E_\alpha)^{-1}$, via Dyson's equation~\cite{ando-scba}
+The disorder-averaged Green's function $\langle G_{\alpha\alpha'}(E)\rangle$ is related to the unperturbed one, $G^{(0)}_\alpha(E) = (E - E_\alpha)^{-1}$, via Dyson's equation~\cite{ando-scba}
 \begin{align}
-\langle G_{\alpha\alpha'}(\varepsilon)\rangle = \delta_{\alpha\alpha'} G^{(0)}_\alpha(\varepsilon)
-+ G^{(0)}_\alpha(\varepsilon)\sum_{\alpha''}\Sigma_{\alpha\alpha''}(\varepsilon)\langle G_{\alpha''\alpha'}(\varepsilon)\rangle\,,
+\langle G_{\alpha\alpha'}(E)\rangle = \delta_{\alpha\alpha'} G^{(0)}_\alpha(E)
++ G^{(0)}_\alpha(E)\sum_{\alpha''}\Sigma_{\alpha\alpha''}(E)\langle G_{\alpha''\alpha'}(E)\rangle\,,
 \end{align}
 where $\alpha \equiv (n, k_x)$ collects the quantum numbers and $E_\alpha$ is the clean LL energy. The disorder average involves the impurity correlator
 \begin{align}
 \overline{ V (\boldsymbol{r}) \,V (\boldsymbol{\tilde r} ) } =
 n_{\rm imp} \int \frac{d^2\boldsymbol{q}}{(2\,\pi)^2} \,
 e^{i\, \boldsymbol{q}\cdot (\boldsymbol{r} - \boldsymbol{\tilde r})}\,
-u (\boldsymbol{q} ) \,u (- \boldsymbol{q} )\,,
+\mathcal U(\boldsymbol{q} ) \,\mathcal U(- \boldsymbol{q} )\,,
 \end{align}
-where $n_{\rm imp}$ is the impurity density and $u (\boldsymbol{q} ) = u ( |\boldsymbol{q}|)$ is the Fourier transform of an isotropic impurity potential. The self-energy involves the matrix element
+where $n_{\rm imp}$ is the impurity density and $\mathcal U(\boldsymbol{q} ) = \mathcal U( |\boldsymbol{q}|)$ is the Fourier transform of an isotropic impurity potential. The self-energy involves the matrix element
 \begin{align}
 \label{eqmat00}
 \mathcal{M}_{k_x, k_x'}^{n, n'} = \overline{\langle k_x', n'| V(\boldsymbol{r}) \, |k_x, n \rangle \,
@@ -292,26 +297,26 @@ where $n_{\rm imp}$ is the impurity density and $u (\boldsymbol{q} ) = u ( |\bol
 Within the SCBA, the proper self-energy is~\cite{ando-scba}
 \begin{align}
 \label{eqselinit}
-\Sigma_{n} (\varepsilon) = \sum_{n'} K_{nn'}\, G_{n'} (\varepsilon) \,,\quad
-G_n (\varepsilon) = \frac{1}{ \varepsilon - E_{n}- \Sigma_{n} (\varepsilon)} \,,\quad
+\Sigma_{n} (E) = \sum_{n'} K_{nn'}\, G_{n'} (E) \,,\quad
+G_n (E) = \frac{1}{ E - E_{n}- \Sigma_{n} (E)} \,,\quad
 K_{nn'}\equiv L_x \int \frac{ dk_x'} {2 \, \pi} \, \mathcal{M}_{k_x, k_x'}^{n, n'} \,.
 \end{align}
-Translational invariance, recovered after the impurity average, makes $\Sigma$ diagonal in $k_x$ and in the LL index $n$~\cite{ando-scba,giamarchi-scba}. The kernel $K_{nn'}$ is independent of $k_x$, and $\Sigma_n$ and $G_n$ are functions of $\varepsilon$ alone. In addition, vertex corrections to the conductivity vanish for short-ranged (white-noise) scatterers~\cite{ando-scba}.
+Translational invariance, recovered after the impurity average, makes $\Sigma$ diagonal in $k_x$ and in the LL index $n$~\cite{ando-scba,giamarchi-scba}. The kernel $K_{nn'}$ is independent of $k_x$, and $\Sigma_n$ and $G_n$ are functions of $E$ alone. In addition, vertex corrections to the conductivity vanish for short-ranged (white-noise) scatterers~\cite{ando-scba}.
 
-For $\upmu \simeq E_g$, the sum over $n'$ in Eq.~\eqref{eqselinit} is then dominated by the term $n' = n_g$, evaluated at the single energy $\upmu$, as justified by the $T\to0$ collapse of the energy integral onto $E=\upmu$ (see Appendix~\ref{appcond}). This gives
+For $\upmu \simeq E_g$, the sum over $n'$ in Eq.~\eqref{eqselinit} is dominated by the term $n' = n_g$, evaluated at the single energy $\upmu$, as justified by the $T\to0$ collapse of the energy integral onto $E=\upmu$ (see Appendix~\ref{appcond}). This gives
 \begin{align}
 \label{eqsel_LLL}
 \Sigma_{n}(\upmu) \approx
 \frac{ K_{n n_g} } {\upmu - E_g - \Sigma_{ n_g} (\upmu)}
 \approx -\,\frac{ K_{n n_g} } {\Sigma_{ n_g} (\upmu)}\,.
 \end{align}
-For $n=n_g$, Eq.~\eqref{eqsel_LLL} is a self-consistent equation for $\Sigma_{n_g}(\upmu)$. For a neighbouring level $n\neq n_g$, it gives $\Sigma_n(\upmu)$ directly in terms of the already determined $\Sigma_{n_g}(\upmu)$. Since $\upmu$ cuts $E_g$ and not the energy of the neighbour, the linewidth of the neighbour is generated by scattering into the LLL, whose spectral weight dominates near $\upmu$ for well-separated LLs, and it is not to be solved self-consistently, in contrast with Ref.~\cite{dirac-qtm} (see Appendix~\ref{appdirac}). Both truncated equations replace $\upmu-E_g-\Sigma$ by $-\Sigma$, and they take the form $\Sigma_a = -\sum_b K_{ab}/\Sigma_b$ with real coefficients $K_{ab}$. Substituting $\Sigma_b=-i\,\Gamma_b$ turns them into real equations for the $\Gamma_b$, and hence $\mathrm{Re}[\Sigma_{n}(\upmu)]=0$ throughout this truncation scheme.
+For $n=n_g$, Eq.~\eqref{eqsel_LLL} is a self-consistent equation for $\Sigma_{n_g}(\upmu)$. For a neighbouring level $n\neq n_g$, it gives $\Sigma_n(\upmu)$ directly in terms of the already determined $\Sigma_{n_g}(\upmu)$. Since $\upmu$ cuts $E_g$ and not the energy of the neighbour, the linewidth of the neighbour is generated by scattering into the LLL, whose spectral weight dominates near $\upmu$ for well-separated LLs. It is therefore not to be solved self-consistently, in contrast with Ref.~\cite{dirac-qtm} (see Appendix~\ref{appdirac}). Both truncated equations replace $\upmu-E_g-\Sigma_{n_g}$ by $-\Sigma_{n_g}$, and they take the form $\Sigma_a = -\sum_b K_{ab}/\Sigma_b$ with real coefficients $K_{ab}$. Substituting $\Sigma_b=-i\,\Gamma_b$ turns them into real equations for the $\Gamma_b$, and hence $\mathrm{Re}[\Sigma_{n}(\upmu)]=0$ throughout this truncation scheme.
 
 For the two-band Hamiltonians, the quantum numbers extend to $\alpha \equiv (n, s, k_x)$, and the SCBA self-energy reads
 \begin{align}
-\Sigma_{n,s}(\varepsilon) = L_x \sum_{n',s'} \int \frac{dk_x'}{2 \, \pi}\;
-\mathcal{M}^{n,s;\,n',s'}_{k_x,k_x'}\; G_{n',s'}(\varepsilon)\,,\quad
-G_{n,s}(\varepsilon) = \frac{1}{\varepsilon - s\,E_n - \Sigma_{n,s}(\varepsilon)}\,,
+\Sigma_{n,s}(E) = L_x \sum_{n',s'} \int \frac{dk_x'}{2 \, \pi}\;
+\mathcal{M}^{n,s;\,n',s'}_{k_x,k_x'}\; G_{n',s'}(E)\,,\quad
+G_{n,s}(E) = \frac{1}{E - s\,E_n - \Sigma_{n,s}(E)}\,,
 \end{align}
 with the matrix element
 \begin{align}
@@ -331,16 +336,16 @@ The spinors $(n,+)$ and $(n,-)$ are orthogonal, and $F(n,-;n,+)=0$. A scalar imp
 \label{eq:Gamma-master}
 \Gamma_{n,s}(\upmu) = \sum_{n_0\in\{n_g\}} \frac{K_{n n_0}\,F(n,s;n_0,+)}{\Gamma_{n_0,+}(\upmu)}\,.
 \end{align}
-For a member of the LLL set, Eq.~\eqref{eq:Gamma-master} is self-consistent, and for a degenerate pair it couples the two linewidths. For every other level, it gives the linewidth in terms of those of the LLL set. For a non-degenerate LLL and pointlike impurities, for which $K_{nn'}$ is independent of the indices, Eq.~\eqref{eq:Gamma-master} gives $\Gamma_{n_g\pm1,+}=\Gamma_{n_g,+}\,f_\pm$, with $f_\pm\equiv F(n_g\pm1,+;n_g,+)<1$. The pseudospin texture thus makes a neighbour narrower than the LLL, even for white-noise disorder.
+For a member of the LLL set, Eq.~\eqref{eq:Gamma-master} is self-consistent, and for a degenerate pair it couples the two linewidths. For every other level, it gives the linewidth in terms of those of the LLL set. For a non-degenerate LLL and pointlike impurities, for which $K_{nn'}$ is independent of the indices, Eq.~\eqref{eq:Gamma-master} gives $\Gamma_{n_g\pm1,+}=\Gamma_{n_g,+}\,F_\pm$, with $F_\pm\equiv F(n_g\pm1,+;n_g,+)<1$. The pseudospin texture thus makes a neighbour narrower than the LLL, even for white-noise disorder.
 
 %%%%%%%%%%%%%%%%%
 
 \subsection{Impurity potentials}
 \label{sec:disorder-comparison}
 
-The physical consequences of the disorder type enter only through the kernels $K_{nn'}$, which depend on the Fourier transform of the impurity potential. The selection of the participating LLs (Sec.~\ref{sec:selrules-ql}) is set by the spectrum and is insensitive to the disorder type. We consider three potentials.
+The physical consequences of the disorder type enter only through the kernels $K_{nn'}$, which depend on the Fourier transform of the impurity potential. The selection of the participating LLs [cf. Eq.~\eqref{eq:vx_matrix_element}] is set by the spectrum and is insensitive to the disorder type. We consider three potentials.
 
-Pointlike impurities, $V (\boldsymbol{r}-\boldsymbol{r}_i)= V_0 \, \delta^{2}(\boldsymbol{r}-\boldsymbol{r}_i)$, have $u (\boldsymbol{q}) = V_0$. The impurity correlator is then constant in momentum space, equal to $n_{\rm imp}\,V_0^2$, which defines white-noise disorder. For a single band,
+Pointlike impurities, $V (\boldsymbol{r}-\boldsymbol{r}_i)= V_0 \, \delta^{2}(\boldsymbol{r}-\boldsymbol{r}_i)$, have $\mathcal U(\boldsymbol{q}) = V_0$. The impurity correlator is then constant in momentum space, equal to $n_{\rm imp}\,V_0^2$, which defines white-noise disorder. For a single band,
 %%%%%%%%%%%%%%%%%%%%
 \begin{align}
 \mathcal{M}_{k_x, k_x'}^{n, n'} &
@@ -366,10 +371,10 @@ Long-ranged potentials extend over length scales comparable to or larger than th
 \begin{align}
 V(\boldsymbol{r} - \boldsymbol{r}_i ) = \frac{V_0}{2 \, \pi\,R^2}
 \, e^{-\frac{ (\boldsymbol{r}-\boldsymbol{r}_i)^2}{2\, R^2}}\,,\quad
-u(\boldsymbol{q}) = V_0 \, e^{-\frac{\boldsymbol{q}^2 \, R^2} {2} }\,,
+\mathcal U(\boldsymbol{q}) = V_0 \, e^{-\frac{\boldsymbol{q}^2 \, R^2} {2} }\,,
 \label{eq:gaussian-pot}
 \end{align}
-where $R$ is the range and $V_0$ the strength. It reduces to the pointlike potential for $R \to 0$. Momentum transfers $|\boldsymbol{q}| \gg 1/R$ are exponentially suppressed, and the impurity correlator involves $u(\boldsymbol{q})\,u(-\boldsymbol{q}) = V_0^2 \,e^{-\boldsymbol{q}^2 \,R^2}$. With $\boldsymbol q=(q_x,q_y)$ and $q_x = k_x - k_x'$, the matrix element factorises as
+where $R$ is the range and $V_0$ the strength. It reduces to the pointlike potential for $R \to 0$. Momentum transfers $|\boldsymbol{q}| \gg 1/R$ are exponentially suppressed, and the impurity correlator involves $\mathcal U(\boldsymbol{q})\,\mathcal U(-\boldsymbol{q}) = V_0^2 \,e^{-\boldsymbol{q}^2 \,R^2}$. With $\boldsymbol q=(q_x,q_y)$ and $q_x = k_x - k_x'$, the matrix element factorises as
 \begin{align}
 \mathcal{M}_{k_x, k_x'}^{n,n'} =\frac{n_{\rm imp}\,V_0^2}{L_x}\int\frac{dq_y}{2\,\pi}\,e^{-\boldsymbol{q}^2 \,R^2}
 \left|I^{n,n'}(k_x,k_x')\right|^2 ,\quad
@@ -379,11 +384,11 @@ I^{n, n'} (k_x, k_x') = \int_{-\infty}^{\infty} dy \, e^{i \,q_y\, y} \,
 \end{align}
 The momentum transfer $q_x$ fixes the separation $\ell_B^2\,q_x$ of the two guiding centres, while $q_y$ enters through the overlap $I^{n,n'}$ of the two Landau wavefunctions. The overlap follows from the identity
 \begin{align}
-\int_{-\infty}^{\infty} d\xi \, e^{-\xi^2} H_m(\xi + z_1) \, H_n(\xi + z_2)
-= 2^n \,\sqrt{\pi} \,m! \, z_2^{n-m} \,L_m^{n-m}(-2z_1 z_2) \text{ for } m \le n,
+\int_{-\infty}^{\infty} d\xi \, e^{-\xi^2} H_m(\xi + \mathsf z_1) \, H_n(\xi + \mathsf z_2)
+= 2^n \,\sqrt{\pi} \,m! \, \mathsf z_2^{n-m} \,L_m^{n-m}(-2\,\mathsf z_1\,\mathsf z_2) \text{ for } m \le n,
 \label{eq:hermite-identity}
 \end{align}
-where $L_m^{k}$ denotes the associated Laguerre polynomial. With $\xi = y/\ell_B$, $z_1 = -y_{k_x}^0/\ell_B$, and $z_2 = -y_{k_x'}^0/\ell_B$, we obtain
+where $L_m^{\,n-m}$ denotes the associated Laguerre polynomial. With $\xi = y/\ell_B$, $\mathsf z_1 = -y_{k_x}^0/\ell_B$, and $\mathsf z_2 = -y_{k_x'}^0/\ell_B$, we obtain
 \begin{align}
 & I^{n, n'} (k_x, k_x') = e^{i \,q_y \,\bar{y}} \, e^{-|Q|^2/4}
 \sqrt{\frac{n_< !}{n_> !}} \, \left( \frac{Q}{\sqrt{2}} \right)^{n_> - n_<}
@@ -401,29 +406,26 @@ This is the standard LL form factor of the quantum Hall literature~\cite{girvin-
 \left\{ L_{n_<}^{\,n_>-n_<} \!\left( \frac{\ell_B^2 \, \varsigma^2 }{2} \right) \right\}^2 .
 \label{eq:overlap-squared}
 \end{align}
-Multiplied by $e^{-\boldsymbol{q}^2 \,R^2}$, the exponentials combine into $e^{-A\,\varsigma^2}$, with $A=R^2+\ell_B^2/2$. Hence,
+Multiplied by $e^{-\boldsymbol{q}^2 \,R^2}$, the exponentials combine into $e^{-S\,\ell_B^2\,\varsigma^2/2}$, with $S\equiv1+2\,R^2/\ell_B^2$. Hence,
 \begin{align}
 \int\frac{dk_x'}{2 \, \pi}\int\frac{dq_y}{2 \, \pi} \,e^{-\, R^2\,\varsigma^2}
 \left|I^{n,n'}(k_x,k_x')\right|^2
 = \frac{n_<!}{n_>!} \, I_2\,,\quad
 I_2 = \int\frac{dk_x'}{2 \, \pi} \int\frac{dq_y}{2 \, \pi}\,
-e^{ -A \,\varsigma^2 }\, u^{n_>-n_<} \left\{ L_{n_<}^{\,n_>-n_<} (u ) \right\}^2,\quad
-u=\frac{\ell_B^2 \, \varsigma^2} {2} \,.
+e^{ -S \,\mathsf u }\, \mathsf u^{\,n_>-n_<} \left\{ L_{n_<}^{\,n_>-n_<} (\mathsf u ) \right\}^2,\quad
+\mathsf u=\frac{\ell_B^2 \, \varsigma^2} {2} \,.
 \label{eq:double-integral-setup}
 \end{align}
-In polar coordinates, $(k_x-k_x', q_y) = \varsigma \,(\cos\phi, \sin\phi)$, the angular integral is trivial, and the substitution of $u$ gives
+In polar coordinates, $(k_x-k_x', q_y) = \varsigma \,(\cos\chi, \sin\chi)$, the angular integral is trivial, and $\varsigma\,d\varsigma=d\mathsf u/\ell_B^2$. Therefore,
 \begin{align}
-I _2 = \frac{1}{2 \, \pi} \int_0^\infty d\varsigma \, \varsigma \, e^{-A\,\varsigma^2}
- \left(\frac{\ell_B^2 \,\varsigma^2}{2}\right)^{n_>-n_<}
- \left\{L_{n_<}^{n_>-n_<}\!\left(\frac{\ell_B^2\, \varsigma^2}{2}\right)\right\}^2
-= \frac{1}{2\,\pi \,\ell_B^2} \int_0^\infty du \, e^{-\frac{2A}{\ell_B^2} u} \,
-u^{n_>-n_<} \, \{L_{n_<}^{n_>-n_<}(u)\}^2 \,.
+I _2 = \frac{1}{2 \, \pi \,\ell_B^2} \int_0^\infty d\mathsf u \, e^{-S\,\mathsf u} \,
+\mathsf u^{\,n_>-n_<} \, \left\{L_{n_<}^{\,n_>-n_<}(\mathsf u)\right\}^2 \,.
 \end{align}
 The remaining integral has the closed form
 \begin{align}
-& \int_0^\infty d \tilde x \,e^{-\, \tilde x \,\left(\Upsilon+\frac{b_1+ b_2}{2}\right)}
-\,\tilde x^{\tilde \mu}\,
-L_{\tilde k}^{\tilde \mu}(b_1\, \tilde x)\,L_{\tilde k}^{\tilde \mu}(b_2\, \tilde x)
+& \int_0^\infty d w \,e^{-\, w \,\left(\Upsilon+\frac{b_1+ b_2}{2}\right)}
+\,w^{\tilde \mu}\,
+L_{\tilde k}^{\tilde \mu}(b_1\, w)\,L_{\tilde k}^{\tilde \mu}(b_2\, w)
 =
 \frac{\Gamma_{\rm f}(1+{\tilde \mu}+ {\tilde k})} {{\tilde k}!}\,\frac{c_2^{{\tilde k}}}
 {c_0^{1+{\tilde \mu}+ {\tilde k}}}
@@ -432,7 +434,7 @@ L_{\tilde k}^{\tilde \mu}(b_1\, \tilde x)\,L_{\tilde k}^{\tilde \mu}(b_2\, \tild
 \nn & c_0 = \Upsilon + \frac{b_1+b_2}{2}\,, \quad c_2 = \Upsilon - \frac{b_1+b_2}{2}\,, \quad
 c_1^2 = c_0 \,c_2 + 2\,b_1 \,b_2\,,
 \end{align}
-where $P_n^{(\alpha,\beta)}(\tilde y) = \frac{(\alpha+1)_n}{n!}\, {}_2F_1\!\left( -n,\, n+\alpha+\beta+1;\, \alpha+1;\, \frac{1-{\tilde y}}{2} \right)$ is the Jacobi polynomial, and $(a)_n=\Gamma_{\rm f}(a+n)/\Gamma_{\rm f}(a)$ is the Pochhammer symbol, with $\Gamma_{\rm f}$ the Gamma function. We set $b_1 = b_2 = 1$, ${\tilde \mu} = n_> - n_<$, ${\tilde k} = n_<$, and $\Upsilon = S-1$, with $S \equiv 2\,A/\ell_B^2 = 2\,R^2/\ell_B^2 + 1$. This gives $c_0 = S$, $c_2 = S-2$, and $c_1^2 = S\,(S-2)+2$. The factor $n_<!/n_>!$ of Eq.~\eqref{eq:double-integral-setup} cancels against $\Gamma_{\rm f}(1+{\tilde \mu}+{\tilde k})/{\tilde k}! = n_>!/n_<!$, and we obtain
+where $P_{\tilde k}^{(\tilde \mu,0)}(\mathsf W) = \frac{(\tilde \mu+1)_{\tilde k}}{\tilde k!}\, {}_2F_1\!\left( -\tilde k,\, \tilde k+\tilde \mu+1;\, \tilde \mu+1;\, \frac{1-\mathsf W}{2} \right)$ is the Jacobi polynomial, and $(\tilde \mu+1)_{\tilde k}=\Gamma_{\rm f}(\tilde \mu+1+\tilde k)/\Gamma_{\rm f}(\tilde \mu+1)$ is the Pochhammer symbol, with $\Gamma_{\rm f}$ the Gamma function. We set $b_1 = b_2 = 1$, ${\tilde \mu} = n_> - n_<$, ${\tilde k} = n_<$, and $\Upsilon = S-1$. This gives $c_0 = S$, $c_2 = S-2$, and $c_1^2 = S\,(S-2)+2$. The factor $n_<!/n_>!$ of Eq.~\eqref{eq:double-integral-setup} cancels against $\Gamma_{\rm f}(1+{\tilde \mu}+{\tilde k})/{\tilde k}! = n_>!/n_<!$, and we obtain
 \begin{align}
 \label{eq:self-energy-final}
 K_{nn'}
@@ -446,20 +448,20 @@ Charged impurities screened over the length $\kappa^{-1}$ are modelled by the Yu
 V(\boldsymbol{r}- \boldsymbol{r}_i) =
  \frac{e^2}{\epsilon}\,\frac{e^{-\,\kappa \,|\boldsymbol{r}-\boldsymbol{r}_i|}}
  {|\boldsymbol{r}-\boldsymbol{r}_i|}\,,\quad
-u(\boldsymbol{q}) = \frac{2\,\pi\, e^2} {\epsilon \, \sqrt{ {\boldsymbol q}^2 + \kappa^2}} \,,\quad
-u(\boldsymbol q) \,u(-\boldsymbol q) =\frac{ {\tilde V_0}^2} { {\boldsymbol q}^2 + \kappa^2 }
+\mathcal U(\boldsymbol{q}) = \frac{2\,\pi\, e^2} {\epsilon \, \sqrt{ {\boldsymbol q}^2 + \kappa^2}} \,,\quad
+\mathcal U(\boldsymbol q) \,\mathcal U(-\boldsymbol q) =\frac{ {\tilde V_0}^2} { {\boldsymbol q}^2 + \kappa^2 }
 \,, \quad {\tilde V_0} = \frac{2\,\pi\, e^2} {\epsilon}\,,
 \label{eq:yukawa-pot}
 \end{align}
-where $\kappa$ is the inverse screening length and $\epsilon$ is the effective permittivity. In Gaussian units with $\hbar=c=1$, $e^2=\alpha\simeq1/137$. The potential approaches the bare Coulomb potential for $\kappa \to 0$ and becomes short-ranged for $\kappa \to \infty$. Since the integrand depends only on $|\boldsymbol q|$, the kernel is written directly in terms of the LL form factor of Eq.~\eqref{eq:overlap-squared}. In polar coordinates, with $u = \ell_B^2 \,{\boldsymbol q}^2/2$,
+where $\kappa$ is the inverse screening length and $\epsilon$ is the effective permittivity. In Gaussian units with $\hbar=c=1$, $e^2=\alpha\simeq1/137$. The potential approaches the bare Coulomb potential for $\kappa \to 0$ and becomes short-ranged for $\kappa \to \infty$. Since the integrand depends only on $|\boldsymbol q|$, the kernel is written directly in terms of the LL form factor of Eq.~\eqref{eq:overlap-squared}. In polar coordinates, with $\mathsf u = \ell_B^2 \,{\boldsymbol q}^2/2$,
 \begin{align}
 K_{nn'} &= n_{\rm imp}
 \int\frac{d^2\boldsymbol q}{(2\,\pi)^2}\,
 \frac{ {\tilde V_0}^2 }{ \kappa^2+{\boldsymbol q}^2 } \, \frac{n_<!}{n_>!}\,
-e^{-u} \,u^{\,n_>-n_<}\left\{ L_{n_<}^{\,n_>-n_<}(u) \right\}^2
+e^{-\mathsf u} \,\mathsf u^{\,n_>-n_<}\left\{ L_{n_<}^{\,n_>-n_<}(\mathsf u) \right\}^2
 = \frac{n_{\rm imp}\, {\tilde V_0}^2} {4\,\pi} \,\frac{n_<!}{n_>!}
- \int_0^\infty du \, \frac{ e^{-u} \,u^{\,n_>-n_<}
- \left\{ L_{n_<}^{\,n_>-n_<}(u) \right\}^2 } { u +\zeta}\,, \nn &
+ \int_0^\infty d\mathsf u \, \frac{ e^{-\mathsf u} \,\mathsf u^{\,n_>-n_<}
+ \left\{ L_{n_<}^{\,n_>-n_<}(\mathsf u) \right\}^2 } { \mathsf u +\zeta}\,, \nn &
 \zeta = \frac{\kappa^2 \,\ell_B^2}{2}\,.
 \end{align}
 %%%%%%%%%%%%%%
@@ -467,9 +469,9 @@ The two cases needed here, both evaluated numerically, are
 \begin{align}
 \label{eq:yukawa-nn}
 K_{nn} = \frac{n_{\rm imp} \,{\tilde V_0}^2} {4 \, \pi}
-\int_0^\infty du\,\frac{e^{-u}\left\{L^0_n(u)\right\}^2}{u+\zeta}\,,\quad
+\int_0^\infty d\mathsf u\,\frac{e^{-\mathsf u}\left\{L^0_n(\mathsf u)\right\}^2}{\mathsf u+\zeta}\,,\quad
 K_{n,n\pm1} = \frac{n_{\rm imp}\, {\tilde V_0}^2} {4\, \pi \, (n_<+1)}
-\int_0^\infty du\,\frac{u\,e^{-u}\left\{L_{n_<}^{\,1}(u)\right\}^2}{u+\zeta}\,.
+\int_0^\infty d\mathsf u\,\frac{\mathsf u\,e^{-\mathsf u}\left\{L_{n_<}^{\,1}(\mathsf u)\right\}^2}{\mathsf u+\zeta}\,.
 \end{align}
 
 The ratio $R/\ell_B$ (or $\kappa\,\ell_B$) controls the crossover between the two regimes. For $R\ll\ell_B$, the Gaussian form factor is close to unity over the momentum transfers connecting the LLs, and the white-noise limit is recovered. As $R$ approaches $\ell_B$, momentum transfers $|\boldsymbol{q}|\gtrsim 1/R$ are progressively suppressed, which enhances forward scattering. For $R \gg\ell_B$, small-angle processes dominate. Within the bare-bubble approximation, our comparison between short- and long-ranged disorder reflects the disorder broadening of the Green's functions and the momentum dependence of the kernels, while a range-dependent renormalisation of the current vertex is beyond the scope of the present treatment.
@@ -492,14 +494,14 @@ E_{n_g+1} - E_g &\text{ for } \rho \neq 2\, N \\
 E_{n_1 + 2} - E_g &\text{ for } \rho = 2\, N
 \end{cases}
 \end{align}
-with $2\,E_g$, which is the spacing between $E_g$ and the hole partner at $-\,E_g$. When $2\,E_g$ is the smallest, negative-energy levels ($s=-$) must be included.
+with $2\,E_g$, the spacing between $E_g$ and its hole partner at $-\,E_g$. For a non-degenerate LLL, the hole partner carries the same index as the LLL and is removed by the vv selection rule derived below. For a degenerate LLL pair, however, the hole partner of one member is connected to the other member, and negative-energy levels ($s=-$) must be considered.
 
 \subsection{Velocity matrix elements}
 
 For the GNR, the current operators are
 \begin{align}
-j_x = \corr{\sqrt{\frac{e^2\, \varepsilon_c}{2\,m^*}}}\; (a+a^\dagger)\, \sigma_x \,,\quad
-j_y = \corr{i\,\sqrt{\frac{e^2\, \varepsilon_c}{2\,m^*}}}\; (a-a^\dagger)\, \sigma_x \,.
+j_x =  \sqrt{\frac{e^2\, \varepsilon_c}{2\,m^*}}\; (a+a^\dagger)\, \sigma_x \,,\quad
+j_y = i\,\sqrt{\frac{e^2\, \varepsilon_c}{2\,m^*}}\; (a-a^\dagger)\, \sigma_x \,.
 \end{align}
 The plane-wave normalisations $1/\sqrt{L_x}$ of the two states give $1/L_x$, which combines with $\int dx\, e^{i\,(k_x-\tilde k_x) \,x}=L_x\,\delta_{k_x,\tilde k_x}$. Hence,
 \begin{align}
@@ -533,7 +535,7 @@ and, using $\mathrm{sgn}(\sin\theta_n\sin\theta_{\tilde n})\,|\sin\theta_n|\,|\s
 |\langle n, s|\sigma_x|\tilde n, \tilde s\rangle|^2
 = \frac{1}{2}\Big(1 - s\,\tilde s\,\cos\theta_n\cos\theta_{\tilde n}\Big)
 + \frac{1}{2}\,s\,\tilde s\,\sin\theta_n\sin\theta_{\tilde n}
-= \frac{1}{2}\Big\{1 - s\,\tilde s\,\cos(\theta_n+\theta_{\tilde n})\Big\} .
+= \frac{1}{2}\Big\{1 - s\,\tilde s\,\cos\!\left(\theta_n+\theta_{\tilde n}\right)\Big\} .
 \label{eq:sigmax_sq}
 \end{align}
 For $n=\tilde n$, the two values $s\,\tilde s=\pm1$ sum to unity, as required by $\sigma_x^2=\mathbb{I}_{2\times 2}$. Combining both factors, we obtain
@@ -545,7 +547,7 @@ For $n=\tilde n$, the two values $s\,\tilde s=\pm1$ sum to unity, as required by
 \frac{\Delta^2 - a_n\,a_{\tilde n}}{E_n \,E_{\tilde n}}\,,
 \label{eq:vx_matrix_element}
 \end{align}
-for $|\tilde n-n|=1$, where we have used $\cos(\theta_n+\theta_{\tilde n})=(\Delta^2-a_n\,a_{\tilde n})/(E_n\,E_{\tilde n})$. Neither branch vanishes identically, because $\sigma_x$ does not commute with $H_n$. For the Hall conductivity, the two ladder branches of Eq.~\eqref{eqmat0} give the cross term
+for $|\tilde n-n|=1$, where we have used $\cos\!\left(\theta_n+\theta_{\tilde n}\right)=(\Delta^2-a_n\,a_{\tilde n})/(E_n\,E_{\tilde n})$. Neither branch vanishes identically, because $\sigma_x$ does not commute with $H_n$. For the Hall conductivity, the two ladder branches of Eq.~\eqref{eqmat0} give the cross term
 \begin{align}
 \langle k_x,n,s|\,v_y\,|\tilde k_x,\tilde n,\tilde s\rangle\,
 \langle \tilde k_x,\tilde n,\tilde s|\,v_x\,|k_x,n,s\rangle
@@ -570,7 +572,40 @@ which is the magnetic flux through the sample in units of the flux quantum. The 
 \subsection{Expressions for conductivity}
 \label{sec-cond-gnr}
 
-Within the truncation of Sec.~\ref{secdis}, $\mathrm{Re}[\Sigma_{n,s}(\upmu)] = 0$, and Eq.~\eqref{eq:sig-general} gives the longitudinal dc conductivity in the ultraquantum limit as
+%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{table}[t!]
+\centering
+\small
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+ Reference & Parameter & Traditional units & Natural units & This work \\
+\hline
+ \cite{sras3-nodalring, yang_lieb_be2c_beh2} & $k_0$ & $0.07$--$0.76$ \AA$^{-1}$ & $138$--$1500$ eV & $200$ eV \\
+\hline
+\cite{sras3-nodalring} & $m^*$ & $0.017$--$0.148\,m_e$ & $8.7\times 10^3$--$7.6\times 10^4$ eV & $2\times10^4$ eV \\
+\hline
+ \cite{jin_mx_nodeline,lu_kagome_honeycomb} & $\Delta$ & $0.005$--$0.034$ eV & $0.005$--$0.034$ eV & $5$, $15$, $34$ meV \\
+\hline
+ \cite{dirac-qtm, adam-graphene} & $n_{\rm{imp}}$ & $2\times10^{-3}$--$4\times10^{-2}$ nm$^{-2}$ & $77.9$--$1.56 \times 10^3$ eV$^{2}$ & \makecell{$2\times10^{-3}$, $5\times10^{-3}$, $10^{-2}$ nm$^{-2}$ (pointlike) \\ $5\times10^{-3}$ nm$^{-2}$ (Gaussian, Yukawa)} \\
+\hline
+ \cite{dirac-qtm} & $V_0$ & $3.26$ eV nm$^{2}$ & $8.37 \times 10^{-5}$ eV$^{-1}$ & $3.26$ eV nm$^{2}$ \\
+\hline
+ \cite{dirac-qtm} & $\epsilon$ & $6.9\,\epsilon_0$ & $6.9$ & $6.9$ \\
+\hline
+ \cite{dirac-qtm} & $\tilde{V}_0=2\pi\,e^2/\epsilon$ & $1.31$ eV nm & $6.65\times10^{-3}$ & $1.31$ eV nm \\
+\hline
+\cite{minke-magnetotransport, dirac-qtm} & $R$ & $0.44$--$8.5$ nm & $0.0022$--$0.0431$ eV$^{-1}$ & $1$, $2$, $4$ nm \\
+\hline
+\cite{adam-graphene, dassarma-graphene} & $\kappa$ & \makecell{$0.1$--$0.5 $ nm$^{-1}$ \\ (screening estimate)} & $19.73$--$98.65 $ eV & $0.1$, $0.25$, $0.5$ nm$^{-1}$ \\
+\hline
+\end{tabular}
+\caption{Realistic scales informing our choice of parameters, converted to natural units with $\hbar\,c = 197.33$ eV\,nm, $m_e\, c^2 = 5.11\times10^5$ eV, and $e^2=\alpha$ in Gaussian units. The range of $\kappa$ is an estimate from standard screening theory for the carrier densities of Refs.~\cite{adam-graphene, dassarma-graphene}. The last column lists the values used in Figs.~\ref{figsxx} and \ref{figsxy}.
+\label{tab:params}}
+\end{table}
+%%%%%%%%%%%%%%%%%%%%%
+
+Within the truncation of Eq.~\eqref{eqsel_LLL}, $\mathrm{Re}[\Sigma_{n,s}(\upmu)] = 0$, and Eq.~\eqref{eq:sig-general} gives the longitudinal dc conductivity in the ultraquantum limit as
 \begin{align}
 \label{eq:sigxx-ql}
 &\sigma_{xx}^{ql} (\upmu) =
@@ -588,11 +623,9 @@ Within the truncation of Sec.~\ref{secdis}, $\mathrm{Re}[\Sigma_{n,s}(\upmu)] = 
 \end{align}
 where the superscript ``$ql$'' denotes the quantum limit, and $\mathcal{A}_{n, s}$ and $\mathcal{B}_{n, s}$ follow from Eq.~\eqref{eq:sig-general} with $D_{n,s}=\upmu-s\,E_n$. Here, $\tilde \sigma_{xx}^{n_0; n, s}$ is the contribution of an unordered pair of levels, in which the ordered pairs $(n_0,n)$ and $(n,n_0)$ of Eq.~\eqref{eq:sig-general} are combined, and each unordered pair enters the sum once. Similarly, the Hall conductivity is
 \begin{align}
-\corr{\sigma_{yx}^{ql}}(\upmu) = - \sum_{n_0\in\{n_g\}}
-\sum_{(n,s)}\mathrm{sgn}(n-n_0)\;
-\corr{\tilde\sigma_{yx}^{n_0;n,s}}(\upmu)\,,
-\quad
-\corr{\tilde\sigma_{yx}^{n_0;n,s}} = \frac{ e^2} {4\,\pi\,\mathcal V}
+\sigma_{yx}^{\rm I,ql} (\upmu) = - \sum_{n_0\in\{n_g\}}
+\sum_{(n,s)}\mathrm{sgn}(n-n_0)\;\tilde\sigma_{yx}^{n_0;n,s}(\upmu)\,,\quad
+\tilde\sigma_{yx}^{n_0;n,s} = \frac{ e^2} {4\,\pi\,\mathcal V}
 \sum_{k_x,\,k_x'}
 \big|\langle \tilde k_x,n_0,+|\,v_x\,|k_x,n,s\rangle\big|^2\,
 \Big(\mathcal B_{n,s}\,\mathcal A_{n_0,+}
@@ -601,25 +634,28 @@ where the superscript ``$ql$'' denotes the quantum limit, and $\mathcal{A}_{n, s
 \end{align}
 Since $\mathrm{Re}[\Sigma_{n_g,+}(\upmu)]=0$ and $\upmu \simeq E_g$, $D_{n_g,+}(\upmu)\approx0$ and $\mathcal B_{n_g,+}(\upmu)\approx0$. The dispersive kernel of the LLL thus drops out, leaving
 \begin{align}
-\corr{\sigma_{yx}^{ql}}(\upmu) =
--\,\frac{e^4\,B^2}{32\,\pi^2\,(m^*)^2}\sum_{n_0\in\{n_g\}}\sum_{(n,s)}\mathrm{sgn}(n-n_0)\,\max(n_0,n)\,
+\sigma_{yx}^{\rm I,ql} (\upmu) =
+-\,\frac{e^4\,B^2}{32\,\pi^2\,(m^*)^2}\sum_{n_0\in\{n_g\}}
+\sum_{(n,s)}\mathrm{sgn}(n-n_0)\,\max(n_0,n)\,
 \mathcal Q_{n n_0}^{s+}\,
 \mathcal A_{n_0,+}(\upmu)\,\mathcal B_{n,s}(\upmu)\,.
 \label{eq:sigxy-ql-final}
 \end{align}
 This also holds for the doubly degenerate LLL, whose two linewidths follow from the coupled Eqs.~\eqref{eq:Gamma-master}. In the numerical evaluation, every level $(n_0\pm1,s)$ connected to an LLL by the vv selection rule is retained, weighted by its spectral function at $\upmu$.
 
+
+
+
 %%%%%%%%%%%%%%%
 \begin{figure}[t!]
     \centering
  \includegraphics[width= 0.85 \linewidth]{fig-transi}
-    \caption{GNR: schematics of the six spectral configurations of Sec.~\ref{sec-cond-gnr}, with energies in units of $\varepsilon_r$. For parameters within the ranges of Table~\ref{tab:params}, $\Delta/\varepsilon_r=0.15$ corresponds to a gap of about $19$ meV. The top row shows configurations~\ref{conf-a}, \ref{conf-b}, and \ref{conf-c}, and the bottom row configurations~\ref{conf-d}, \ref{conf-e}, and \ref{conf-f}, from left to right. The dark (light) bars are the levels $E_{n,+}$ ($E_{n,-}$), and the orange dots mark the LLL(s). The solid arrows connect the LLL(s) to the dominant levels of the electron branch, and the dashed arrows to the hole partners.
+    \caption{GNR: schematics of the six spectral configurations discussed in the text, with energies in units of $\varepsilon_r$. At the lower end of the $\varepsilon_r$ range implied by Table~\ref{tab:params}, $\Delta/\varepsilon_r=0.15$ corresponds to a gap of about $19$ meV. The top row shows configurations~\ref{conf-a}, \ref{conf-b}, and \ref{conf-c}, and the bottom row configurations~\ref{conf-d}, \ref{conf-e}, and \ref{conf-f}, from left to right. The dark (light) bars are the levels $E_{n,+}$ ($E_{n,-}$), and the orange dots mark the LLL(s). The solid arrows connect the LLL(s) to the dominant levels of the electron branch, and the dashed arrows to the hole partners.
 \label{fig:gnr-staircase-cases}}
 \end{figure}
 
 The dominant contributions depend on the spectral configuration, as summarised in Fig.~\ref{fig:gnr-staircase-cases}. After the vv selection rule is applied, they are as follows:
 \begin{enumerate}
-
 \item\label{conf-a} Non-degenerate LLL, $\rho \neq 2N$, with $2 \,E_g < \min\{ \Delta_+, \Delta_-\}$: the hole partner $(n_g,-)$ is the level closest to the LLL. It shares the index $n_g$, and the vv selection rule removes the pair. The leading contribution comes from the neighbours, which are the levels of smallest detuning among those connected to the LLL, and
 \begin{align}
 \sigma_{\mu \nu}^{ql} \simeq \tilde \sigma_{\mu \nu}^{n_g; n_g-1, +} + \tilde \sigma_{\mu \nu}^{n_g; n_g+1, +} \,.
@@ -633,6 +669,16 @@ The dominant contributions depend on the spectral configuration, as summarised i
 \item\label{conf-c} Non-degenerate LLL, $\rho\notin\mathbb Z^+$, with $2 \,E_g > \min\{ \Delta_+, \Delta_-\}$ and $\Delta_- < \Delta_+$: only positive-energy levels are relevant, and $\sigma_{\mu \nu}^{ql} \simeq \tilde \sigma_{\mu \nu}^{n_g; n_g-1, +}$.
 
 \item\label{conf-d} Non-degenerate LLL, $\rho\notin\mathbb Z^+$, with $2 \,E_g > \min\{ \Delta_+, \Delta_-\}$ and $\Delta_- > \Delta_+$: similarly, $\sigma_{\mu \nu}^{ql} \simeq \tilde \sigma_{\mu \nu}^{n_g; n_g+1, +}$.
+
+%%%%% fig xx %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[t!]
+\centering
+\subfigure[]{\includegraphics[width=\linewidth]{sxx-delta}}
+\subfigure[]{\includegraphics[width=\linewidth]{sxx-gauss}}
+\subfigure[]{\includegraphics[width=\linewidth]{sxx-yukawa}}
+\caption{GNR: $\sigma_{xx}^{ql}/e^2$ versus $\rho$ ($B$ is also marked along the top horizontal axis) with (a)~pointlike impurities for three values of $n_{\rm imp}$, (b)~Gaussian impurities for three values of $R$, and (c)~Yukawa impurities for three values of $\kappa$ (curves). The light-coloured vertical lines mark $\rho=2N$.\label{figsxx}}
+\end{figure}
+%%%%%%%%%%%%%%%%%%
 
 \item\label{conf-e} Symmetric neighbours, $\rho = 2N+1$ with $n_g\geq1$, and $2 \,E_g > \min\{ \Delta_+, \Delta_-\}$: the neighbours are degenerate ($\Delta_- = \Delta_+$), as in the Dirac case, and
 \begin{align}
@@ -650,29 +696,9 @@ The dominant contributions depend on the spectral configuration, as summarised i
 
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{table}[t!]
-\centering
-\begin{tabular}{|c|c|c|c|c|}
-\hline
- Reference & Parameter & Traditional units & Natural units & This work \\ \hline
- \cite{sras3-nodalring, yang_lieb_be2c_beh2} & $k_0$ & $0.07$--$0.76$ \AA$^{-1}$ & $138$--$1500$ eV & $200$ eV \\ \hline
-\cite{sras3-nodalring} & $m^*$ & $0.017$--$0.148\,m_e$ & $8.7\times 10^3$--$7.6\times 10^4$ eV & $2\times10^4$ eV \\ \hline
- \cite{jin_mx_nodeline,lu_kagome_honeycomb} & $\Delta$ & $0.005$--$0.034$ eV & $0.005$--$0.034$ eV & $5$, $15$, $34$ meV \\ \hline
- \cite{dirac-qtm, adam-graphene} & $n_{\rm{imp}}$ & $2\times10^{-3}$--$4\times10^{-2}$ nm$^{-2}$ & $77.9$--$1.56 \times 10^3$ eV$^{2}$ & \makecell{$2\times10^{-3}$, $5\times10^{-3}$, $10^{-2}$ nm$^{-2}$ (pointlike) \\ $5\times10^{-3}$ nm$^{-2}$ (Gaussian, Yukawa)} \\ \hline
- \cite{dirac-qtm} & $V_0$ & $3.26$ eV nm$^{2}$ & $8.37 \times 10^{-5}$ eV$^{-1}$ & $3.26$ eV nm$^{2}$ \\ \hline
- \cite{dirac-qtm} & $\epsilon$ & $6.9\,\epsilon_0$ & $6.9$ & $6.9$ \\ \hline
- \cite{dirac-qtm} & $\tilde{V}_0=2\pi\,e^2/\epsilon$ & $1.31$ eV nm & $6.65\times10^{-3}$ & $1.31$ eV nm \\ \hline
-\cite{minke-magnetotransport, dirac-qtm} & $R$ & $0.44$--$8.5$ nm & $0.0022$--$0.0431$ eV$^{-1}$ & $1$, $2$, $4$ nm \\ \hline
-\cite{adam-graphene, dassarma-graphene} & $\kappa$ & \makecell{$0.1$--$0.5 $ nm$^{-1}$ \\ (screening estimate)} & $19.73$--$98.65 $ eV & $0.1$, $0.25$, $0.5$ nm$^{-1}$ \\ \hline
-\end{tabular}
-\caption{Realistic scales informing our choice of parameters, converted to natural units with $\hbar\,c = 197.33$ eV\,nm, $m_e\, c^2 = 5.11\times10^5$ eV, and $e^2=\alpha$ in Gaussian units. The range of $\kappa$ is an estimate from standard screening theory for the carrier densities of Refs.~\cite{adam-graphene, dassarma-graphene}. The last column lists the values used in Figs.~\ref{figsxx} and \ref{figsxy}.
-\label{tab:params}}
-\end{table}
-%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%
-\section{Results and discussions}
+\section{Results and discussion}
 \label{secres}
 
 We choose the parameters within the ranges reported for candidate materials and for disordered graphene, collected in Table~\ref{tab:params}. The values used for the figures are listed in its last column. The field window $\rho\in[20,50]$ lies in the high-field regime of tens of Tesla, as shown by the top axes of the figures. For pointlike scatterers, we vary $n_{\rm imp}$ at fixed $V_0$. For the Gaussian and Yukawa potentials, we fix $n_{\rm imp}$ and vary $R$ and $\kappa$, respectively. The points $\rho=2N$, where the LLL is a degenerate pair, form a set of measure zero, and the curves are interrupted there.
@@ -681,38 +707,81 @@ We choose the parameters within the ranges reported for candidate materials and 
 \subsection{Longitudinal conductivity}
 \label{secsxx}
 
-%%%%% fig xx %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{figure}[t!]
-\centering
-\subfigure[]{\includegraphics[width=\linewidth]{sxx-delta}\label{figsxx1}}
-\subfigure[]{\includegraphics[width=\linewidth]{sxx-gauss}\label{figsxx2}}
-\subfigure[]{\includegraphics[width=\linewidth]{sxx-yukawa}\label{figsxx3}}
-\caption{GNR: $\sigma_{xx}^{ql}/e^2$ versus $\rho$ (bottom axis) and $B$ (top axis), for three values of $\Delta$ (panels), with (a)~pointlike impurities for three values of $n_{\rm imp}$, (b)~Gaussian impurities for three values of $R$, and (c)~Yukawa impurities for three values of $\kappa$ (curves). The light vertical lines mark $\rho=2N$.\label{figsxx}}
-\end{figure}
-%%%%%%%%%%%%%%%%%%
 
-Fig.~\ref{figsxx} shows $\sigma_{xx}^{ql}$ of Eq.~\eqref{eq:sigxx-ql} for the three impurity potentials. The three subfigures share the same structure. The conductivity oscillates with unit period in $\rho$, on top of an envelope that rises with $\rho$, i.e., as the field decreases. The oscillations are tied to the integer values of $\rho$, where two levels adjacent to the LLL become degenerate. At an odd integer, the neighbours $n_g\pm1$ are degenerate (configuration~\ref{conf-e}). The larger of the two detunings is then smallest, and $\sigma_{xx}^{ql}$ passes through a smooth minimum. At an even integer, the LLL is a degenerate pair, and its role passes to the next lower index. The exchange of the roles of the LLL and its neighbour in the truncated self-energy makes the curve dip on either side of a discontinuity. The maxima occur where a single neighbour approaches the LLL closely, just past each even integer. The rising envelope follows from the prefactor $(e\,B)^2\max(n_0,n)$ of Eq.~\eqref{eq:sigxx-ql}, combined with the spectral weight of the neighbour, $\mathcal A_{n,+}\simeq2\,\Gamma_{n,+}/\Delta_\pm^2$, and with $\Delta_\pm\propto\varepsilon_c$. Their combination grows as $\varepsilon_r/\varepsilon_c\propto\rho$. A larger gap lowers the conductivity and makes the oscillations shallower. The mixing angles $\theta_n$ then vary more slowly across the levels near the LLL, which changes the factor $\mathcal Q_{nn_0}^{s+}$ of Eq.~\eqref{eq:vx_matrix_element} and the overlaps $f_\pm$ that set the neighbour linewidths. For the largest gap, the minima at odd $\rho$ fade as the field decreases, and the structure is dominated by the discontinuities at even $\rho$. The most striking feature is the weak dependence of $\sigma_{xx}^{ql}$ on the disorder strength. In Fig.~\ref{figsxx1}, a fivefold increase of $n_{\rm imp}$ changes the conductivity only slightly. This follows from the structure of the truncated SCBA. The LLL contributes $\mathcal A_{n_g,+}(\upmu)=2/\Gamma_{n_g,+}$, while an off-resonant neighbour contributes $\mathcal A_{n,+}(\upmu)\simeq2\,\Gamma_{n,+}/\Delta_\pm^2$. Eq.~\eqref{eq:Gamma-master} gives $\Gamma_{n,+}\propto 1/\Gamma_{n_g,+}\propto\Gamma_{n_g,+}$, and the product $\mathcal A_{n_g,+}\,\mathcal A_{n,+}$ is independent of the overall disorder strength. The residual dependence comes from the term $\Gamma_{n,+}^2$ in the denominator of $\mathcal A_{n,+}$, which matters when $\Delta_\pm$ is small. Stronger disorder therefore lowers the conductivity mainly near the maxima, while the minima barely move.
 
 %%%%%% fig xy %%%%%%%%%%%%%%%%%
 \begin{figure}[t!]
 \centering
-\subfigure[]{\includegraphics[width=\linewidth]{sxy-delta}\label{figsxy1}}
-\subfigure[]{\includegraphics[width=\linewidth]{sxy-gauss}\label{figsxy2}}
-\subfigure[]{\includegraphics[width=\linewidth]{sxy-yukawa}\label{figsxy3}}
-\caption{GNR: $\corr{\sigma_{yx}^{ql}}/e^2$ versus $\rho$ and $B$, with (a)~pointlike, (b)~Gaussian, and (c)~Yukawa impurities, for the parameters of Fig.~\ref{figsxx}. The light vertical lines mark $\rho=2N$.\label{figsxy}}
+\subfigure[]{\includegraphics[width=\linewidth]{sxy-delta}}
+\subfigure[]{\includegraphics[width=\linewidth]{sxy-gauss}}
+\subfigure[]{\includegraphics[width=\linewidth]{sxy-yukawa}}
+\caption{GNR: $ \sigma_{yx}^{\rm I,ql}/e^2$ versus $\rho$, with (a)~pointlike, (b)~Gaussian, and (c)~Yukawa impurities, for the parameters of Fig.~\ref{figsxx}. The light-coloured vertical lines mark $\rho=2N$.\label{figsxy}}
 \end{figure}
 %%%%%%%%%%%%%%%%%%%%
 
-The same cancellation operates for the long-ranged potentials, and Figs.~\ref{figsxx2} and \ref{figsxx3} closely resemble Fig.~\ref{figsxx1}, with comparable magnitudes at the same gap. The range enters only through the ratios $K_{nn_g}/K_{n_gn_g}$, built from Jacobi polynomials for the Gaussian potential [cf.~Eq.~\eqref{eq:self-energy-final}] and from Laguerre integrals for the Yukawa potential [cf.~Eq.~\eqref{eq:yukawa-nn}]. These ratios depend only weakly on $R$ and $\kappa$ over the ranges of Table~\ref{tab:params}. The Gaussian curves for different $R$ nearly coincide. The Yukawa conductivity increases with $\kappa$, more visibly for the larger gaps, as the strongly screened potential approaches the white-noise limit. The positions of the minima and discontinuities are identical for the three impurity potentials, because they are fixed by the LL spectrum alone.
+Fig.~\ref{figsxx} shows $\sigma_{xx}^{ql}$ of Eq.~\eqref{eq:sigxx-ql} for the three impurity potentials. The conductivity oscillates with period $2$ in $\rho$, on top of an envelope that rises with $\rho$, i.e., as the field decreases. The structure is tied to the integer values of $\rho$. At an odd integer, the neighbours $n_g\pm1$ are degenerate [cf. configuration~\ref{conf-e}], the larger of the two detunings is at its smallest, and $\sigma_{xx}^{ql}$ passes through a smooth minimum. At an even integer, the LLL is a degenerate pair, and its role passes to the next lower index, so that $\sigma_{xx}^{ql}$ jumps upward as $\rho$ increases through that point. The maxima occur where a single neighbour approaches the LLL closely, just past each even integer. The rising envelope follows from the prefactor $(e\,B)^2\max(n_0,n)$ of Eq.~\eqref{eq:sigxx-ql}, combined with the spectral weight of the neighbour, $\mathcal A_{n,+}\simeq2\,\Gamma_{n,+}/\Delta_\pm^2$, and with $\Delta_\pm \propto\varepsilon_c$. Their combination grows as $\varepsilon_r /\varepsilon_c\propto\rho$. A larger gap lowers the conductivity and makes the oscillations shallower. The mixing angles $\theta_n$ then vary more slowly across the levels near the LLL, which changes the factor $\mathcal Q_{nn_0}^{s+}$ of Eq.~\eqref{eq:vx_matrix_element} and the overlaps $F_\pm$ that set the neighbour linewidths. For the largest gap, the minima at odd $\rho$ fade as the field decreases, and the structure is dominated by the discontinuities at even $\rho$. The most striking feature is the weak dependence of $\sigma_{xx}^{ql}$ on the disorder strength. In Fig.~\ref{figsxx}(a), a fivefold increase of $n_{\rm imp}$ changes the conductivity only slightly. This follows from the structure of the truncated SCBA. The LLL contributes $\mathcal A_{n_g,+}(\upmu) = 2/\Gamma_{n_g,+}$, while an off-resonant neighbour contributes $\mathcal A_{n,+}(\upmu)\simeq2\,\Gamma_{n,+}/\Delta_\pm^2$. Eq.~\eqref{eq:Gamma-master} gives $\Gamma_{n,+}\propto 1/\Gamma_{n_g,+}\propto\Gamma_{n_g,+}$, and the product $\mathcal A_{n_g,+}\,\mathcal A_{n,+}$ is independent of the overall disorder strength. The residual dependence comes from the term $\Gamma_{n,+}^2$ in the denominator of $\mathcal A_{n,+}$, which matters when $\Delta_\pm$ is small. Stronger disorder therefore lowers the conductivity mainly near the maxima, while the minima barely move.
+
+%%%%%%%%%% fig total %%%%%%%%%%
+\begin{figure}[t!]
+\centering
+\includegraphics[width=\linewidth]{sxy-total-pointlike}
+\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$  versus $\rho$ for pointlike impurities with $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal}}
+\end{figure}
+%%%%%%%%%%%%%%%%%% 
+
+The same cancellation operates for the long-ranged potentials, and Figs.~\ref{figsxx}(b) and \ref{figsxx}(c) closely resemble Fig.~\ref{figsxx}(a), with comparable magnitudes at the same gap. The range enters only through the ratios $K_{nn_g}/K_{n_gn_g}$, built from Jacobi polynomials for the Gaussian potential [cf.~Eq.~\eqref{eq:self-energy-final}] and from Laguerre integrals for the Yukawa potential [cf.~Eq.~\eqref{eq:yukawa-nn}]. These ratios depend only weakly on $R$ and $\kappa$ over the ranges of Table~\ref{tab:params}. The Gaussian curves for different $R$ nearly coincide. The Yukawa conductivity increases with $\kappa$, more visibly for the larger gaps, as the strongly screened potential approaches the white-noise limit. The positions of the minima and discontinuities are identical for the three impurity potentials, because they are fixed by the LL spectrum alone.
 
 \subsection{Hall conductivity}
 \label{secxy}
 
+%%%%%%%%%% fig total 2 %%%%%%%%%%
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\linewidth]{sxy-total}
+\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$ versus $\rho$ for Gaussian impurities, with $R=2$ nm and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal2}}
+\end{figure}
+%%%%%%%%%%%%%%%%%%
 
 
-Fig.~\ref{figsxy} shows $\corr{\sigma_{yx}^{ql}}$ of Eq.~\eqref{eq:sigxy-ql-final}. The Hall conductivity changes sign at every integer $\rho$, in two distinct ways. At an odd integer, the two neighbours $n_g\pm1$ are degenerate. Their contributions enter with opposite signs of $\mathrm{sgn}(n-n_0)$ and equal weights, and $\corr{\sigma_{yx}^{ql}}$ passes smoothly through zero. At an even integer, the role of the LLL passes to the lower index, and the sign of $\mathrm{sgn}(n-n_0)$ for the dominant neighbour is reversed abruptly. The curve then jumps from one sign to the other. Between the integers, a single neighbour dominates, and the curve traces a tooth whose sign is set by the side of $n_g$ on which that neighbour sits. This mechanism differs from that of $\sigma_{xx}^{ql}$, because only $\mathcal A_{n_0,+}$ is resonant, while $\mathcal B_{n,s}$ is dispersive and changes sign with the detuning $\upmu-s\,E_n$. The sign changes sit at the same integers for all gaps and all three impurity potentials.
+Fig.~\ref{figsxy} shows $ \sigma_{yx}^{\rm I,ql}$ of Eq.~\eqref{eq:sigxy-ql-final}, which is the FS part of the Hall conductivity. This part changes sign at every integer $\rho$, in two distinct ways. At an odd integer, the two neighbours $n_g\pm1$ are degenerate. Their contributions enter with opposite signs of $\mathrm{sgn}(n-n_0)$ and equal weights, and $ \sigma_{yx}^{\rm I,ql}$ passes smoothly through zero. At an even integer, the role of the LLL passes to the lower index, and the sign of $\mathrm{sgn}(n-n_0)$ for the dominant neighbour is reversed abruptly. The curve then jumps from one sign to the other. Between the integers, a single neighbour dominates, and the curve traces a tooth whose sign is set by the side of $n_g$ on which that neighbour sits. This mechanism differs from that of $\sigma_{xx}^{ql}$, because only $\mathcal A_{n_0,+}$ is resonant, while $\mathcal B_{n,s}$ is dispersive and changes sign with the detuning $\upmu-s\,E_n$. The sign changes sit at the same integers for all gaps and all three impurity potentials.
 
-In contrast with $\sigma_{xx}^{ql}$, the Hall response depends strongly on the disorder. Away from the integers, $\mathcal A_{n_g,+}\,\mathcal B_{n,+}\simeq4/(\Gamma_{n_g,+}\,\Delta_\pm)$, and $\corr{\sigma_{yx}^{ql}}$ scales as $1/\Gamma_{n_g,+}\propto n_{\rm imp}^{-1/2}$. Accordingly, the teeth in Fig.~\ref{figsxy1} shrink as $n_{\rm imp}$ increases. For the long-ranged potentials, a larger $R$ or a larger $\kappa$ reduces the kernel $K_{n_gn_g}$ and hence $\Gamma_{n_g,+}$, and the teeth grow taller with $R$ and $\kappa$ in Figs.~\ref{figsxy2} and \ref{figsxy3}. The range of the potential thus affects the Hall response far more than the longitudinal one. A larger gap reduces the amplitude, as for $\sigma_{xx}^{ql}$. The envelope of the teeth, however, behaves differently. It rises as the field decreases for the smallest gap, flattens for the intermediate gap, and falls for the largest gap. The growth of $\corr{\sigma_{yx}^{ql}}$ as $\Gamma_{n_g,+}$ decreases reflects the fact that the Fermi-surface term alone is not bounded in the clean limit. The overlap contribution of the symmetrised Smr\v{c}ka--\v{S}treda decomposition~\cite{bonbien_manchon}, which links it to the Fermi-sea term, is required for the total Hall response in that limit.
+In contrast with $\sigma_{xx}^{ql}$, $ \sigma_{yx}^{\rm I,ql}$ depends strongly on the disorder. Away from the integers, $\mathcal A_{n_g,+}\,\mathcal B_{n,+}\simeq4/(\Gamma_{n_g,+}\,\Delta_\pm)$, and $ \sigma_{yx}^{\rm I,ql}$ scales as $1/\Gamma_{n_g,+}\propto n_{\rm imp}^{-1/2}$. Accordingly, the teeth in Fig.~\ref{figsxy}(a) shrink as $n_{\rm imp}$ increases. For the long-ranged potentials, a larger $R$ or a larger $\kappa$ reduces the kernel $K_{n_gn_g}$ and hence $\Gamma_{n_g,+}$, and the teeth grow taller with $R$ and $\kappa$ in Figs.~\ref{figsxy}(b) and \ref{figsxy}(c). The range of the potential thus affects the Hall response far more than the longitudinal one. A larger gap reduces the amplitude, as for $\sigma_{xx}^{ql}$. The envelope of the teeth, however, behaves differently. It rises as the field decreases for the smallest gap, flattens for the intermediate gap, and falls for the largest gap.
+
+%%%%%%%%%% fig total 2 %%%%%%%%%%
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\linewidth]{sxy-total-yukawa}
+\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$ versus $\rho$ for Yukawa impurities, with $\kappa=0.25$ nm$^{-1}$ and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal3}}
+\end{figure}
+%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%
+\subsection{Total Hall conductivity at the centre of the LLL}
+\label{sectotal}
+
+\corr{The Hall conductivity of a measurement is the sum $\sigma_{yx}=\sigma_{yx}^{\rm I}+\sigma_{yx}^{\rm II}$ of the Smr\v{c}ka--\v{S}treda decomposition, where the two terms must use the same broadened Green's functions. The clean plateau value $e^2\,\mathcal C/2\,\pi$ of Appendix~\ref{app:sigmaII} cannot be added to the broadened $\sigma_{yx}^{\rm I}$ of Fig.~\ref{figsxy}, and $\sigma_{yx}^{\rm II}$ needs its own calculation at finite width. We obtain it from the \v{S}treda formula, with the density of states broadened as in Eq.~\eqref{eq:sig-general}. Appendix~\ref{app:sigmaII} gives the details. For a non-degenerate LLL at $\upmu=E_g$, the two terms are}
+\begin{align}
+\sigma_{yx}^{\rm I}(E_g) = \frac{e^2}{2\,\pi}\,\frac{e\,B}{\pi\,\Gamma_{n_g,+}}\,\frac{d E_g}{d(e\,B)}\,,\quad
+\sigma_{yx}^{\rm II}(E_g) = \frac{e^2}{4\,\pi} - \sigma_{yx}^{\rm I}(E_g)\,,
+\label{eq:sigmaII-centre}
+\end{align}
+\corr{up to corrections of the order of $\Gamma_{n,s}/\Delta_\pm$ from the neighbouring levels. The part of $\sigma_{yx}^{\rm II}$ that comes from the field dependence of the LLL energy $E_g(B)$ thus cancels $\sigma_{yx}^{\rm I}$ exactly, and the total is}
+\begin{align}
+\sigma_{yx}(E_g) = \frac{e^2}{4\,\pi}\,.
+\label{eq:sigma-total-centre}
+\end{align}
+\corr{To leading order in $\Gamma_{n,s}/\Delta_\pm$, this value is independent of the field, of the gap, and of the impurity potential. Its origin is the half-filling of the LLL, counted from charge neutrality. We have checked numerically that $\sigma_{yx}^{\rm I}(E_g)$ of Eq.~\eqref{eq:sigxy-ql-final} equals the first expression of Eq.~\eqref{eq:sigmaII-centre} to within the neglected terms. Like the rest of this work, the argument neglects vertex corrections.}
+
+
+\corr{At the degenerate points $\rho=2N$, the LLL is a pair of levels at $n_1=N-1$ and $n_2=N$, and both are half-filled at $\upmu=E_g$. Because $a_{n_2}=-a_{n_1}=\varepsilon_c/2$ and $E_g^2=\Delta^2+\varepsilon_c^2/4$, Eq.~\eqref{eq:vx_matrix_element} gives $\mathcal Q^{++}_{n_1 n_2}=0$. Thus, the velocity matrix element between the two LLL members vanishes. Each member therefore drops out of the sum in $\sigma_{yx}^{\rm I}$ and out of the Hellmann--Feynman sum \cite{feynman_forces} of Appendix~\ref{app:sigmaII}. The $1/\Gamma_{i,+}$ terms cancel level by level, and the two half-filled LLLs sum to $e^2/2\,\pi$, which is twice the value of a single LLL. The remaining deviation from $e^2/2\,\pi$ is the finite-width correction of the denominators in $\sigma_{yx}^{\rm I}$, given in Eq.~\eqref{eq:dev-2N} of Appendix~\ref{app:sigmaII}. Each contribution is smaller than the corresponding term of the Hellmann--Feynman sum by the factor $\Gamma_{n,s}^2/(\Delta_{n,s}^2+\Gamma_{n,s}^2)$, with the detuning $\Delta_{n,s}=s\,E_n-E_g$ of the level. It is therefore small compared with either Hall term, which are individually proportional to $1/\Gamma_{i,+}$. For equal constant linewidths, the deviation is negative and proportional to the linewidth. For the SCBA linewidths, the total at $\rho=2N$ lies slightly below $e^2/2\,\pi$ for all three potentials. The deviation is smallest for the Gaussian potential, intermediate for the Yukawa potential, and largest for pointlike impurities, in the order of the largest ratio $\Gamma_{n,s}/|\Delta_{n,s}|$ of the contributing levels. These values refer to the LLL truncation of Eq.~\eqref{eqsel_LLL}, in which $\sigma_{yx}^{\rm II}$ is built from the LLL alone. The Lorentzian tails of the other levels, which are not included, are of the same order in the linewidth.}
+
+\corr{Figs.~\ref{figtotal}, \ref{figtotal2}, and \ref{figtotal3} show $\sigma_{yx}^{\rm I}$, $\sigma_{yx}^{\rm II}$, and their sum for pointlike, Gaussian, and Yukawa impurities, respectively, with $\sigma_{yx}^{\rm II}$ of Eq.~\eqref{eq:sigmaII-centre} evaluated with the SCBA linewidths, for one representative parameter of each kind of potential. For all three, the two Hall terms are large, of opposite signs, and nearly mirror images of each other. Their sum is close to $e^2/4\,\pi$, with the deviation taking a sawtooth pattern. The deviation grows from the Gaussian to the Yukawa to the pointlike potential, in the same order as the LLL linewidth. At odd $\rho$, where the two neighbours are degenerate and their tails cancel, the sum equals $e^2/4\,\pi$ to a very good approximation for the Gaussian and Yukawa potentials. For pointlike impurities, whose LLL linewidth is the largest of the three, it falls slightly below this value at the largest gap. Between the odd integers, the total deviates from $e^2/4\,\pi$ by an amount proportional to $\Gamma_{n,s}/\Delta_\pm$. For pointlike impurities at the smallest gap, the total strays far from $e^2/4\,\pi$ and becomes negative in part of each interval, whereas for Gaussian impurities it stays positive. Even then, its deviation remains much smaller than the individual Hall terms, which exceed it by an order of magnitude. For the parameters of Table~\ref{tab:params}, the linewidth is comparable to the spacing in part of each interval, and the deviation is then appreciable, in particular for the smallest gap and for pointlike impurities. We have verified that it decreases linearly with the linewidth when $n_{\rm imp}$ is reduced. Away from $\rho=2N$, the total does not interpolate monotonically between $e^2/2\,\pi$ and $e^2/4\,\pi$. We have evaluated $\sigma_{yx}^{\rm I}+\sigma_{yx}^{\rm II}$ across the two-level crossover with $\upmu$ pinned at the lower level, first for equal constant linewidths $\Gamma_1=\Gamma_2=\Gamma$ (verified against the full Kubo--Bastin integral from charge neutrality to four digits), and then for unequal linewidths with $\Gamma_2/\Gamma_1=2$ and $5$, taken either constant or proportional to $\sqrt{B}$. The maximum height and the value at $\rho=2N$ change by only a few per cent relative to the equal-width case, and the qualitative crossover is unchanged: the total rises from $e^2/2\,\pi$ at $\rho=2N$ to a sharp maximum of about an order of magnitude above $e^2/4\,\pi$ at a splitting $\delta\sim\Gamma_2$, whose height approaches a $(\Delta,N)$-dependent constant as $\Gamma_{1,2}\to0$ and whose width in $\rho$ scales with the linewidth, before decaying towards $e^2/4\,\pi$ for $\delta\gg\Gamma_2$. The single-LLL curves of Fig.~\ref{figtotal} therefore apply only for a splitting that is large compared with the linewidths, which excludes the vicinity of every $\rho=2N$.}
+
+
+
+
+
+
 
 \subsection{Comparison with the Dirac cone}
 \label{sec:dirac-contrast}
@@ -721,25 +790,38 @@ In contrast with $\sigma_{xx}^{ql}$, the Hall response depends strongly on the d
 \begin{figure}[t!]
 \centering
 \includegraphics[width=\linewidth]{sxx-dirac}
-\caption{Dirac cone with $v_F=0.65$ eV\,nm and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$: $\sigma_{xx}^{ql}/e^2$ versus $B$ for Gaussian impurities with $V_0=3.26$ eV\,nm$^2$ and $R=1$, $2$, and $4$ nm (left), and for Yukawa impurities with $\epsilon=6.9$ and $\kappa=0.1$, $0.25$, and $0.5$ nm$^{-1}$ (right). The field decreases to the right, as on the top axes of Figs.~\ref{figsxx} and \ref{figsxy}.\label{figdirac}}
+\caption{Dirac cone with $v_F=0.65$ eV\,nm and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$: $\sigma_{xx}^{ql}/e^2$ versus $B$ for Gaussian impurities with $V_0=3.26$ eV\,nm$^2$ and $R=1$, $2$, and $4$ nm (left), and for Yukawa impurities with $\epsilon=6.9$ and $\kappa=0.1$, $0.25$, and $0.5$ nm$^{-1}$ (right).\label{figdirac}}
 \end{figure}
 %%%%%%%%%%%%%%%%%%
 
-The Dirac cone (see Appendix~\ref{appdirac} for details) provides the counterpoint, because its LLL sits at $n=0$ for every value of the field, and the pair of neighbouring levels $(1,\pm)$ never changes. The two systems share the same truncation of the self-energy, and in both the vv selection rule restricts the contributing pairs to adjacent orbital indices. Both systems also share the weak dependence of $\sigma_{xx}^{ql}$ on the disorder strength. For pointlike disorder, the neighbour linewidth of the Dirac cone is half that of the LLL, and $\sigma_{xx}^{ql}$ of Eq.~\eqref{eqdiracxx} depends on $n_{\rm imp}$ only through a correction that vanishes in the weak-disorder limit. This ratio is universal, because the zero mode occupies one spinor component, every other Dirac level splits its weight evenly between the two, and a scalar potential connects only matching components. The two components of a GNR spinor carry weights that vary continuously with $\rho$ and $\Delta$ through the mixing angle $\theta_n$, and the corresponding ratio, $f_\pm$, is not universal.
 
-The two systems differ in how the field and the disorder type enter. The Dirac resistivity is a smooth monotonic function of $B$, whose form is dictated by the disorder type [cf.~Eq.~\eqref{eq:rho-scaling}]. It is field-independent for pointlike disorder. For the Gaussian potential, it approaches a constant with a linear-in-$B$ correction when $R$ is short compared with $\ell_B$, and it grows linearly in $B$ when $R$ exceeds $\ell_B$. For the Yukawa potential, it grows logarithmically with $B$ at a fixed screening length, and it approaches a constant with a $1/B$ correction when the screening is determined through the random-phase approximation (RPA). Fig.~\ref{figdirac} shows $\sigma_{xx}^{ql}$ for the Gaussian and Yukawa potentials, with the impurity parameters of Fig.~\ref{figsxx}, while the field-independent pointlike case is not shown. The curves vary smoothly and monotonically with $B$, without the oscillations of the GNR. Unlike for the GNR, the Dirac conductivity depends strongly on $R$, which enters directly through $S=1+2\,R^2/\ell_B^2$. For the GNR, the field dependence is instead dominated by the oscillations tied to the integer values of $\rho$, which are fixed by the spectrum and are common to the three potentials, while the disorder type changes the magnitude only weakly. The Hall responses differ even more sharply. For the Dirac cone, $\corr{\sigma_{yx}^{ql}}$ vanishes identically for all three potentials, because the two levels $(1,\pm)$ flanking the zero mode are particle--hole symmetric, and their contributions cancel. For the GNR, the neighbours of the LLL are generically asymmetric. The cancellation then occurs only at odd $\rho$, and the Hall conductivity alternates in sign, with an amplitude controlled by the disorder strength and range. Since these features trace back to the migration of the LLL through the checkmark spectrum, they persist across all the parameters explored in Figs.~\ref{figsxx} and \ref{figsxy}.
+The Dirac cone (see Appendix~\ref{appdirac} for details) provides the counterpoint, because its LLL sits at $n=0$ for every value of the field, and the pair of neighbouring levels $(1,\pm)$ never changes. The two systems share the same truncation of the self-energy, and in both the vv selection rule restricts the contributing pairs to adjacent orbital indices. Both systems also share the weak dependence of $\sigma_{xx}^{ql}$ on the disorder strength. For pointlike disorder, the neighbour linewidth of the Dirac cone is half that of the LLL, and $\sigma_{xx}^{ql}$ of Eq.~\eqref{eqdiracxx} depends on $n_{\rm imp}$ only through a correction that vanishes in the weak-disorder limit. For pointlike disorder, this ratio is the universal spinor weight, because the zero mode occupies one spinor component, every other Dirac level splits its weight evenly between the two, and a scalar potential connects only matching components. The two components of a GNR spinor carry weights that vary continuously with $\rho$ and $\Delta$ through the mixing angle $\theta_n$, and the corresponding ratio, $F_\pm$, is not universal.
 
-The two errors of Ref.~\cite{dirac-qtm}, identified in Appendix~\ref{appdirac}, affect the Dirac results in different ways. Counting each pair of levels once halves the conductivity at every field. Solving the neighbour self-energy self-consistently makes the neighbour linewidth $\sqrt{\vartheta_1}$ independent of the LLL linewidth, instead of $\vartheta_1/\Gamma_0$, and it changes how the kernels and the field enter $\sigma_{xx}^{ql}$. For pointlike disorder, the resistivity remains field-independent, and only its clean-limit value and the size of its disorder correction change. For the Gaussian potential, the field dependence itself changes. When $R$ exceeds $\ell_B$, the corrected resistivity grows linearly in $B$, instead of as $\sqrt B$. When $R$ is short compared with $\ell_B$, both treatments give a constant with a linear-in-$B$ correction, but the slope of the correction changes sign at a larger disorder strength here. A positive linear magnetoresistance therefore persists over a wider range of disorder strengths, and the slopes used in Ref.~\cite{dirac-qtm} to fit the graphene data of Ref.~\cite{xin_graphene_expt} change. For the Yukawa potential with the RPA-determined $\kappa$, the functional form, a constant with a $1/B$ correction, survives, while its coefficients change through both errors and through the additional sign error of Ref.~\cite{dirac-qtm}. The vanishing of $\corr{\sigma_{yx}^{ql}}$ is unaffected, because it follows from particle--hole symmetry alone.
+%%%%% fig dirac Hall %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[t!]
+\centering
+\includegraphics[width=\linewidth]{sxy-dirac}
+\caption{\corr{Dirac cone at $B=25$ T with $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$ and $v_F=0.65$ eV\,nm. Top row: $\sigma_{yx}^{\rm I}$, $\sigma_{yx}^{\rm II}$, and $\sigma_{yx}$ versus $\upmu/\Gamma_0$ for pointlike impurities (left), Gaussian impurities with $R=2$ nm (middle), and Yukawa impurities with $\kappa=0.25$ nm$^{-1}$ (right). Bottom row: $\sigma_{yx}$ for the indicated values of $R$ and $\kappa$, together with the result for equal constant linewidths. The curves are drawn for $\upmu\leq0.4\,\omega_B$.}\label{figdiracHall}}
+\end{figure}
+%%%%%%%%%%%%%%%%%%
+
+
+The two systems differ in how the field and the disorder type enter. The Dirac resistivity is a smooth monotonic function of $B$, whose form is dictated by the disorder type [cf.~Eq.~\eqref{eq:rho-scaling}]. It is field-independent for pointlike disorder. For the Gaussian potential, it approaches a constant with a linear-in-$B$ correction when $R$ is short compared with $\ell_B$, and it grows linearly in $B$ when $R$ exceeds $\ell_B$. For the Yukawa potential, it grows logarithmically with $B$ at a fixed screening length, and it approaches a constant with a $1/B$ correction when the screening is determined through the random-phase approximation (RPA). Fig.~\ref{figdirac} shows $\sigma_{xx}^{ql}$ for the Gaussian and Yukawa potentials, with the impurity parameters of Fig.~\ref{figsxx}, while the field-independent pointlike case is not shown. The curves vary smoothly and monotonically with $B$, without the oscillations of the GNR. Unlike for the GNR, the Dirac conductivity depends strongly on $R$, which enters directly through $S=1+2\,R^2/\ell_B^2$. For the GNR, the field dependence is instead dominated by the oscillations tied to the integer values of $\rho$, which are fixed by the spectrum and are common to the three potentials, while the disorder type changes the magnitude only weakly. The Hall responses differ even more sharply. For the Dirac cone, $ \sigma_{yx}^{\rm I,ql}$ vanishes identically for all three potentials, because the two levels $(1,\pm)$ flanking the zero mode are particle--hole symmetric, and their contributions cancel. For the GNR, the neighbours of the LLL are generically asymmetric. The cancellation then occurs only at odd $\rho$, and the FS part alternates in sign, with an amplitude controlled by the disorder strength and range. In the total Hall conductivity, this alternation is removed by the Fermi-sea term [cf. Eq.~\eqref{eq:sigmaII-centre}], which leaves $e^2/4\,\pi$ at the centre of a non-degenerate LLL, against zero for the Dirac cone at $\upmu=0$. Since these features trace back to the migration of the LLL through the checkmark spectrum, they persist across all the parameters explored in Figs.~\ref{figsxx} and \ref{figsxy}.
+
+\corr{Away from $\upmu=0$, but within the broadened zero mode, the Dirac cone has a non-vanishing Hall conductivity. We evaluate it in Appendix~\ref{appdiracHall} with the SCBA linewidth $\Gamma_0$ of the zero mode and $\Gamma_1$ of its neighbours, and show it in Fig.~\ref{figdiracHall}. The FS part $\sigma_{yx}^{\rm I}$ is odd in $\upmu$ and vanishes at $\upmu=0$. It is a smooth function with a single maximum at $\upmu\sim\Gamma_0$, which decays for larger $\upmu$. $\sigma_{yx}^{\rm II}$ rises monotonically from zero to $e^2/4\,\pi$ over a few $\Gamma_0$. In contrast with the GNR, the linewidths vary smoothly with the field. The total vanishes linearly at $\upmu=0$ and saturates at $e^2/4\,\pi$ for $\upmu\gg\Gamma_0$. The lower row of Fig.~\ref{figdiracHall} shows a scan of the range of the potentials, which affects the total only weakly. The dependence on the impurity model enters through the single ratio $\Gamma_1/\Gamma_0$ [cf.~Eq.~\eqref{eq:sigtot-dirac}]. A smaller ratio, as for a longer-ranged potential, enhances the total slightly at intermediate $\upmu$. For equal constant linewidths of all levels, the total lies above every curve of the scan. The field dependence of the linewidths therefore reduces the Hall response of the zero mode. The closed forms retain the zero mode and its two neighbours, and Appendix~\ref{appdiracHall} discusses the contribution of the higher levels.}
+
+
+The two errors of Ref.~\cite{dirac-qtm}, identified in Appendix~\ref{appdirac}, affect the Dirac results in different ways. Counting each pair of levels once halves the conductivity at every field. Solving the neighbour self-energy self-consistently makes the neighbour linewidth $\sqrt{\vartheta_1}$ independent of the LLL linewidth, instead of $\vartheta_1/\Gamma_0$, and it changes how the kernels and the field enter $\sigma_{xx}^{ql}$. For pointlike disorder, the resistivity remains field-independent, and only its clean-limit value and the size of its disorder correction change. For the Gaussian potential, the field dependence itself changes. When $R$ exceeds $\ell_B$, the corrected resistivity grows linearly in $B$, instead of as $\sqrt B$. When $R$ is short compared with $\ell_B$, both treatments give a constant with a linear-in-$B$ correction, but the slope of the correction changes sign at a larger disorder strength here. A positive linear magnetoresistance therefore persists over a wider range of disorder strengths, and the slopes used in Ref.~\cite{dirac-qtm} to fit the graphene data of Ref.~\cite{xin_graphene_expt} change. For the Yukawa potential with the RPA-determined $\kappa$, the functional form, a constant with a $1/B$ correction, survives, while its coefficients change through both errors and through the additional sign error of Ref.~\cite{dirac-qtm}. The vanishing of $ \sigma_{yx}^{\rm I,ql}$ is unaffected, because it follows from particle--hole symmetry alone.
 
 %%%%%%%%%%%%%%%%%%%
 \section{Summary and concluding remarks}
 \label{seccon}
 
-We have studied the dc magnetoconductivity of 2D Dirac cones and GNRs in the ultraquantum limit, where only the LLL is partially occupied. Within the Kubo--Bastin formalism and the SCBA, truncated to the LLL as the intermediate state, we have obtained the longitudinal and Hall conductivities for pointlike, Gaussian, and Yukawa impurity potentials. For the Dirac cone, the LLL sits at $n=0$ for every field, the resistivity is a smooth monotonic function of $B$ whose form depends on the disorder type, and the disorder-broadened Hall conductivity vanishes for all three potentials owing to the particle--hole symmetry of the two levels adjacent to the LLL. Correcting the neighbour self-energy and the pair counting of Ref.~\cite{dirac-qtm} changes the clean-limit conductivity for pointlike disorder and the field dependence of the resistivity for Gaussian disorder. The GNR behaves differently, because its Landau spectrum is non-monotonic in the level index. As the field grows, the level playing the role of the LLL steps down to successively lower indices. At every integer value of $\rho$, two levels adjacent to the LLL become degenerate, the longitudinal conductivity dips, and the Hall conductivity changes sign. The sign change is smooth when the two neighbours of the LLL are degenerate and abrupt when the LLL itself is a degenerate pair. Between these points, $\corr{\sigma_{yx}^{ql}}$ traces a sawtooth whose sign is fixed by the dominant neighbouring level. This oscillatory structure is common to the three impurity potentials and follows from the field-driven migration of the LLL. The pseudospin texture of the GNR eigenstates makes the neighbouring levels narrower than the LLL, even for white noise. In both systems, the neighbour linewidth is proportional to that of the LLL, which makes $\sigma_{xx}^{ql}$ nearly insensitive to the disorder strength. For the GNR, it is also nearly insensitive to the range of the potential, whereas $\corr{\sigma_{yx}^{ql}}$ scales inversely with the LLL linewidth and is therefore sensitive to both. A larger gap reduces both responses and the depth of the oscillations, without shifting their positions. These results offer a clean diagnostic. A smooth monotonic longitudinal conductivity paired with a vanishing disorder-broadened Hall response points to a Dirac-like node, while a longitudinal conductivity with minima at the integer values of $\rho$, paired with a sign-alternating Hall sawtooth, is the signature of a GNR. Candidate materials for the latter include Kagome-honeycomb lattices~\cite{lu_kagome_honeycomb}, Be$_2$C and BeH$_2$ monolayers~\cite{yang_lieb_be2c_beh2}, and the MX family of compounds~\cite{jin_mx_nodeline}. The effect should be most pronounced deep in the quantum limit, at the highest attainable fields.
+We have studied the dc magnetoconductivity of 2D Dirac cones and GNRs in the ultraquantum limit, where only the LLL is partially occupied. Within the Kubo--Bastin formalism and the SCBA, truncated to the LLL as the intermediate state, we have obtained the longitudinal and Hall conductivities for pointlike, Gaussian, and Yukawa impurity potentials. For the Dirac cone, the LLL sits at $n=0$ for every field, the resistivity is a smooth monotonic function of $B$ whose form depends on the disorder type, and the FS part of the Hall conductivity vanishes for all three potentials owing to the particle--hole symmetry of the two levels adjacent to the LLL. Correcting the neighbour self-energy and the pair counting of Ref.~\cite{dirac-qtm} changes the clean-limit conductivity for pointlike disorder and the field dependence of the resistivity for Gaussian disorder. The GNR behaves differently, because its Landau spectrum is non-monotonic in the level index. As the field grows, the level playing the role of the LLL steps down to successively lower indices. At every integer value of $\rho$, the FS part of the Hall conductivity changes sign. At odd integers, the two neighbours of the LLL are degenerate, $\sigma_{xx}^{ql}$ has a smooth minimum, and the sign change is smooth. At even integers, the LLL itself is a degenerate pair, $\sigma_{xx}^{ql}$ jumps, and the sign change is abrupt. Between these points, $ \sigma_{yx}^{\rm I,ql}$ traces a sawtooth whose sign is fixed by the dominant neighbouring level. This oscillatory structure is common to the three impurity potentials and follows from the field-driven migration of the LLL. \corr{At the centre of a non-degenerate LLL, the Fermi-sea term evaluated at the same broadening cancels the terms of the FS part that grow as the inverse linewidth, and the total is $e^2/4\,\pi$ up to corrections of the order of $\Gamma_{n,s}/\Delta_\pm$ [cf. Eq.~\eqref{eq:sigmaII-centre}].} The pseudospin texture of the GNR eigenstates makes the neighbouring levels narrower than the LLL, even for white noise. In both systems, the neighbour linewidth is proportional to that of the LLL, which makes $\sigma_{xx}^{ql}$ nearly insensitive to the disorder strength. For the GNR, it is also nearly insensitive to the range of the potential, whereas $ \sigma_{yx}^{\rm I,ql}$ scales inversely with the LLL linewidth and is therefore sensitive to both. A larger gap reduces both responses and the depth of the oscillations, without shifting their positions. \corr{The signature of a GNR is therefore carried by the longitudinal conductivity. A smooth monotonic $\sigma_{xx}^{ql}$ points to a Dirac-like node, while a $\sigma_{xx}^{ql}$ with minima at odd and jumps at even integer values of $\rho$ points to a GNR. The Hall conductivity at the centre of a non-degenerate LLL is a weaker diagnostic. It tends to $e^2/4\,\pi$ for the GNR at weak disorder, with deviations of the order of $\Gamma_{n,s}/\Delta_\pm$ and a value $e^2/2\,\pi$ at the degenerate points $\rho=2N$. In contrast, it is zero for the Dirac cone at $\upmu=0$.} 
 
-The $\corr{\sigma_{yx}^{ql}}$ computed here is only part of the full dc Hall response. In the Smr\v{c}ka--\v{S}treda decomposition~\cite{smrcka, bonbien_manchon}, $\corr{\sigma_{yx}}=\corr{\sigma_{yx}^{\rm I}}+\corr{\sigma_{yx}^{\rm II}}$. The Kubo--Bastin trace of Eq.~\eqref{eq:KB} is built from the resonant $G^R\,G^A$ channel weighted by the thermal window $-\partial_E f$, and it gives exclusively $\corr{\sigma_{yx}^{\rm I}}$, the disorder-broadened Fermi-surface response. The Fermi-sea term $\corr{\sigma_{yx}^{\rm II}}$ is built from $G^R$ alone, weighted by the full Fermi function, and survives as the disorder broadening vanishes. It is the LL counterpart of the Berry-curvature sum over the filled Fermi sea~\cite{tknn_iqh}, and, measured from charge neutrality, it gives a quantised count through the \v{S}treda formula. For the GNR, this clean-limit topological term, with its Chern number set by two field-dependent turning indices on the checkmark spectrum and its bumpy plateaux as $B$ is swept at fixed $\upmu$, has been worked out in Ref.~\cite{barati-nlsm-qhe}, and Appendix~\ref{app:sigmaII} recasts it in our language.
 
-Several extensions follow naturally. The calculation rests on a noninteracting picture of the GNR, and it would be worth checking how much of the oscillatory structure survives a momentum-dependent scattering rate or electron--electron interactions, along the lines of the collision-integral treatments developed for other Landau-quantised systems~\cite{vavilov_aleiner_qbe, pongsangangan_ll_kinetic}. Tilt or anisotropy~\cite{ips-kush, ips-ruiz, ips_tilted_dirac, ips-sanskar, ips-kush-review, ips-tilted, yadav23_magneto} might distort the sawtooth and shift the resonance positions, offering a further handle for identifying a specific material realisation. Extending the treatment to 3D nodal-ring semimetals and their gapped counterparts, whose Fermi surfaces are toroidal~\cite{yang_review_nlsm, ips-nlsm-ph, ips-dipole-vnr, ips-gnr-strain}, is a natural next step, which could be compared directly with magnetotransport data on candidate compounds.
+
+Several extensions follow naturally. The calculation rests on a noninteracting picture of the GNR, and it would be worth checking how much of the oscillatory structure survives a momentum-dependent scattering rate or electron--electron interactions, along the lines of the collision-integral treatments developed for other Landau-quantised systems~\cite{vavilov_aleiner_qbe, pongsangangan_ll_kinetic}. Tilt or anisotropy~\cite{ips-kush, ips-ruiz, ips_tilted_dirac, ips-sanskar, ips-kush-review, ips-tilted, yadav23_magneto} might distort the sawtooth and shift the resonance positions, offering a further handle for identifying a specific material realisation. Extending the treatment to 3D nodal-ring semimetals and their gapped counterparts, whose FSs are toroidal~\cite{yang_review_nlsm, ips-nlsm-ph, ips-dipole-vnr, ips-gnr-strain}, is a natural next step, which could be compared directly with magnetotransport data on candidate compounds.
 
 
 
@@ -751,16 +833,14 @@ Several extensions follow naturally. The calculation rests on a noninteracting p
 \label{appcond}
 
 Within the LL-overlap approximation, the Green's functions are diagonal in the LL basis, $G^{R,A}(E)=\sum_n |n\rangle\, G_n^{R,A}(E) \, \langle n|$. Substituting these into Eq.~\eqref{eq:KB} and using $\langle p|n\rangle=\delta_{pn}$, we obtain, at a general temperature,
-\begin{equation}
+\begin{align}
 \label{eq:sig-finiteT}
 \sigma_{\mu\nu}
 =\frac{e^2}{2\,\pi\,\mathcal V}\int dE\left( -\partial_E f\right)
-\sum_{n,m}\mathrm{Re}\left[\langle n|\,\corr{v_\mu}\,|m\rangle\,\langle m|\,\corr{v_\nu}\,|n\rangle\,G_m^R(E)\left\{G_n^A(E)-G_n^R(E)\right\}\right].
-\end{equation}
+\sum_{n,m}\mathrm{Re}\left[\langle n|\, v_\mu\,|m\rangle\,\langle m|\,v_\nu \,|n\rangle\,G_m^R(E)\left\{G_n^A(E)-G_n^R(E)\right\}\right].
+\end{align}
 The thermal kernel,
-\begin{equation}
-- \partial_E f = \frac{\beta}{4}\,\mathrm{sech}^2\!\left(\frac{\beta\,(E-\upmu)}{2}\right),
-\end{equation}
+$-\, \partial_E f = \frac{\beta}{4}\,\mathrm{sech}^2\!\left(\frac{\beta\,(E-\upmu)}{2}\right)$,
 is a bump of unit weight centred at $E=\upmu$, with a width of the order of $T$. For $T\to0$, it becomes $\delta(E-\upmu)$, and the energy integral in Eq.~\eqref{eq:sig-finiteT} collapses onto $E=\upmu$. With
 \begin{align}
 G_n^R=\frac{1}{D_n+i \, \Gamma_n}=\frac{1}{2}\left(\mathcal B_n-i\,\mathcal A_n\right),\quad
@@ -771,57 +851,123 @@ and $\mathcal A_n$ and $\mathcal B_n$ of Eq.~\eqref{eq:sig-general}, we obtain $
 \begin{align}
 G_m^R\left(G_n^A-G_n^R\right)=\frac{1}{2}\left(\mathcal A_m\,\mathcal A_n+i\,\mathcal B_m\,\mathcal A_n\right).
 \end{align}
-For the longitudinal conductivity, $\langle n|\,v_x\,|m\rangle\,\langle m|\,v_x\,|n\rangle=|\langle n|\,v_x\,|m\rangle|^2$ is real, and the real part retains $\mathcal A_m\,\mathcal A_n/2$, which yields the first expression in Eq.~\eqref{eq:sig-general}. The products $\mathcal B_m\,\mathcal B_n$, present in $\mathrm{Re}(G_m^R\,G_n^A)$, cancel against the retarded--retarded term. For the Hall conductivity $\corr{\sigma_{yx}}$, \corr{for which $\mu=y$ and $\nu=x$}, Eq.~\eqref{eq:vyvx_matrix_element} shows that $\langle n|\,v_y\,|m\rangle\,\langle m|\,v_x\,|n\rangle=i\,\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2$ is purely imaginary. The retarded--retarded term then gives $i\sum_{n,m}\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2\,G_m^R\,G_n^R=0$, because $\mathrm{sgn}(m-n)$ is antisymmetric under $n\leftrightarrow m$, while the rest of the summand is symmetric. The real part of the remaining term is $-\,\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2\,\mathcal B_m\,\mathcal A_n/2$, and its antisymmetrisation under $n\leftrightarrow m$ yields the second expression in Eq.~\eqref{eq:sig-general}.
+Since $\langle n|\,v_x\,|m\rangle\,\langle m|\,v_x\,|n\rangle=|\langle n|\,v_x\,|m\rangle|^2$ is real, and the real part retains $\mathcal A_m\,\mathcal A_n/2$, which yields the first expression in Eq.~\eqref{eq:sig-general}. The products $\mathcal B_m\,\mathcal B_n$, present in $\mathrm{Re}(G_m^R\,G_n^A)$, cancel against the retarded--retarded term. For the Hall conductivity $\corr{\sigma_{yx}}$, Eq.~\eqref{eq:vyvx_matrix_element} shows that $\langle n|\,v_y\,|m\rangle\,\langle m|\,v_x\,|n\rangle=i\,\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2$ is purely imaginary. The retarded--retarded term then gives $i\sum_{n,m}\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2\,G_m^R\,G_n^R=0$, because $\mathrm{sgn}(m-n)$ is antisymmetric under $n\leftrightarrow m$, while the rest of the summand is symmetric. The real part of the remaining term is $-\,\mathrm{sgn}(m-n)\,|\langle n|\,v_x\,|m\rangle|^2\,\mathcal B_m\,\mathcal A_n/2$, and its antisymmetrisation under $n\leftrightarrow m$ yields the second expression in Eq.~\eqref{eq:sig-general}.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%
-\section{The Fermi-sea contribution $\corr{\sigma_{yx}^{\rm II}}$}
+\section{Fermi-sea contribution}
 \label{app:sigmaII}
 
-The Smr\v{c}ka--\v{S}treda decomposition splits the Hall conductivity as $\corr{\sigma_{yx}}=\corr{\sigma_{yx}^{\rm I}}+\corr{\sigma_{yx}^{\rm II}}$, where $\corr{\sigma_{yx}^{\rm I}}$ is given by Eq.~\eqref{eq:KB}, and
+The Smr\v{c}ka--\v{S}treda decomposition splits the Hall conductivity as $\sigma_{yx} = \sigma_{yx}^{\rm I} + \sigma_{yx}^{\rm II} $, where $\sigma_{yx}^{\rm I}$ is given by Eq.~\eqref{eq:KB}.
+
+\subsection{No disorder}
+
+The clean limit is given by the Kubo--TKNN sum over the filled Fermi sea,
 \begin{align}
 \label{eq:sigmaII-general}
-\corr{\sigma_{yx}^{\rm II}} = \frac{e^2} {\mathcal V}
+\sigma_{yx}^{\rm II} = \frac{e^2} {\mathcal V}
 \sum_{E_\alpha<\upmu}\;\sum_{\beta\neq\alpha}
-\frac{2\,\mathrm{Im}\!\left(\langle\alpha|\;\corr{v_y}\;|\beta\rangle
-\,\langle\beta|\;\corr{v_x}\;|\alpha\rangle\right)} {(E_\alpha-E_\beta)^2}
+\frac{2\,\mathrm{Im}\!\left(\langle\alpha|\; v_y \;|\beta\rangle
+\,\langle\beta|\; v_x \;|\alpha\rangle\right)} {(E_\alpha-E_\beta)^2}\,,
 \end{align}
-is the clean-limit Kubo--TKNN sum over the filled Fermi sea. It is built from retarded Green's functions alone, weighted by the full Fermi function rather than by $-\partial_E f$, and it remains finite as $\Gamma\to0$. For LL states $\alpha=(n,s)$ and $\beta=(m,\tilde s)$, the sum diverges term by term, because the hole branch is filled at every $n$. The inner sum runs over every $\beta\neq\alpha$ regardless of occupation, and the divergent piece is therefore the same at any $\upmu$ and at charge neutrality ($\upmu=0$). Subtracting the two leaves a finite sum over the levels occupied between $\upmu=0$ and $\upmu$. For the Dirac cone, this regularisation, combined with the \v{S}treda formula $\corr{\sigma_{yx}^{\rm II}}=\corr{e\,}\partial \Delta n/\partial B|_\upmu$, where $\Delta n(\upmu,B)=n(\upmu,B)-n(0,B)$, gives
+which is built from retarded Green's functions alone, weighted by the full Fermi function rather than by $-\partial_E f$, and remains finite as $\Gamma\to0$. For LL states $\alpha=(n,s)$ and $\beta=(m,\tilde s)$, the sum diverges term by term, because the hole branch is filled at every $n$. The inner sum runs over every $\beta\neq\alpha$ regardless of occupation, and the divergent piece is therefore the same at any $\upmu$ and at charge neutrality ($\upmu=0$). Subtracting the two leaves a finite sum over the levels occupied between $\upmu=0$ and $\upmu$. For the Dirac cone, this regularisation, combined with the \v{S}treda formula $\sigma_{yx}^{\rm II} = \corr{e\,}\partial \Delta\varrho/\partial B|_\upmu$ (where $\Delta\varrho(\upmu,B)=\varrho(\upmu,B)-\varrho(0,B)$ is the density measured from neutrality), gives
+%%%%%%%%%%%%55
 \begin{align}
-\corr{\sigma_{yx}^{\rm II}}(\upmu) = \corr{\frac{e^2} {2 \, \pi}}
-\left\{ N(\upmu)+\tfrac12 \right\} \mathrm{sgn}(\upmu)\,,\quad N(\upmu)
+\sigma_{yx}^{\rm II} (\upmu) = \frac{e^2} {2 \, \pi}
+\left\{ \mathcal N(\upmu)+\tfrac12 \right\} \mathrm{sgn}(\upmu)\,,\quad \mathcal N(\upmu)
 =\left\lfloor\frac{\upmu^2}{\omega_B^2}\right\rfloor .
 \end{align}
 The half-integer shift traces back to the zero mode, shared between the two branches.
 
-For the GNR, the newly occupied conduction levels, $n\in\mathcal N(\upmu)=\{n\geq0:E_n<\upmu\}$, form a band of consecutive indices, because the spectrum is non-monotonic in $n$. Each couples to its same-branch and opposite-branch neighbours $m=n\pm1$. The $k_x$ sum contributes the degeneracy factor $\mathcal V/(2\,\pi\,\ell_B^2)$, which cancels the $1/\mathcal V$ prefactor, and the regularised sum retains an intraband and an interband piece,
+For the GNR, the newly occupied conduction levels, $n\in\mathcal I(\upmu)=\{n\geq0:E_n<\upmu\}$, form a band of consecutive indices, because the spectrum is non-monotonic in $n$. Each couples to its same-branch and opposite-branch neighbours $m=n\pm1$. The $k_x$ sum contributes the degeneracy factor $\mathcal V/(2\,\pi\,\ell_B^2)$, which cancels the $1/\mathcal V$ prefactor, and the regularised sum retains an intraband and an interband piece,
 \begin{align}
-\corr{\sigma_{yx}^{\rm II}}(\upmu) = \corr{\frac{e^2\,\varepsilon_c^2}{4\,\pi}}
-\sum_{n\in\mathcal N(\upmu)}\sum_{m=n\pm1}
-\mathrm{sgn}(m-n)\,\max(n,m) \left\{
+\sigma_{yx}^{\rm II}(\upmu) =  \frac{e^2\,\varepsilon_c^2}{4\,\pi}
+\sum_{n\in\mathcal I(\upmu)}\sum_{m=n\pm1} \mathrm{sgn}(m-n)\,\max(n,m) \left\{
 \frac{\mathcal Q_{nm}^{++}}{(E_n-E_m)^2}
 + \frac{\mathcal Q_{nm}^{+-}}{(E_n+E_m)^2} \right\} ,
 \end{align}
-with $\mathcal Q_{nm}^{s\tilde s}$ of Eq.~\eqref{eq:vx_matrix_element}. For $\Delta\to0$ and $\varepsilon_r\to0$, the Hamiltonian commutes with $\sigma_x$, the electron and hole branches decouple, and the model reduces to two parabolic bands. The interband term then vanishes, and $\sum_{m=n\pm1}\mathrm{sgn}(m-n)\max(n,m)=1$ leaves the integer Hall sequence of the nonrelativistic electron gas, without a half-integer shift. The Dirac sequence is therefore not a limit of the GNR. For the GNR, the interband term is generically nonzero, and the sum evaluates to $\corr{e^2\,\mathcal C/(2\,\pi)}$ for every $\upmu$ in a gap of the LL spectrum, with the integer $\mathcal C$ given below.
+with $\mathcal Q_{nm}^{s\tilde s}$ of Eq.~\eqref{eq:vx_matrix_element}. For $\Delta\to0$ and $\varepsilon_r\to0$, the Hamiltonian commutes with $\sigma_x$, the electron and hole branches decouple, and the model reduces to two parabolic bands. The interband term then vanishes, and $\sum_{m=n\pm1}\mathrm{sgn}(m-n)\max(n,m)=1$ leaves the integer Hall sequence of the nonrelativistic electron gas, without a half-integer shift. The Dirac sequence is therefore not a limit of the GNR. For the GNR, the interband term is generically nonzero, and the sum evaluates to $ e^2\,\mathcal C/(2\,\pi) $ for every $\upmu$ in a gap of the LL spectrum, with the integer $\mathcal C$ given below.
 
 The closed form follows more simply from \v{S}treda-formula level counting~\cite{smrcka}. Since the checkmark spectrum is non-monotonic, $E_n<\upmu$ admits two solutions on the conduction branch, one on the descending side ($\varepsilon_n<\varepsilon_r$) and one on the ascending side ($\varepsilon_n>\varepsilon_r$). The filled conduction levels form a band between two field-dependent turning indices, $n_{\rm F}^{<}$ and $n_{\rm F}^{>}$, which are the highest-occupied LLs of the descending and ascending sets, respectively~\cite{barati-nlsm-qhe}. Counting this band gives
 \begin{align}
-\corr{\sigma_{yx}^{\rm II}} = \corr{\frac{e^2\,\mathcal C}{2 \, \pi}}\,,\quad \mathcal C = n_{\rm F}^{>}+1-n_{\rm F}^{<}\,,
+\sigma_{yx}^{\rm II} = \frac{e^2\,\mathcal C}{2 \, \pi}\,,
+\quad \mathcal C = n_{\rm F}^{>}+1-n_{\rm F}^{<}\,,
 \end{align}
-where $\mathcal C$ is the Chern number of the filled particle-branch LLs defined in Ref.~\cite{barati-nlsm-qhe}. As $B$ is varied at fixed $\upmu$, $\mathcal C$ steps between consecutive integers each time a level crosses $\upmu$, producing the bumpy Hall plateaux of Ref.~\cite{barati-nlsm-qhe}. \corr{For $\upmu$ in a gap of the LL spectrum, Eq.~\eqref{eq:sigmaII-general} is the full Hall conductivity of the clean system. At finite broadening, $\corr{\sigma_{yx}^{\rm I}}$ and $\corr{\sigma_{yx}^{\rm II}}$ are linked by the overlap term of Ref.~\cite{bonbien_manchon}, and these clean-limit values cannot simply be added to the disorder-broadened $\corr{\sigma_{yx}^{\rm I}}$ computed in this paper.}
+where $\mathcal C$ is the Chern number of the filled particle-branch LLs defined in Ref.~\cite{barati-nlsm-qhe}. As $B$ is varied at fixed $\upmu$, $\mathcal C$ steps between consecutive integers each time a level crosses $\upmu$, producing the bumpy Hall plateaux of Ref.~\cite{barati-nlsm-qhe}.
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Broadening due to disorder}
+%at the centre of the LLL}
+
+\corr{At finite broadening, both the terms must be built from the same disorder-averaged Green's functions. We therefore evaluate $\sigma_{yx}^{\rm II}$ at the same broadening through the \v{S}treda formula, $\sigma_{yx}^{\rm II}=e^2\,\partial\varrho/\partial(e\,B)|_{\upmu}$. The density $\varrho$, measured from charge neutrality, is built from the broadened spectral functions of Eq.~\eqref{eq:sig-general},}
+\begin{align}
+\varrho(\upmu,B) = \frac{e\,B}{2\,\pi}\sum_{n,s}\varpi_{n,s}(\upmu,B)\,,\quad
+\varpi_{n,s}(\upmu,B) = \int_{-\infty}^{\upmu}\frac{d E}{2\,\pi}\,\mathcal A_{n,s}(E)\,,
+\label{eq:rho-streda}
+\end{align}
+\corr{where the filled hole branch drops out of the difference from neutrality, apart from its Lorentzian tails. Differentiating at fixed $\upmu$ gives two terms,}
+\begin{align}
+\frac{\sigma_{yx}^{\rm II}}{e^2} = \frac{1}{2\,\pi}\sum_{n,s}\varpi_{n,s}
++ \frac{e\,B}{2\,\pi}\sum_{n,s}\frac{\partial \varpi_{n,s}}{\partial (e\,B)}\bigg|_{\upmu}\,.
+\label{eq:streda-two-terms}
+\end{align}
+
+\corr{Consider a non-degenerate LLL at $\upmu=E_g$. No conduction level lies below it, and its spectral function is symmetric about $E_g$. Hence $\varpi_{n_g,+}=1/2$ for every $B$. Every other level contributes only through its Lorentzian tail, which is of the order of $\Gamma_{n,s}/\Delta_\pm$ and vanishes with the linewidth. The first term of Eq.~\eqref{eq:streda-two-terms} is then $1/4\,\pi$. The second term comes entirely from the field dependence of the LLL energy. With $\varpi_{n_g,+}=\tfrac12+\pi^{-1}\arctan\!\left(\frac{\upmu-E_g}{\Gamma_{n_g,+}}\right)$, the width does not contribute at the centre, and}
+\begin{align}
+\frac{\partial \varpi_{n_g,+}}{\partial (e\,B)}\bigg|_{\upmu=E_g} = -\,\frac{1}{\pi\,\Gamma_{n_g,+}}\,\frac{d E_g}{d(e\,B)}\,,
+\quad
+\sigma_{yx}^{\rm II}(E_g) = \frac{e^2}{4\,\pi} - \frac{e^2}{2\,\pi}\,\frac{e\,B}{\pi\,\Gamma_{n_g,+}}\,\frac{d E_g}{d(e\,B)}\,.
+\end{align}
+%%%%%%%%%%%%%%%%%%%%%5555
+The FS term at the same point follows from Eq.~\eqref{eq:sigxy-ql-final} with $\mathcal B_{n_g,+}=0$ and $\mathcal A_{n_g,+}=2/\Gamma_{n_g,+}$. Writing $|v_{n,s}|^2$ as $|\langle\tilde k_x,n_g,+|\,v_x\,|k_x,n,s\rangle|^2$ at a fixed guiding centre, and using $\sum_{k_x}\to\mathcal V\,e\,B/2\,\pi$, we obtain
+\begin{align}
+\sigma_{yx}^{\rm I}(E_g) = \frac{e^2}{2\,\pi}\,\frac{e\,B}{\pi\,\Gamma_{n_g,+}}
+\sum_{(n,s)}\mathrm{sgn}(n-n_g)\,\frac{|v_{n,s}|^2}{s\,E_n-E_g}\,.
+\end{align}
+\corr{The sum is the Hellmann--Feynman expression~\cite{feynman_forces} for the field derivative of the level, as follows. The field enters the Hamiltonian only through $k_x\to k_x-e\,B\,y$, and $\partial \mathcal H/\partial(e\,B)=-\,y\,v_x$ at fixed $k_x$. Hence $d E_g/d(e\,B)=-\langle g|\,y\,v_x|g\rangle$. Inserting a complete set of states, the term with $\alpha=g$ vanishes because $\langle g|\,v_x|g\rangle=0$ by Eq.~\eqref{eqmat0}. For $\alpha\neq g$, the relation $v_y=i\,[\mathcal H,y]$ gives $\langle g|\,y\,|\alpha\rangle=-\,i\,\langle g|\,v_y\,|\alpha\rangle/(E_g-E_\alpha)$. With Eq.~\eqref{eq:vyvx_matrix_element}, this yields}
+\begin{align}
+\frac{d E_g}{d(e\,B)} = \sum_{(n,s)}\mathrm{sgn}(n-n_g)\,\frac{|v_{n,s}|^2}{s\,E_n-E_g}\,.
+\end{align}
+%%%%%%%%%%%%%%%%%%
+\corr{We have also confirmed numerically that, at constant broadening, $\sigma_{yx}^{\rm I} + \sigma_{yx}^{\rm II}$ reproduces the full Kubo--Bastin Hall conductivity obtained by integrating its derivative with respect to $\upmu$ from charge neutrality. The terms of order $1/\Gamma_{n_g,+}$ in $\sigma_{yx}^{\rm I}$ and $\sigma_{yx}^{\rm II}$ therefore cancel exactly, and the total is}
+%%%%%%%%%%%%%%%%%%%5
+\begin{align}
+\sigma_{yx}(E_g) = \frac{e^2}{4\,\pi} + \mathcal O\!\left(\frac{\Gamma_{n,s}}{\Delta_\pm}\right).
+\end{align}
+
+
+\corr{At a degenerate point $\rho=2N$, the same steps apply to each of the two LLL levels $i\in\{n_1,n_2\}$. Both have $\varpi_{i,+}=1/2$, and $\langle k_x,n_1,+|\,v_x\,|k_x,n_2,+\rangle=0$, because $\mathcal Q^{++}_{n_1n_2}=0$ for $a_{n_2}=-a_{n_1}$. The partner level therefore contributes neither to $\sigma_{yx}^{\rm I}$ nor to the sum defining $d E_i/d(e\,B)$, in which the term $\alpha\neq i$ has the vanishing factor $\langle\alpha|\,v_x\,|i\rangle$. The first term of Eq.~\eqref{eq:streda-two-terms} is then $2/4\,\pi$, and the $1/\Gamma_{i,+}$ terms cancel level by level. Within the LLL truncation of Eq.~\eqref{eqsel_LLL}, with $\sigma_{yx}^{\rm II}$ built from the LLL alone, the leading term of $\sigma_{yx}^{\rm I}$ for level $i$ equals $e^2\,e\,B\,(dE_i/d(e\,B))/(2\,\pi^2\,\Gamma_{i,+})$, as in the non-degenerate case. It cancels the field-derivative part of $\sigma_{yx}^{\rm II}$, and what remains is the replacement of $1/\Delta_{n,s}$ by $\Delta_{n,s}/(\Delta_{n,s}^2+\Gamma_{n,s}^2)$ in $\mathcal B_{n,s}$. With $\Delta_{n,s}=s\,E_n-E_g$, we obtain
+\begin{align}
+\sigma_{yx}(2N)-\frac{e^2}{2\,\pi}=-\,\frac{e^2}{2\,\pi}\,\frac{e\,B}{\pi}\sum_{i}\frac{1}{\Gamma_{i,+}}\sum_{(n,s)}\mathrm{sgn}(n-n_i)\,|v^{(i)}_{n,s}|^2\,
+\frac{\Gamma_{n,s}^2}{\Delta_{n,s}\left(\Delta_{n,s}^2+\Gamma_{n,s}^2\right)}\,,
+\label{eq:dev-2N}
+\end{align}
+where $i$ runs over the two LLL members and $(n,s)$ over $(n_i\pm1,\pm)$ without the partner $(n_j,+)$. The level $(n_j,-)$ of the same index is included, since its matrix element does not vanish. We have evaluated Eq.~\eqref{eq:dev-2N} for the three potentials, the three gaps, and $N=10$ and $15$. It reproduces the total of Eq.~\eqref{eq:sigmaII-centre} to rounding error, and the Hellmann--Feynman identity holds level by level to the same accuracy. The correction is of the order of $\Gamma_{n,s}^2/\Gamma_{i,+}$, which vanishes linearly with the linewidth for widths of the same order. It is not the full correction at this order, because the Lorentzian tails of the levels outside the truncation contribute equally. Away from $\rho=2N$, the two LLL candidates $(1)=(n_1,+)$ and $(2)=(n_2,+)$ are split by $\delta=E_2-E_1>0$ and have unequal SCBA linewidths $\Gamma_1\neq\Gamma_2$ [cf. Eq.~\eqref{eq:Gamma-master}]. Evaluating Eq.~\eqref{eq:streda-two-terms} at $\upmu=E_1$ gives $\varpi_1(E_1)=1/2$ and $\varpi_2(E_1)=\tfrac12-\pi^{-1}\arctan\!\left(\delta/\Gamma_2\right)$, while
+\begin{align}
+\frac{\partial \varpi_2}{\partial(e\,B)}\bigg|_{\upmu=E_1}
+= -\,\frac{\Gamma_2}{\pi\,(\delta^2+\Gamma_2^2)}
+\,\frac{d E_2}{d(e\,B)}
++ \frac{\delta}{\pi\,(\delta^2+\Gamma_2^2)}
+\,\frac{d \Gamma_2}{d(e\,B)}\,.
+\end{align}
+Together with $\mathcal B_{2,+}(E_1)=-\,2\,\delta/(\delta^2+\Gamma_2^2)$ in $\sigma_{yx}^{\rm I}(E_1)$, the inter-level matrix element $\propto \mathcal Q^{++}_{n_1 n_2}\propto \delta^2$ produces the sharp crossover peak at $\delta\sim\Gamma_2$ and decays towards the single-LLL value for $\delta\gg\Gamma_2$.}
+\corr{The argument assumes the LLL truncation of Eq.~\eqref{eqsel_LLL} and neglects vertex corrections, as in the rest of this work.}
+
+%%%%%%%%%%%%%
 \section{Conductivity of the Dirac cone}
 \label{appdirac}
+
+\subsection{Longitudinal and transverse conductivity at charge-neutrality}
 
 For the Dirac cone, the velocity operators are $v_x=v_F\,\sigma_x$ and $v_y=v_F\,\sigma_y$, which act only on the pseudospin. The pseudospin matrix elements between the spinors of Eq.~\eqref{eq:dirac-eigenspinor} are
 \begin{align}
 \langle \tilde n,\tilde s|\,\sigma_x\,|n,s\rangle
-= \corr{-\,}\frac12 \,\Big( s\,\delta_{\tilde n,n+1} + \tilde s\,\delta_{\tilde n,n-1} \Big )\,,\quad
+= -\,\frac12 \,\Big( s\,\delta_{\tilde n,n+1} + \tilde s\,\delta_{\tilde n,n-1} \Big )\,,\quad
  \langle \tilde n,\tilde s|\,\sigma_y\,|n,s\rangle = \corr{-\,}\frac{i}{2}\,
- \Big ( -\, s\,\delta_{\tilde n,n+1} + \tilde s\,\delta_{\tilde n,n-1} \Big )\,\corr{\text{ for } n,\,\tilde n\geq1}\,.
+ \Big ( -\, s\,\delta_{\tilde n,n+1} + \tilde s\,\delta_{\tilde n,n-1} \Big )\,,\text{ for } n,\,\tilde n\geq1 \,.
 \end{align}
-As for the GNR, the plane-wave overlap gives $\delta_{k_x,\tilde k_x}$, which makes the guiding centres coincide, and the oscillator overlaps reduce to $\int dy\,\phi_m(y)\,\phi_{m'}(y)=\delta_{mm'}$. Hence, $\langle \tilde k_x,\tilde n,\tilde s|\,v_{x}\,|k_x,n,s\rangle = \delta_{k_x,\tilde k_x}\,v_F\,\langle \tilde n,\tilde s|\,\sigma_{x}\,|n,s\rangle$, and likewise for $v_y$. The Dirac cone thus obeys the same vv selection rule as the GNR. In the ultraquantum limit, $\upmu$ cuts the zeroth LL, and Eqs.~\eqref{eq:dirac-eigenspinor} and \eqref{eq:dirac-eigenspinor-LLL} give
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+The plane-wave overlap gives $\delta_{k_x,\tilde k_x}$, which makes the guiding centres coincide, and the oscillator overlaps reduce to $\int dy\,\phi_m(y)\,\phi_{m'}(y)=\delta_{mm'}$. Hence, $\langle \tilde k_x,\tilde n,\tilde s|\,v_{x}\,|k_x,n,s\rangle = \delta_{k_x,\tilde k_x}\,v_F\,\langle \tilde n,\tilde s|\,\sigma_{x}\,|n,s\rangle$, and likewise for $v_y$. The Dirac cone thus obeys the same vv selection rule as the GNR. In the ultraquantum limit, $\upmu$ cuts the zeroth LL, and Eqs.~\eqref{eq:dirac-eigenspinor} and \eqref{eq:dirac-eigenspinor-LLL} give
 \begin{align}
 \langle \tilde k_x,0|\,v_x\,|k_x,n,s\rangle
 = \delta_{k_x,\tilde k_x}\,\frac{v_F}{\sqrt2}\,\delta_{n,1}\,, \quad
@@ -832,19 +978,19 @@ The $k_x$ sum contributes the Landau degeneracy $\mathcal V/(2\,\pi\,\ell_B^2)$,
 \begin{align}
 & \sigma_{xx}^{ql}(\upmu)
 =\sum_{s=\pm}\frac{e^2\,v_F^2}{8\,\pi^2\,\ell_B^2}\,\mathcal A_{0}(\upmu)\,\mathcal A_{1,s}(\upmu)\,,\quad
-\corr{\sigma_{yx}^{ql}}(\upmu) = -\sum_{s=\pm}\frac{e^2\,v_F^2}{16\,\pi^2\,\ell_B^2}
+\sigma_{yx}^{\rm I,ql} (\upmu) = -\sum_{s=\pm}\frac{e^2\,v_F^2}{16\,\pi^2\,\ell_B^2}
 \left\{ \mathcal B_{1,s}(\upmu)\, \mathcal A_{0}(\upmu) - \mathcal A_{1,s}(\upmu)
 \, \mathcal B_{0}(\upmu) \right\},
 \end{align}
-with $D_0=\upmu$ and $D_{1,s}=\upmu-s\,\omega_B$ in Eq.~\eqref{eq:sig-general}. Since the LLL is pinned at zero energy, the chemical potential in the ultraquantum limit sits at $\upmu=0$, which gives $\mathcal B_{0}(0)= 0$ and $\mathcal A_{0}(0) = 2/ \Gamma_0$. The levels $(1,\pm)$, at $\pm\,\omega_B$, are particle--hole symmetric, and their linewidths coincide, $\Gamma_{1,\pm}\equiv\Gamma_1$. Since $\mathcal B_{1,s}(0)\propto -\,s\,\omega_B$, the two terms of $\corr{\sigma_{yx}^{ql}}$ cancel, and
+with $D_0=\upmu$ and $D_{1,s}=\upmu-s\,\omega_B$ in Eq.~\eqref{eq:sig-general}. Since the LLL is pinned at zero energy, the chemical potential in the ultraquantum limit sits at $\upmu=0$, which gives $\mathcal B_{0}(0)= 0$ and $\mathcal A_{0}(0) = 2/ \Gamma_0$. The levels $(1,\pm)$, at $\pm\,\omega_B$, are particle--hole symmetric, and their linewidths coincide, $\Gamma_{1,\pm}\equiv\Gamma_1$. Since $\mathcal B_{1,s}(0)\propto -\,s\,\omega_B$, the two terms of $ \sigma_{yx}^{\rm I,ql} $ cancel, and
 \begin{align}
 \sigma_{xx}^{ql}(0)= \frac{e^2 \, v_F^2 \, \Gamma_1}
 {\pi^2 \, \ell_B^2
 \, \Gamma_0 \, (\omega_B^2+\Gamma_1^2)}\,,
 \quad \omega_B^2= \frac{2 \, v_F^2 } {\ell_B^2}\,,
-\quad \corr{\sigma_{yx}^{ql}}(0) = 0\,,
+\quad \sigma_{yx}^{\rm I,ql} (0) = 0\,,
 \end{align}
-independent of the impurity model. The disorder-broadened $\corr{\sigma_{yx}^{\rm I}}$ therefore vanishes. The Fermi-sea contribution $\corr{\sigma_{yx}^{\rm II}}$ (Appendix~\ref{app:sigmaII}) evaluates to $\corr{\pm\,e^2/(4\,\pi)}$ for $\upmu$ just above or below the broadened zero mode, which is the half-integer-shifted Hall sequence of a single Dirac cone~\cite{Gusynin2005PRL, Zheng2002PRB}. Within the broadened zero mode, $\corr{\sigma_{yx}^{\rm II}}$ crosses over smoothly between these values, and particle--hole symmetry makes the total Hall conductivity vanish at $\upmu=0$.
+independent of the impurity model. The disorder-broadened $ \sigma_{yx}^{\rm I} $ therefore vanishes. $ \sigma_{yx}^{\rm II}$ [cf. Appendix~\ref{app:sigmaII}] evaluates to $ \pm\,e^2/(4\,\pi) $ for $\upmu$ just above or below the broadened zero mode, which is the half-integer-shifted Hall sequence of a single Dirac cone~\cite{Gusynin2005PRL, Zheng2002PRB}. Within the broadened zero mode, $ \sigma_{yx}^{\rm II} $ crosses over smoothly between these values, and particle--hole symmetry makes the total Hall conductivity vanish at $\upmu=0$. We have confirmed this numerically with the exact Dirac LL states and a constant linewidth for all levels. $\sigma_{yx}^{\rm I}+\sigma_{yx}^{\rm II}$ vanishes at $\upmu=0$ and tends smoothly to $e^2/4\,\pi$ for $|\upmu|$ large compared with the linewidth, within about $0.5$ per cent at $\upmu=5\,\Gamma$.
 
 The linewidths follow from Eq.~\eqref{eqsel_LLL}. The zero mode is self-consistent, while $\Sigma_1(\upmu)=\vartheta_1/\{\upmu-\Sigma_0(\upmu)\}$ is evaluated with the already determined $\Sigma_0$. At $\upmu=0$, this gives
 \begin{align}
@@ -858,7 +1004,7 @@ where the factor $1/2$ is the spinor weight of the overlap of $|k_x,0\rangle$ wi
 
 \item Gaussian potential: Eq.~\eqref{eq:self-energy-final} gives $\vartheta_0\propto1/S$ and $\vartheta_1\propto1/(2\,S^2)$, with $S = 1+ 2\,R^2/\ell_B^2$, and hence $\Gamma_1=\Gamma_0/(2\,S)$. This reduces to the pointlike result for $R\to0$.
 
-\item Yukawa potential: we use the free screening wavevector $\kappa$ and the amplitude $\tilde V_0$ of Sec.~\ref{sec:disorder-comparison}. With $L_0^0=L_0^1=1$ in Eq.~\eqref{eq:yukawa-nn}, and the identities $\int_0^\infty du\,e^{-u}/(u+\zeta)=\mathfrak g$ and $\int_0^\infty du\,u\,e^{-u}/(u+\zeta)=1-\zeta\,\mathfrak g$, where $\mathfrak g\equiv e^\zeta\,\mathrm{E}_1(\zeta)$ and $\mathrm{E}_1$ is the exponential integral, we obtain
+\item Yukawa potential: we use the free screening wavevector $\kappa$ and the amplitude $\tilde V_0$ of Eq.~\eqref{eq:yukawa-pot}. With $L_0^0=L_0^1=1$ in Eq.~\eqref{eq:yukawa-nn}, and the identities $\int_0^\infty d\mathsf u\,e^{-\mathsf u}/(\mathsf u+\zeta)=\mathfrak g$ and $\int_0^\infty d\mathsf u\,\mathsf u\,e^{-\mathsf u}/(\mathsf u+\zeta)=1-\zeta\,\mathfrak g$, where $\mathfrak g\equiv e^\zeta\,\mathrm{E}_1(\zeta)$ and $\mathrm{E}_1$ is the exponential integral, we obtain
 \begin{align}
 \vartheta_0=\frac{n_{\rm imp}\,\tilde V_0^2}{4\,\pi}\,\mathfrak g\,,\quad
 \vartheta_1=\frac{n_{\rm imp}\,\tilde V_0^2}{8\,\pi}
@@ -888,7 +1034,7 @@ Eq.~\eqref{eqdiracxx} corrects two errors of Ref.~\cite{dirac-qtm}. First, the s
 \sigma_{xx}^{ql}=\frac{e^2}{4\,\pi^2}\,\frac{2\,\vartheta_1/\vartheta_0}{1+\vartheta_1^2/(\vartheta_0\,\omega_B^2)} \text{ (this work)}\,,\quad
 \sigma_{xx}^{ql}=\frac{e^2}{4\,\pi^2}\,\frac{\sqrt{\vartheta_1/\vartheta_0}}{1+\vartheta_1/\omega_B^2} \text{ (Ref.~\cite{dirac-qtm})}\,.
 \end{align}
-For pointlike disorder, our clean-limit value exceeds that of Ref.~\cite{dirac-qtm} by a factor of $\sqrt2$, and the disorder correction is $\gamma/2$ instead of $\gamma$. For the Gaussian potential, Ref.~\cite{dirac-qtm} obtains $\rho_{xx}^{ql}\propto\sqrt S\,(1+\gamma/S^2)$, whereas Eq.~\eqref{eqdiracxx} gives $\rho_{xx}^{ql}\propto S\,\{1+\gamma/(2\,S^3)\}$. With $S=1+u$ and $u\equiv2\,R^2/\ell_B^2$, the coefficients of the linear-in-$u$ correction relative to the zero-field value are $(1-3\,\gamma)/\{2\,(1+\gamma)\}$ in Ref.~\cite{dirac-qtm} and $(1-\gamma)/(1+\gamma/2)$ here, which change sign at $\gamma=1/3$ and $\gamma=1$, respectively. For $u\gg1$, our resistivity grows linearly in $B$, while that of Ref.~\cite{dirac-qtm} grows as $\sqrt B$. For the Yukawa potential, Eq.~(16) of Ref.~\cite{dirac-qtm} contains a further sign error, namely $1+\zeta\,\mathfrak g$ wherever the integral $\int_0^\infty du\,u\,e^{-u}/(u+\zeta)$ gives $1-\zeta\,\mathfrak g$, in addition to the two errors above. The physical consequences are discussed in Sec.~\ref{sec:dirac-contrast}.
+For pointlike disorder, our clean-limit value exceeds that of Ref.~\cite{dirac-qtm} by a factor of $\sqrt2$, and the disorder correction is $\gamma/2$ instead of $\gamma$. For the Gaussian potential, Ref.~\cite{dirac-qtm} obtains $\mathcal R_{xx}^{ql}\propto\sqrt S\,(1+\gamma/S^2)$, whereas Eq.~\eqref{eqdiracxx} gives $\mathcal R_{xx}^{ql}\propto S\,\{1+\gamma/(2\,S^3)\}$. With $S=1+\mathfrak s$ and $\mathfrak s\equiv2\,R^2/\ell_B^2$, the coefficients of the linear-in-$\mathfrak s$ correction relative to the zero-field value are $(1-3\,\gamma)/\{2\,(1+\gamma)\}$ in Ref.~\cite{dirac-qtm} and $(1-\gamma)/(1+\gamma/2)$ here, which change sign at $\gamma=1/3$ and $\gamma=1$, respectively. For $\mathfrak s\gg1$, our resistivity grows linearly in $B$, while that of Ref.~\cite{dirac-qtm} grows as $\sqrt B$. For the Yukawa potential, Eq.~(16) of Ref.~\cite{dirac-qtm} contains a further sign error, namely $1+\zeta\,\mathfrak g$ wherever the integral $\int_0^\infty du\,u\,e^{-u}/(u+\zeta)$ gives $1-\zeta\,\mathfrak g$, in addition to the two errors above. The physical consequences are discussed in Sec.~\ref{sec:dirac-contrast}.
 
 In Ref.~\cite{dirac-qtm}, $\kappa$ is determined self-consistently through the RPA for the static dielectric function of a massless Dirac cone in the ultraquantum limit. At zero temperature, the RPA screening wavevector is
 \begin{align}
@@ -897,19 +1043,19 @@ In Ref.~\cite{dirac-qtm}, $\kappa$ is determined self-consistently through the R
 \end{align}
 which follows from the Lindhard function of a 2D Dirac system at $\boldsymbol{q}\to0$, with the chemical potential pinned at the zeroth LL. Then $\zeta = \kappa_{\rm rpa}^2\,\ell_B^2/2 = \alpha_{\rm eff}^2/2$, with the effective fine-structure constant $\alpha_{\rm eff} = e^2/(2\, \pi\, \epsilon \, v_F)$. Hence, $\zeta$, $\vartheta_0$, and $\vartheta_1$ are field-independent, and the field enters $\sigma_{xx}^{ql}$ only through $\gamma_y\propto\ell_B^2$.
 
-The asymptotic field dependence of the resistivity, $\rho_{xx}^{ql}=1/\sigma_{xx}^{ql}$ (since $\corr{\sigma_{yx}^{ql}} = 0$), follows from Eq.~\eqref{eqdiracxx}:
+The asymptotic field dependence of the resistivity, $\mathcal R_{xx}^{ql}=1/\sigma_{xx}^{ql}$ (since $ \sigma_{yx}^{\rm I,ql}  = 0$), follows from Eq.~\eqref{eqdiracxx}:
 \begin{enumerate}
 
-\item Pointlike disorder: $\rho_{xx}^{ql}$ is field-independent.
+\item Pointlike disorder: $\mathcal R_{xx}^{ql}$ is field-independent.
 
-\item Gaussian potential: $\rho_{xx}^{ql} \propto S\left \{1 + \gamma / (2\,S^3) \right \}$. For $u \gg 1$, $\rho_{xx}^{ql}\propto u\propto B$. For $u\ll 1$, $\rho_{xx}^{ql} \propto 1+\gamma/2 + u\,(1-\gamma) + \mathcal O(u^2)$, a constant with a linear-in-$B$ correction.
+\item Gaussian potential: $\mathcal R_{xx}^{ql} \propto S\left \{1 + \gamma / (2\,S^3) \right \}$. For $\mathfrak s \gg 1$, $\mathcal R_{xx}^{ql}\propto \mathfrak s\propto B$. For $\mathfrak s\ll 1$, $\mathcal R_{xx}^{ql} \propto 1+\gamma/2 + \mathfrak s\,(1-\gamma) + \mathcal O(\mathfrak s^2)$, a constant with a linear-in-$B$ correction.
 
-\item Yukawa potential: at fixed $\kappa$, $\zeta\propto B^{-1}$ vanishes as $B\to\infty$. Then $\mathfrak g\simeq-\ln\zeta-\gamma_E$, with Euler's constant $\gamma_E$, diverges logarithmically, $\zeta\,\mathfrak g\to 0$, and $\gamma_y\to0$. Hence, $\sigma_{xx}^{ql} \simeq e^2/(4\,\pi^2\, \mathfrak g)$, and $\rho_{xx}^{ql}\propto\ln B$. For the RPA-determined $\kappa$, only $\gamma_y\propto\ell_B^2$ varies, and the expansion in $\ell_B^2$ gives $\rho_{xx}^{ql}=\rho_\infty+c\,\ell_B^2+\mathcal O(\ell_B^4)$. The resistivity thus approaches a constant with a $1/B$ correction, consistent with Ref.~\cite{dirac-qtm}. The corrections discussed above change only the coefficients $\rho_\infty$ and $c$, and not this functional form.
+\item Yukawa potential: at fixed $\kappa$, $\zeta\propto B^{-1}$ vanishes as $B\to\infty$. Then $\mathfrak g\simeq-\ln\zeta-\gamma_E$, with Euler's constant $\gamma_E$, diverges logarithmically, $\zeta\,\mathfrak g\to 0$, and $\gamma_y\to0$. Hence, $\sigma_{xx}^{ql} \simeq e^2/(4\,\pi^2\, \mathfrak g)$, and $\mathcal R_{xx}^{ql}\propto\ln B$. For the RPA-determined $\kappa$, only $\gamma_y\propto\ell_B^2$ varies, and the expansion in $\ell_B^2$ gives $\mathcal R_{xx}^{ql}=\mathcal R_\infty+c\,\ell_B^2+\mathcal O(\ell_B^4)$. The resistivity thus approaches a constant with a $1/B$ correction, consistent with Ref.~\cite{dirac-qtm}. The corrections discussed above change only the coefficients $\mathcal R_\infty$ and $c$, and not this functional form.
 
 \end{enumerate}
 In summary,
 \begin{align}
-\rho_{xx}^{ql} \sim
+\mathcal R_{xx}^{ql} \sim
 \begin{cases}
 B^0 &\text{ for pointlike} \\[4pt]
 B^{1} & \text{ for Gaussian} \; (R \gg \ell_B) \\[4pt]
@@ -920,7 +1066,49 @@ B^0 + \mathcal O(B^{-1}) & \text{ for Yukawa (RPA-fixed } \kappa \text{, as in R
 \label{eq:rho-scaling}
 \end{align}
 
+%%%%%%%%%%%%%
+\subsection{Hall conductivity away from charge-neutrality}
+\label{appdiracHall}
 
+\corr{We take the spectral functions as the Lorentzians of Eq.~\eqref{eq:sig-general}, with the widths $\Gamma_0$ of the zero mode and $\Gamma_1$ of the levels $(1,\pm)$ evaluated at $\upmu=0$, and the energy dependence of the self-energies for $\upmu\neq0$ neglected. Let $r\equiv\Gamma_1/\Gamma_0$ and $\omega_B^2=2\,v_F^2/\ell_B^2$. The velocity $v_x=v_F\,\sigma_x$ connects the zero mode only to the levels $(1,\pm)$, with $|\langle k_x,0|\,v_x\,|k_x,1,s\rangle|^2=v_F^2/2$, which is the spinor weight that enters $\vartheta_1$. Eq.~\eqref{eq:sigxy-ql} with $\mathrm{sgn}(1-0)=1$ and the Landau degeneracy $1/(2\,\pi\,\ell_B^2)$ gives}
+\begin{align}
+\sigma_{yx}^{\rm I}(\upmu)=-\,\frac{e^2\,\omega_B^2}{32\,\pi^2}\sum_{s=\pm}\left\{\mathcal B_{1,s}\,\mathcal A_0-\mathcal A_{1,s}\,\mathcal B_0\right\},
+\label{eq:sigI-dirac-ql}
+\end{align}
+\corr{with $\mathcal A_0=2\,\Gamma_0/(\upmu^2+\Gamma_0^2)$, $\mathcal B_0=2\,\upmu/(\upmu^2+\Gamma_0^2)$, $\mathcal A_{1,s}=2\,\Gamma_1/(D_s^2+\Gamma_1^2)$, $\mathcal B_{1,s}=2\,D_s/(D_s^2+\Gamma_1^2)$, and $D_s=\upmu-s\,\omega_B$. For $|\upmu|,\Gamma_1\ll\omega_B$, the sums are $\sum_s\mathcal B_{1,s}=-4\,\upmu/\omega_B^2$ and $\sum_s\mathcal A_{1,s}=4\,\Gamma_1/\omega_B^2$, each with relative corrections of the order of $\upmu^2/\omega_B^2$ and $\Gamma_1^2/\omega_B^2$. Hence}
+\begin{align}
+\sigma_{yx}^{\rm I}(\upmu)=\frac{e^2}{4\,\pi^2}\,
+\frac{\upmu\,(\Gamma_0+\Gamma_1)}{\upmu^2+\Gamma_0^2}\,.
+\label{eq:sigI-dirac}
+\end{align}
+%%%%%%%%%%%%%%%%%%%%%%%5
+\corr{The Fermi-sea part follows from the \v{S}treda formula $\sigma_{yx}^{\rm II}=e\,\partial\varrho/\partial B|_\upmu$, with the density of Eq.~\eqref{eq:rho-streda} measured from neutrality. The zero mode holds $e\,B/2\,\pi$ states per area and is half-filled at $\upmu=0$ for every $B$, so that its share is $(e\,B/2\,\pi^2)\arctan\!\left(\upmu/\Gamma_0\right)$. The levels $(n,\pm)$ with $n\geq1$ lie at $\pm\,E_n$ with $E_n=\omega_B\sqrt n$ and have a common width $\Gamma_n$. The part of their filling measured from neutrality is $(e\,B/2\,\pi^2)\{\arctan\!\left(\frac{\upmu-E_n}{\Gamma_n}\right)+\arctan\!\left(\frac{\upmu+E_n}{\Gamma_n}\right)\}$. The zero mode gives}
+\begin{align}
+\sigma_{yx}^{{\rm II},0}(\upmu)=\frac{e^2}{2\,\pi^2}
+\left\{
+\arctan \! \left(\frac{\upmu}{\Gamma_0} \right)
+-\alpha_0 \,\frac{\upmu\,\Gamma_0}{\upmu^2+\Gamma_0^2}\right\},\quad
+\alpha_0 \equiv \frac{d\ln\Gamma_0}{d\ln B}\,.
+\label{eq:sigII-dirac}
+\end{align}
+\corr{For $|\upmu|\ll E_n$, the filling of the pair $(n,\pm)$ is $2\,\Gamma_n\,\upmu/(\pi\,E_n^2)$ per state. Since $E_n^2\propto B$, the product of this filling with the degeneracy is independent of $B$ at constant $\Gamma_n$. The pair therefore contributes only through the field dependence of its width,}
+\begin{align}
+\sigma_{yx}^{{\rm II},n}(\upmu)=\frac{e^2}{\pi^2}\,\frac{\alpha_n\,\Gamma_n\,\upmu}{n\,\omega_B^2}\,,\quad
+\alpha_n\equiv\frac{d\ln\Gamma_n}{d\ln B}\,.
+\label{eq:sigII-tail}
+\end{align}
+This term vanishes for field-independent widths, and it is smaller than Eq.~\eqref{eq:sigII-dirac} by a factor of the order of $\Gamma_n\,\upmu/\omega_B^2$ per level. The truncation of the self-energy to the zero mode as the intermediate state does not determine the widths $\Gamma_n$ for $n\geq2$, and for equal widths the sum over $n$ of Eq.~\eqref{eq:sigII-tail} grows logarithmically with the number of levels. We therefore retain only the zero mode in $\sigma_{yx}^{\rm II}$.
+
+\corr{The SCBA widths satisfy $\alpha_0 = r$ for all three potentials. For pointlike disorder, $\vartheta_0\propto B$ and $\vartheta_1 = \vartheta_0/2$ give $\Gamma_0\propto\sqrt B$, and thus $\alpha_0 = 1/2=r$. For the Gaussian potential, $\vartheta_0\propto B/S$ with $S=1+2\,R^2\,e\,B$ gives $d\ln\vartheta_0/d\ln B=1/S$, and thus $\alpha_0 = 1/(2\,S)=r$. For the Yukawa potential, $\vartheta_0\propto\mathfrak g(\zeta)$ with $\zeta\propto1/B$ and $\mathfrak g'(\zeta)=\mathfrak g-1/\zeta$ give $\alpha_0 =(1/\mathfrak g-\zeta)/2$, which equals $r=\vartheta_1/\vartheta_0=(1-\zeta\,\mathfrak g)/(2\,\mathfrak g)$. With $\alpha_0 = r$, the sum of Eqs.~\eqref{eq:sigI-dirac} and \eqref{eq:sigII-dirac} is}
+\begin{align}
+\sigma_{yx}(\upmu)=\frac{e^2}{2\,\pi^2}
+\left\{ \arctan \! \left(\frac{\upmu}{\Gamma_0} \right)
++\frac{1-r}{2}\,\frac{\upmu\,\Gamma_0}{\upmu^2+\Gamma_0^2}\right\}.
+\label{eq:sigtot-dirac}
+\end{align}
+\corr{It is odd in $\upmu$, equals $(e^2/4\,\pi^2)\,(3-r)\,\upmu/\Gamma_0$ for $|\upmu|\ll\Gamma_0$, and equals $(e^2/4\,\pi)\,\{1-(1+r)\,\Gamma_0/(\pi\,\upmu)\}$ for $\Gamma_0\ll\upmu\ll\omega_B$. For equal constant linewidths of all levels, $\Gamma_1=\Gamma_0=\Gamma$ and $\alpha_0 =0$, and the total is $(e^2/2\,\pi^2)\{\arctan(\upmu/\Gamma)+\upmu\,\Gamma/(\upmu^2+\Gamma^2)\}$. This exceeds Eq.~\eqref{eq:sigtot-dirac} for every $\upmu>0$ and $r>-1$, as seen in Fig.~\ref{figdiracHall}.}
+
+\corr{We have compared these results with $\sigma_{yx}^{\rm I} + \sigma_{yx}^{\rm II}$ evaluated in the exact eigenbasis, with the widths $\Gamma_0$ and $\Gamma_1$ for the zero mode and for all other levels, respectively. We have considered the three kinds of potentials at $B=13.5$, $25$, and $33.8$ T. The ratio $\alpha_0  /r$ equals unity to rounding error in all cases, including the Yukawa potential. The zero-mode term of Eq.~\eqref{eq:sigII-dirac}, supplemented by the sum of Eq.~\eqref{eq:sigII-tail} over all levels of the numerical basis, reproduces the exact $\sigma_{yx}^{\rm II}$ to $0.03$ per cent. Eq.~\eqref{eq:sigI-dirac-ql} reproduces the exact $\sigma_{yx}^{\rm I}$ to $0.5$ per cent for $\upmu\leq2\,\Gamma_0$ and to $3.2$ per cent at $5\,\Gamma_0$, the remainder coming from pairs of higher levels. The closed form of Eq.~\eqref{eq:sigI-dirac} agrees with Eq.~\eqref{eq:sigI-dirac-ql} to about $1$ per cent at $\upmu=0.5\,\Gamma_0$, and the deviation grows with $\upmu$, as expected for relative corrections of the order of $\upmu^2/\omega_B^2$. Fig.~\ref{figdiracHall} therefore uses Eq.~\eqref{eq:sigI-dirac-ql} for $\sigma_{yx}^{\rm I}$ and Eq.~\eqref{eq:sigII-dirac} for $\sigma_{yx}^{\rm II}$.}
 
 %%%%%%%%%%%%%%%%%%%%%%%
 \bibliography{ref_nr_ll}

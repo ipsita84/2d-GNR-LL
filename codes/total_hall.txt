@@ -1,0 +1,9 @@
+pointlike, Delta=5 meV: single LLL, total*4pi: median 0.995, range [-1.078, 3.125]; degenerate pair (rho=2N), total*2pi: 0.937, 0.934, 0.932, 0.929, 0.927, 0.925
+pointlike, Delta=15 meV: single LLL, total*4pi: median 0.986, range [-0.660, 2.628]; degenerate pair (rho=2N), total*2pi: 0.940, 0.938, 0.936, 0.935, 0.933, 0.932
+pointlike, Delta=34 meV: single LLL, total*4pi: median 0.966, range [-0.116, 2.060]; degenerate pair (rho=2N), total*2pi: 0.946, 0.944, 0.941, 0.939, 0.937, 0.934
+gaussian, Delta=5 meV: single LLL, total*4pi: median 1.000, range [0.194, 1.843]; degenerate pair (rho=2N), total*2pi: 0.982, 0.981, 0.981, 0.980, 0.979, 0.979
+gaussian, Delta=15 meV: single LLL, total*4pi: median 1.000, range [0.376, 1.630]; degenerate pair (rho=2N), total*2pi: 0.985, 0.985, 0.985, 0.985, 0.985, 0.985
+gaussian, Delta=34 meV: single LLL, total*4pi: median 0.990, range [0.716, 1.291]; degenerate pair (rho=2N), total*2pi: 0.991, 0.991, 0.990, 0.990, 0.990, 0.990
+yukawa, Delta=5 meV: single LLL, total*4pi: median 1.000, range [-0.183, 2.236]; degenerate pair (rho=2N), total*2pi: 0.972, 0.971, 0.970, 0.969, 0.968, 0.968
+yukawa, Delta=15 meV: single LLL, total*4pi: median 1.000, range [0.083, 1.925]; degenerate pair (rho=2N), total*2pi: 0.977, 0.977, 0.977, 0.977, 0.977, 0.977
+yukawa, Delta=34 meV: single LLL, total*4pi: median 0.999, range [0.454, 1.560]; degenerate pair (rho=2N), total*2pi: 0.984, 0.984, 0.984, 0.984, 0.984, 0.983

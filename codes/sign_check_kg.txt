@@ -1,0 +1,4 @@
+1 2pi*(sigma(mu)-sigma(neutral)) = 1.0
+2 2pi*(sigma(mu)-sigma(neutral)) = 2.0
+3 2pi*(sigma(mu)-sigma(neutral)) = 3.0
+4 2pi*(sigma(mu)-sigma(neutral)) = 4.0

@@ -1,0 +1,54 @@
+B = 13.5 T  pointlike Gamma_0 = 13.170 meV  Gamma_1/Gamma_0 = 0.500  alpha = 0.500
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0473 II  0.0319 total  0.0792   exact I  0.0470 II  0.0336 total  0.0806
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1910 II  0.1678 total  0.3588   exact I  0.1907 II  0.1764 total  0.3670
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2387 II  0.3408 total  0.5796   exact I  0.2413 II  0.3579 total  0.5992
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1910 II  0.5775 total  0.7685   exact I  0.2032 II  0.6112 total  0.8144
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0918 II  0.8131 total  0.9049   exact I  0.1505 II  0.8865 total  1.0369
+B = 13.5 T  gaussian  Gamma_0 = 12.207 meV  Gamma_1/Gamma_0 = 0.430  alpha = 0.430
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0451 II  0.0364 total  0.0814   exact I  0.0449 II  0.0371 total  0.0820
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1820 II  0.1858 total  0.3678   exact I  0.1819 II  0.1894 total  0.3714
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2275 II  0.3633 total  0.5908   exact I  0.2298 II  0.3705 total  0.6003
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1820 II  0.5955 total  0.7775   exact I  0.1918 II  0.6096 total  0.8014
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0875 II  0.8217 total  0.9093   exact I  0.1303 II  0.8491 total  0.9795
+B = 13.5 T  yukawa    Gamma_0 = 17.412 meV  Gamma_1/Gamma_0 = 0.366  alpha = 0.366
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0431 II  0.0404 total  0.0834   exact I  0.0428 II  0.0412 total  0.0840
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1740 II  0.2019 total  0.3758   exact I  0.1741 II  0.2060 total  0.3801
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2175 II  0.3834 total  0.6008   exact I  0.2221 II  0.3914 total  0.6136
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1740 II  0.6115 total  0.7855   exact I  0.1935 II  0.6264 total  0.8199
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0836 II  0.8295 total  0.9131   exact I  0.2180 II  0.8091 total  1.0271
+B = 25.0 T  pointlike Gamma_0 = 17.923 meV  Gamma_1/Gamma_0 = 0.500  alpha = 0.500
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0473 II  0.0319 total  0.0792   exact I  0.0470 II  0.0336 total  0.0806
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1910 II  0.1678 total  0.3588   exact I  0.1907 II  0.1764 total  0.3670
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2387 II  0.3408 total  0.5796   exact I  0.2413 II  0.3579 total  0.5992
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1910 II  0.5775 total  0.7685   exact I  0.2032 II  0.6112 total  0.8144
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0918 II  0.8131 total  0.9049   exact I  0.1505 II  0.8865 total  1.0369
+B = 25.0 T  gaussian  Gamma_0 = 15.696 meV  Gamma_1/Gamma_0 = 0.383  alpha = 0.383
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0436 II  0.0393 total  0.0829   exact I  0.0435 II  0.0396 total  0.0831
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1761 II  0.1975 total  0.3737   exact I  0.1762 II  0.1990 total  0.3752
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2202 II  0.3779 total  0.5981   exact I  0.2222 II  0.3809 total  0.6031
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1761 II  0.6072 total  0.7833   exact I  0.1844 II  0.6129 total  0.7973
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0847 II  0.8274 total  0.9121   exact I  0.1190 II  0.8355 total  0.9545
+B = 25.0 T  yukawa    Gamma_0 = 21.549 meV  Gamma_1/Gamma_0 = 0.325  alpha = 0.325
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0418 II  0.0430 total  0.0847   exact I  0.0416 II  0.0433 total  0.0849
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1687 II  0.2123 total  0.3811   exact I  0.1690 II  0.2142 total  0.3832
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2109 II  0.3965 total  0.6074   exact I  0.2147 II  0.4001 total  0.6148
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1687 II  0.6220 total  0.7907   exact I  0.1838 II  0.6284 total  0.8122
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0811 II  0.8345 total  0.9156   exact I  0.1659 II  0.8212 total  0.9871
+B = 33.8 T  pointlike Gamma_0 = 20.840 meV  Gamma_1/Gamma_0 = 0.500  alpha = 0.500
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0473 II  0.0319 total  0.0792   exact I  0.0470 II  0.0336 total  0.0806
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1910 II  0.1678 total  0.3588   exact I  0.1907 II  0.1764 total  0.3670
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2387 II  0.3408 total  0.5796   exact I  0.2413 II  0.3579 total  0.5992
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1910 II  0.5775 total  0.7685   exact I  0.2032 II  0.6112 total  0.8144
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0918 II  0.8131 total  0.9049   exact I  0.1505 II  0.8865 total  1.0369
+B = 33.8 T  gaussian  Gamma_0 = 17.545 meV  Gamma_1/Gamma_0 = 0.354  alpha = 0.354
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0427 II  0.0411 total  0.0838   exact I  0.0426 II  0.0412 total  0.0838
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1724 II  0.2049 total  0.3774   exact I  0.1725 II  0.2055 total  0.3780
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2156 II  0.3872 total  0.6027   exact I  0.2174 II  0.3882 total  0.6057
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1724 II  0.6146 total  0.7870   exact I  0.1798 II  0.6165 total  0.7963
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0829 II  0.8309 total  0.9139   exact I  0.1125 II  0.8305 total  0.9430
+B = 33.8 T  yukawa    Gamma_0 = 23.697 meV  Gamma_1/Gamma_0 = 0.305  alpha = 0.305
+    mu/Gamma_0 =  0.1   4pi*sigma: analytic I  0.0411 II  0.0442 total  0.0854   exact I  0.0410 II  0.0445 total  0.0855
+    mu/Gamma_0 =  0.5   4pi*sigma: analytic I  0.1661 II  0.2175 total  0.3837   exact I  0.1664 II  0.2187 total  0.3851
+    mu/Gamma_0 =  1.0   4pi*sigma: analytic I  0.2077 II  0.4030 total  0.6106   exact I  0.2110 II  0.4051 total  0.6162
+    mu/Gamma_0 =  2.0   4pi*sigma: analytic I  0.1661 II  0.6272 total  0.7933   exact I  0.1791 II  0.6309 total  0.8101
+    mu/Gamma_0 =  5.0   4pi*sigma: analytic I  0.0799 II  0.8370 total  0.9169   exact I  0.1468 II  0.8259 total  0.9727
