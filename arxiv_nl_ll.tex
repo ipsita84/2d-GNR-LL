@@ -53,7 +53,9 @@
 
 %=======================================================================
 % To remove the colour, change the definition just before \begin{document} to \newcommand{\corr}[1]{#1}
-\newcommand{\corr}[1]{\textcolor{red}{#1}}
+%\newcommand{\corr}[1]{\textcolor{red}{#1}}
+\newcommand{\corr}[1]{#1}
+
 \begin{document}
 \title{Magnetoconductivity of two-dimensional Dirac cones and gapped nodal rings under impurity potentials in the ultraquantum limit}
 
@@ -649,10 +651,12 @@ This also holds for the doubly degenerate LLL, whose two linewidths follow from 
 %%%%%%%%%%%%%%%
 \begin{figure}[t!]
     \centering
- \includegraphics[width= 0.85 \linewidth]{fig-transi}
+ \includegraphics[width= 0.95 \linewidth]{fig-transi}
     \caption{GNR: schematics of the six spectral configurations discussed in the text, with energies in units of $\varepsilon_r$. At the lower end of the $\varepsilon_r$ range implied by Table~\ref{tab:params}, $\Delta/\varepsilon_r=0.15$ corresponds to a gap of about $19$ meV. The top row shows configurations~\ref{conf-a}, \ref{conf-b}, and \ref{conf-c}, and the bottom row configurations~\ref{conf-d}, \ref{conf-e}, and \ref{conf-f}, from left to right. The dark (light) bars are the levels $E_{n,+}$ ($E_{n,-}$), and the orange dots mark the LLL(s). The solid arrows connect the LLL(s) to the dominant levels of the electron branch, and the dashed arrows to the hole partners.
 \label{fig:gnr-staircase-cases}}
 \end{figure}
+
+
 
 The dominant contributions depend on the spectral configuration, as summarised in Fig.~\ref{fig:gnr-staircase-cases}. After the vv selection rule is applied, they are as follows:
 \begin{enumerate}
@@ -660,6 +664,7 @@ The dominant contributions depend on the spectral configuration, as summarised i
 \begin{align}
 \sigma_{\mu \nu}^{ql} \simeq \tilde \sigma_{\mu \nu}^{n_g; n_g-1, +} + \tilde \sigma_{\mu \nu}^{n_g; n_g+1, +} \,.
 \end{align}
+
 
 \item\label{conf-b} Degenerate LLL pair, $\rho = 2N$, in the small-gap limit: for $\rho=2N$, Eq.~\eqref{eq:gnr-spectrum} gives $(3\,E_g)^2-E_{n_1+2}^2=8\,\Delta^2$, and hence $2\,E_g\geq\min\{\Delta_+,\Delta_-\}$, with equality only for $\Delta\to0$. The hole partners $(n_1,-)$ and $(n_2,-)$ are thus never closer to the LLL than the outer neighbours, and they become equally close only for $\Delta\ll\varepsilon_c$. The pairs with equal indices are removed, and the hole partners then contribute alongside the pairs of configuration~\ref{conf-f}, through
 \begin{align}
@@ -670,15 +675,6 @@ The dominant contributions depend on the spectral configuration, as summarised i
 
 \item\label{conf-d} Non-degenerate LLL, $\rho\notin\mathbb Z^+$, with $2 \,E_g > \min\{ \Delta_+, \Delta_-\}$ and $\Delta_- > \Delta_+$: similarly, $\sigma_{\mu \nu}^{ql} \simeq \tilde \sigma_{\mu \nu}^{n_g; n_g+1, +}$.
 
-%%%%% fig xx %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{figure}[t!]
-\centering
-\subfigure[]{\includegraphics[width=\linewidth]{sxx-delta}}
-\subfigure[]{\includegraphics[width=\linewidth]{sxx-gauss}}
-\subfigure[]{\includegraphics[width=\linewidth]{sxx-yukawa}}
-\caption{GNR: $\sigma_{xx}^{ql}/e^2$ versus $\rho$ ($B$ is also marked along the top horizontal axis) with (a)~pointlike impurities for three values of $n_{\rm imp}$, (b)~Gaussian impurities for three values of $R$, and (c)~Yukawa impurities for three values of $\kappa$ (curves). The light-coloured vertical lines mark $\rho=2N$.\label{figsxx}}
-\end{figure}
-%%%%%%%%%%%%%%%%%%
 
 \item\label{conf-e} Symmetric neighbours, $\rho = 2N+1$ with $n_g\geq1$, and $2 \,E_g > \min\{ \Delta_+, \Delta_-\}$: the neighbours are degenerate ($\Delta_- = \Delta_+$), as in the Dirac case, and
 \begin{align}
@@ -694,6 +690,15 @@ The dominant contributions depend on the spectral configuration, as summarised i
 
 \end{enumerate}
 
+%%%%% fig xx %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[h!]
+\centering
+\subfigure[]{\includegraphics[width=0.9\linewidth]{sxx-delta}}
+\subfigure[]{\includegraphics[width= 0.9 \linewidth]{sxx-gauss}}
+\subfigure[]{\includegraphics[width= 0.9 \linewidth]{sxx-yukawa}}
+\caption{GNR: $\sigma_{xx}^{ql}/e^2$ versus $\rho$ ($B$ is also marked along the top horizontal axis) with (a)~pointlike impurities, (b)~Gaussian impurities, and (c)~Yukawa impurities. The columns correspond to $\Delta=5$, $15$, and $34$ meV, from left to right. The light-coloured vertical lines mark $\rho=2N$.\label{figsxx}}
+\end{figure}
+%%%%%%%%%%%%%%%%%%
 
 
 
@@ -708,24 +713,23 @@ We choose the parameters within the ranges reported for candidate materials and 
 \label{secsxx}
 
 
+Fig.~\ref{figsxx} shows $\sigma_{xx}^{ql}$ of Eq.~\eqref{eq:sigxx-ql} for the three impurity potentials. The conductivity oscillates with period $2$ in $\rho$, on top of an envelope that rises with $\rho$, i.e., as the field decreases. The structure is tied to the integer values of $\rho$. At an odd integer, the neighbours $n_g\pm1$ are degenerate [cf. configuration~\ref{conf-e}], the larger of the two detunings is at its smallest, and $\sigma_{xx}^{ql}$ passes through a smooth minimum. At an even integer, the LLL is a degenerate pair, and its role passes to the next lower index, so that $\sigma_{xx}^{ql}$ jumps upward as $\rho$ increases through that point. The maxima occur where a single neighbour approaches the LLL closely, just past each even integer. The rising envelope follows from the prefactor $(e\,B)^2\max(n_0,n)$ of Eq.~\eqref{eq:sigxx-ql}, combined with the spectral weight of the neighbour, $\mathcal A_{n,+}\simeq2\,\Gamma_{n,+}/\Delta_\pm^2$, and with $\Delta_\pm \propto\varepsilon_c$. Their combination grows as $\varepsilon_r /\varepsilon_c\propto\rho$. A larger gap lowers the conductivity and makes the oscillations shallower. The mixing angles $\theta_n$ then vary more slowly across the levels near the LLL, which changes the factor $\mathcal Q_{nn_0}^{s+}$ of Eq.~\eqref{eq:vx_matrix_element} and the overlaps $F_\pm$ that set the neighbour linewidths. For the largest gap, the minima at odd $\rho$ fade as the field decreases, and the structure is dominated by the discontinuities at even $\rho$. The most striking feature is the weak dependence of $\sigma_{xx}^{ql}$ on the disorder strength. In Fig.~\ref{figsxx}(a), a fivefold increase of $n_{\rm imp}$ changes the conductivity only slightly. This follows from the structure of the truncated SCBA. The LLL contributes $\mathcal A_{n_g,+}(\upmu) = 2/\Gamma_{n_g,+}$, while an off-resonant neighbour contributes $\mathcal A_{n,+}(\upmu)\simeq2\,\Gamma_{n,+}/\Delta_\pm^2$. Eq.~\eqref{eq:Gamma-master} gives $\Gamma_{n,+}\propto 1/\Gamma_{n_g,+}\propto\Gamma_{n_g,+}$, and the product $\mathcal A_{n_g,+}\,\mathcal A_{n,+}$ is independent of the overall disorder strength. The residual dependence comes from the term $\Gamma_{n,+}^2$ in the denominator of $\mathcal A_{n,+}$, which matters when $\Delta_\pm$ is small. Stronger disorder therefore lowers the conductivity mainly near the maxima, while the minima barely move.
 
 %%%%%% fig xy %%%%%%%%%%%%%%%%%
 \begin{figure}[t!]
 \centering
-\subfigure[]{\includegraphics[width=\linewidth]{sxy-delta}}
-\subfigure[]{\includegraphics[width=\linewidth]{sxy-gauss}}
-\subfigure[]{\includegraphics[width=\linewidth]{sxy-yukawa}}
+\subfigure[]{\includegraphics[width= 0.9\linewidth]{sxy-delta}}
+\subfigure[]{\includegraphics[width= 0.9 \linewidth]{sxy-gauss}}
+\subfigure[]{\includegraphics[width= 0.9 \linewidth]{sxy-yukawa}}
 \caption{GNR: $ \sigma_{yx}^{\rm I,ql}/e^2$ versus $\rho$, with (a)~pointlike, (b)~Gaussian, and (c)~Yukawa impurities, for the parameters of Fig.~\ref{figsxx}. The light-coloured vertical lines mark $\rho=2N$.\label{figsxy}}
 \end{figure}
 %%%%%%%%%%%%%%%%%%%%
 
-Fig.~\ref{figsxx} shows $\sigma_{xx}^{ql}$ of Eq.~\eqref{eq:sigxx-ql} for the three impurity potentials. The conductivity oscillates with period $2$ in $\rho$, on top of an envelope that rises with $\rho$, i.e., as the field decreases. The structure is tied to the integer values of $\rho$. At an odd integer, the neighbours $n_g\pm1$ are degenerate [cf. configuration~\ref{conf-e}], the larger of the two detunings is at its smallest, and $\sigma_{xx}^{ql}$ passes through a smooth minimum. At an even integer, the LLL is a degenerate pair, and its role passes to the next lower index, so that $\sigma_{xx}^{ql}$ jumps upward as $\rho$ increases through that point. The maxima occur where a single neighbour approaches the LLL closely, just past each even integer. The rising envelope follows from the prefactor $(e\,B)^2\max(n_0,n)$ of Eq.~\eqref{eq:sigxx-ql}, combined with the spectral weight of the neighbour, $\mathcal A_{n,+}\simeq2\,\Gamma_{n,+}/\Delta_\pm^2$, and with $\Delta_\pm \propto\varepsilon_c$. Their combination grows as $\varepsilon_r /\varepsilon_c\propto\rho$. A larger gap lowers the conductivity and makes the oscillations shallower. The mixing angles $\theta_n$ then vary more slowly across the levels near the LLL, which changes the factor $\mathcal Q_{nn_0}^{s+}$ of Eq.~\eqref{eq:vx_matrix_element} and the overlaps $F_\pm$ that set the neighbour linewidths. For the largest gap, the minima at odd $\rho$ fade as the field decreases, and the structure is dominated by the discontinuities at even $\rho$. The most striking feature is the weak dependence of $\sigma_{xx}^{ql}$ on the disorder strength. In Fig.~\ref{figsxx}(a), a fivefold increase of $n_{\rm imp}$ changes the conductivity only slightly. This follows from the structure of the truncated SCBA. The LLL contributes $\mathcal A_{n_g,+}(\upmu) = 2/\Gamma_{n_g,+}$, while an off-resonant neighbour contributes $\mathcal A_{n,+}(\upmu)\simeq2\,\Gamma_{n,+}/\Delta_\pm^2$. Eq.~\eqref{eq:Gamma-master} gives $\Gamma_{n,+}\propto 1/\Gamma_{n_g,+}\propto\Gamma_{n_g,+}$, and the product $\mathcal A_{n_g,+}\,\mathcal A_{n,+}$ is independent of the overall disorder strength. The residual dependence comes from the term $\Gamma_{n,+}^2$ in the denominator of $\mathcal A_{n,+}$, which matters when $\Delta_\pm$ is small. Stronger disorder therefore lowers the conductivity mainly near the maxima, while the minima barely move.
-
 %%%%%%%%%% fig total %%%%%%%%%%
 \begin{figure}[t!]
 \centering
-\includegraphics[width=\linewidth]{sxy-total-pointlike}
-\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$  versus $\rho$ for pointlike impurities with $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal}}
+\includegraphics[width=0.9 \linewidth]{sxy-total-pointlike}
+\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$  versus $\rho$ for pointlike impurities with $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The columns correspond to $\Delta=5$, $15$, and $34$ meV, from left to right. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal}}
 \end{figure}
 %%%%%%%%%%%%%%%%%% 
 
@@ -737,8 +741,8 @@ The same cancellation operates for the long-ranged potentials, and Figs.~\ref{fi
 %%%%%%%%%% fig total 2 %%%%%%%%%%
 \begin{figure}[h!]
 \centering
-\includegraphics[width=\linewidth]{sxy-total}
-\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$ versus $\rho$ for Gaussian impurities, with $R=2$ nm and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal2}}
+\includegraphics[width= 0.9 \linewidth]{sxy-total}
+\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$ versus $\rho$ for Gaussian impurities, with $R=2$ nm and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The columns correspond to $\Delta=5$, $15$, and $34$ meV, from left to right. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal2}}
 \end{figure}
 %%%%%%%%%%%%%%%%%%
 
@@ -748,10 +752,10 @@ Fig.~\ref{figsxy} shows $ \sigma_{yx}^{\rm I,ql}$ of Eq.~\eqref{eq:sigxy-ql-fina
 In contrast with $\sigma_{xx}^{ql}$, $ \sigma_{yx}^{\rm I,ql}$ depends strongly on the disorder. Away from the integers, $\mathcal A_{n_g,+}\,\mathcal B_{n,+}\simeq4/(\Gamma_{n_g,+}\,\Delta_\pm)$, and $ \sigma_{yx}^{\rm I,ql}$ scales as $1/\Gamma_{n_g,+}\propto n_{\rm imp}^{-1/2}$. Accordingly, the teeth in Fig.~\ref{figsxy}(a) shrink as $n_{\rm imp}$ increases. For the long-ranged potentials, a larger $R$ or a larger $\kappa$ reduces the kernel $K_{n_gn_g}$ and hence $\Gamma_{n_g,+}$, and the teeth grow taller with $R$ and $\kappa$ in Figs.~\ref{figsxy}(b) and \ref{figsxy}(c). The range of the potential thus affects the Hall response far more than the longitudinal one. A larger gap reduces the amplitude, as for $\sigma_{xx}^{ql}$. The envelope of the teeth, however, behaves differently. It rises as the field decreases for the smallest gap, flattens for the intermediate gap, and falls for the largest gap.
 
 %%%%%%%%%% fig total 2 %%%%%%%%%%
-\begin{figure}[h!]
+\begin{figure}[t!]
 \centering
-\includegraphics[width=\linewidth]{sxy-total-yukawa}
-\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$ versus $\rho$ for Yukawa impurities, with $\kappa=0.25$ nm$^{-1}$ and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal3}}
+\includegraphics[width=0.9\linewidth]{sxy-total-yukawa}
+\caption{GNR: $\sigma_{yx}^{\rm I}/e^2$, $\sigma_{yx}^{\rm II}/e^2$, and the total $\sigma_{yx}$ versus $\rho$ for Yukawa impurities, with $\kappa=0.25$ nm$^{-1}$ and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$. The markers at $\rho=2N$ are the degenerate-pair values. The columns correspond to $\Delta=5$, $15$, and $34$ meV, from left to right. The light-coloured vertical lines mark $\rho=2N$.\label{figtotal3}}
 \end{figure}
 %%%%%%%%%%%%%%%%%%
 
@@ -779,17 +783,13 @@ In contrast with $\sigma_{xx}^{ql}$, $ \sigma_{yx}^{\rm I,ql}$ depends strongly 
 
 
 
-
-
-
-
 \subsection{Comparison with the Dirac cone}
 \label{sec:dirac-contrast}
 
 %%%%% fig dirac %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{figure}[t!]
 \centering
-\includegraphics[width=\linewidth]{sxx-dirac}
+\includegraphics[width= 0.9 \linewidth]{sxx-dirac}
 \caption{Dirac cone with $v_F=0.65$ eV\,nm and $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$: $\sigma_{xx}^{ql}/e^2$ versus $B$ for Gaussian impurities with $V_0=3.26$ eV\,nm$^2$ and $R=1$, $2$, and $4$ nm (left), and for Yukawa impurities with $\epsilon=6.9$ and $\kappa=0.1$, $0.25$, and $0.5$ nm$^{-1}$ (right).\label{figdirac}}
 \end{figure}
 %%%%%%%%%%%%%%%%%%
@@ -797,16 +797,17 @@ In contrast with $\sigma_{xx}^{ql}$, $ \sigma_{yx}^{\rm I,ql}$ depends strongly 
 
 The Dirac cone (see Appendix~\ref{appdirac} for details) provides the counterpoint, because its LLL sits at $n=0$ for every value of the field, and the pair of neighbouring levels $(1,\pm)$ never changes. The two systems share the same truncation of the self-energy, and in both the vv selection rule restricts the contributing pairs to adjacent orbital indices. Both systems also share the weak dependence of $\sigma_{xx}^{ql}$ on the disorder strength. For pointlike disorder, the neighbour linewidth of the Dirac cone is half that of the LLL, and $\sigma_{xx}^{ql}$ of Eq.~\eqref{eqdiracxx} depends on $n_{\rm imp}$ only through a correction that vanishes in the weak-disorder limit. For pointlike disorder, this ratio is the universal spinor weight, because the zero mode occupies one spinor component, every other Dirac level splits its weight evenly between the two, and a scalar potential connects only matching components. The two components of a GNR spinor carry weights that vary continuously with $\rho$ and $\Delta$ through the mixing angle $\theta_n$, and the corresponding ratio, $F_\pm$, is not universal.
 
-%%%%% fig dirac Hall %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{figure}[t!]
-\centering
-\includegraphics[width=\linewidth]{sxy-dirac}
-\caption{\corr{Dirac cone at $B=25$ T with $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$ and $v_F=0.65$ eV\,nm. Top row: $\sigma_{yx}^{\rm I}$, $\sigma_{yx}^{\rm II}$, and $\sigma_{yx}$ versus $\upmu/\Gamma_0$ for pointlike impurities (left), Gaussian impurities with $R=2$ nm (middle), and Yukawa impurities with $\kappa=0.25$ nm$^{-1}$ (right). Bottom row: $\sigma_{yx}$ for the indicated values of $R$ and $\kappa$, together with the result for equal constant linewidths. The curves are drawn for $\upmu\leq0.4\,\omega_B$.}\label{figdiracHall}}
-\end{figure}
-%%%%%%%%%%%%%%%%%%
 
 
 The two systems differ in how the field and the disorder type enter. The Dirac resistivity is a smooth monotonic function of $B$, whose form is dictated by the disorder type [cf.~Eq.~\eqref{eq:rho-scaling}]. It is field-independent for pointlike disorder. For the Gaussian potential, it approaches a constant with a linear-in-$B$ correction when $R$ is short compared with $\ell_B$, and it grows linearly in $B$ when $R$ exceeds $\ell_B$. For the Yukawa potential, it grows logarithmically with $B$ at a fixed screening length, and it approaches a constant with a $1/B$ correction when the screening is determined through the random-phase approximation (RPA). Fig.~\ref{figdirac} shows $\sigma_{xx}^{ql}$ for the Gaussian and Yukawa potentials, with the impurity parameters of Fig.~\ref{figsxx}, while the field-independent pointlike case is not shown. The curves vary smoothly and monotonically with $B$, without the oscillations of the GNR. Unlike for the GNR, the Dirac conductivity depends strongly on $R$, which enters directly through $S=1+2\,R^2/\ell_B^2$. For the GNR, the field dependence is instead dominated by the oscillations tied to the integer values of $\rho$, which are fixed by the spectrum and are common to the three potentials, while the disorder type changes the magnitude only weakly. The Hall responses differ even more sharply. For the Dirac cone, $ \sigma_{yx}^{\rm I,ql}$ vanishes identically for all three potentials, because the two levels $(1,\pm)$ flanking the zero mode are particle--hole symmetric, and their contributions cancel. For the GNR, the neighbours of the LLL are generically asymmetric. The cancellation then occurs only at odd $\rho$, and the FS part alternates in sign, with an amplitude controlled by the disorder strength and range. In the total Hall conductivity, this alternation is removed by the Fermi-sea term [cf. Eq.~\eqref{eq:sigmaII-centre}], which leaves $e^2/4\,\pi$ at the centre of a non-degenerate LLL, against zero for the Dirac cone at $\upmu=0$. Since these features trace back to the migration of the LLL through the checkmark spectrum, they persist across all the parameters explored in Figs.~\ref{figsxx} and \ref{figsxy}.
+
+%%%%% fig dirac Hall %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[t!]
+\centering
+\includegraphics[width= 0.9 \linewidth]{sxy-dirac}
+\caption{\corr{Dirac cone at $B=25$ T with $n_{\rm imp}=5\times10^{-3}$ nm$^{-2}$ and $v_F=0.65$ eV\,nm. Top row: $\sigma_{yx}^{\rm I}$, $\sigma_{yx}^{\rm II}$, and $\sigma_{yx}$ versus $\upmu/\Gamma_0$ for pointlike impurities (left), Gaussian impurities with $R=2$ nm (middle), and Yukawa impurities with $\kappa=0.25$ nm$^{-1}$ (right). Bottom row: $\sigma_{yx}$ for the indicated values of $R$ and $\kappa$, together with the result for equal constant linewidths. The curves are drawn for $\upmu\leq0.4\,\omega_B$.}\label{figdiracHall}}
+\end{figure}
+%%%%%%%%%%%%%%%%%%
 
 \corr{Away from $\upmu=0$, but within the broadened zero mode, the Dirac cone has a non-vanishing Hall conductivity. We evaluate it in Appendix~\ref{appdiracHall} with the SCBA linewidth $\Gamma_0$ of the zero mode and $\Gamma_1$ of its neighbours, and show it in Fig.~\ref{figdiracHall}. The FS part $\sigma_{yx}^{\rm I}$ is odd in $\upmu$ and vanishes at $\upmu=0$. It is a smooth function with a single maximum at $\upmu\sim\Gamma_0$, which decays for larger $\upmu$. $\sigma_{yx}^{\rm II}$ rises monotonically from zero to $e^2/4\,\pi$ over a few $\Gamma_0$. In contrast with the GNR, the linewidths vary smoothly with the field. The total vanishes linearly at $\upmu=0$ and saturates at $e^2/4\,\pi$ for $\upmu\gg\Gamma_0$. The lower row of Fig.~\ref{figdiracHall} shows a scan of the range of the potentials, which affects the total only weakly. The dependence on the impurity model enters through the single ratio $\Gamma_1/\Gamma_0$ [cf.~Eq.~\eqref{eq:sigtot-dirac}]. A smaller ratio, as for a longer-ranged potential, enhances the total slightly at intermediate $\upmu$. For equal constant linewidths of all levels, the total lies above every curve of the scan. The field dependence of the linewidths therefore reduces the Hall response of the zero mode. The closed forms retain the zero mode and its two neighbours, and Appendix~\ref{appdiracHall} discusses the contribution of the higher levels.}
 

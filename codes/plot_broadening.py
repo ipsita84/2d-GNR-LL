@@ -69,6 +69,6 @@ for t in ax2.get_yticklabels():
 fs.labels(ax2, r'$\boldsymbol{\varepsilon}$', r'$\boldsymbol{E_1\,A_n(\varepsilon)}$')
 
 fig.tight_layout(w_pad=1.5)
-fig.savefig('broadening.png', bbox_inches='tight', dpi=400)
+fs.savefig_small(fig, 'broadening.png', bbox_inches='tight')
 plt.close(fig)
 print('A0(mu) =', A(0, 0.0), ' A1(mu) =', A(1, 0.0), ' A-1(mu) =', A(-1, 0.0))

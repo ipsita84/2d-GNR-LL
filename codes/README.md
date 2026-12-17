@@ -8,7 +8,8 @@ Units: hbar = c = k_B = 1, with the elementary charge e retained explicitly. The
 | `gnr_model.py` | GNR Landau levels, pseudospin overlaps, impurity kernels (pointlike, Gaussian, Yukawa), SCBA linewidths of the LLL set and of the connected levels, and the Kubo-Bastin conductivities sigma_xx, sigma_yx at mu = E_g, T = 0. |
 | `dirac_model.py` | Dirac cone at mu = 0: kernels theta_0, theta_1, linewidths, and sigma_xx in spectral and closed forms for the three impurity models. |
 | `compute_gnr.py` | Computes sigma_xx/e^2 and sigma_yx/e^2 versus rho for the parameter sets of the manuscript and writes `sigma_pointlike.csv`, `sigma_gaussian.csv`, `sigma_yukawa.csv`. Parameters and their literature sources are listed at the top. |
-| `figstyle.py` | Common plotting scheme (fonts, line widths, bold axis labels, inward ticks, colours) used by `plot_gnr.py`. |
+| `figstyle.py` | Common plotting scheme (fonts, line widths, bold axis labels, inward ticks, colours). |
+| `condstyle.py` | Layout and curve scheme shared by ALL conductivity figures (`sxx-*`, `sxy-*`, `sxy-total*`, `sxx-dirac`, `sxy-dirac`): every panel is exactly 4.4 x 3.8 in, placed in absolute inches (`Grid`), no panel titles, legends outside the frames below the x labels with text of the axis-label size, one bright colour per curve (thick light-blue solid curve underneath, dashed and dotted bright blue, orange and green curves on top), total Hall conductivity in bright blue. A figure with two columns is included at 0.66 of the line width (`\includegraphics[width=0.66\linewidth]{sxx-dirac}`), a figure with three columns at the full line width, so that all panels have the same size on the page. |
 | `plot_gnr.py` | Reads the CSV files and draws `sxx-delta.png`, `sxx-gauss.png`, `sxx-yukawa.png`, `sxy-delta.png`, `sxy-gauss.png`, `sxy-yukawa.png` (which show sigma_yx), and the LL spectrum `lls.png`. |
 | `plot_transi.py` | Draws the schematic `fig-transi.png` of the six spectral configurations of the GNR, after checking the spectral condition of each panel (energies in units of eps_r). |
 | `sigma_*.csv` | Columns: Delta_eV, param (n_imp in nm^-2, R in nm, or kappa in nm^-1), rho, eB_eV2, B_T, sigma_xx_over_e2, sigma_yx_over_e2. |
@@ -31,7 +32,7 @@ on a log axis, markers at eps = mu. Run: python3 plot_broadening.py
 
 plot_dirac.py: Dirac cone at mu = 0, sigma_xx/e^2 versus B for Gaussian (R = 1, 2, 4 nm) and Yukawa (kappa = 0.1, 0.25, 0.5 nm^-1)
 impurities with the GNR impurity parameters and v_F = 0.65 eV nm; checks the spectral sum against the closed forms.
-Writes sigma_dirac.csv and sxx-dirac.png (B decreasing to the right). Run: python3 plot_dirac.py
+Writes sigma_dirac.csv and sxx-dirac.png (two panels of the common size, spread over the full line width with each legend in one row, B decreasing to the right; include at \linewidth). Run: python3 plot_dirac.py
 
 ## Total Hall conductivity (total_hall.py, plot_total.py)
 `total_hall.py` adds the Fermi-sea term sigma^II of the Streda formula, evaluated with the SCBA linewidths at mu = E_g, to the Kubo-Bastin sigma^I of `gnr_model.sigma` for pointlike (n_imp = 5e-3 nm^-2), Gaussian (R = 2 nm) and Yukawa (kappa = 0.25 nm^-1) impurities, rho in [20, 30]. It writes `total_hall_<model>.csv` and `total_hall.txt`.
@@ -56,3 +57,6 @@ Writes sigma_dirac.csv and sxx-dirac.png (B decreasing to the right). Run: pytho
 ## Checks
 `sign_check_kg.py` evaluates the Kubo-Greenwood formula of the notes for the GNR and gives sigma_yx(mu) - sigma_yx(neutral) = +k e^2/(2 pi) in the k-th gap, which fixes the sign of sigma^II and of the total (`sign_check_kg.txt`).
 `checks_hall_total.py` compares the Kubo-Bastin sigma^I with the leading Streda term and checks the level-by-level cancellation at rho = 2N for the three impurity potentials (`checks_hall_total.txt`).
+
+## File size of the figures
+All PNG figures are written by `figstyle.savefig_small` (250 dpi, adaptive 256-colour palette, optimised compression), which keeps the whole set of figures at about 2.8 MB. The resolution is set by `figstyle.SAVE_DPI`.

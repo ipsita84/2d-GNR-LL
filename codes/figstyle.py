@@ -20,7 +20,21 @@ plt.rcParams.update({'font.family': 'DejaVu Sans', 'mathtext.fontset': 'cm', 'fo
                      'xtick.labelsize': FS_TICK, 'ytick.labelsize': FS_TICK, 'legend.fontsize': FS_LEG,
                      'xtick.direction': 'in', 'ytick.direction': 'in', 'xtick.major.size': 5, 'ytick.major.size': 5,
                      'axes.linewidth': 0.8, 'lines.linewidth': LW, 'figure.dpi': 200})
+SAVE_DPI = 250                                              # print resolution of all PNG figures (ample for the printed widths, keeps the files small)
 BOLD = [pe.withStroke(linewidth=0.8, foreground='k')]       # makes the mathtext axis labels bold
+
+
+def savefig_small(fig, path, dpi=None, **kw):
+    """Save a figure as a compact PNG: render at SAVE_DPI, reduce to an adaptive 256-colour palette (line art with
+    anti-aliasing loses nothing visible), optimised compression.  All figures of the codes folder are written with it."""
+    import io
+    from PIL import Image
+    buf = io.BytesIO()
+    fig.savefig(buf, format='png', dpi=dpi or SAVE_DPI, **kw)
+    buf.seek(0)
+    im = Image.open(buf).convert('RGB').quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    os.makedirs(os.path.dirname(str(path)) or '.', exist_ok=True)
+    im.save(str(path), format='PNG', optimize=True, dpi=(dpi or SAVE_DPI,) * 2)
 
 
 def new_fig(rows=1, cols=2, size=None, gap=GAP):
@@ -79,5 +93,5 @@ def save(fig, path, gap=GAP):
             assert lab.get_text() and lab.get_path_effects(), 'axis label not bold in %s' % path
     os.makedirs(os.path.dirname(path) or '.', exist_ok=True)
     fig.tight_layout(w_pad=gap)                               # pads the gap between the extents of neighbouring panels, legends included
-    fig.savefig(path, bbox_inches='tight', dpi=600)          # 600 dpi line art at the printed size (and above)
+    savefig_small(fig, path, bbox_inches='tight')
     plt.close(fig)

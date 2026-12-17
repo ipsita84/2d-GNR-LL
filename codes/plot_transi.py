@@ -92,7 +92,7 @@ def main():
     for ax in axs[:, 0]:
         bold_label(r"$E_{n,s}/\varepsilon_r$", ax.set_ylabel)
     fig.tight_layout(w_pad=0.8, h_pad=1.2)
-    fig.savefig(HERE / "fig-transi.png", bbox_inches="tight", dpi=400)
+    fs.savefig_small(fig, HERE / "fig-transi.png", bbox_inches="tight")
     plt.close(fig)
 
 
