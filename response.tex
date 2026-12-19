@@ -1,0 +1,233 @@
+\documentclass[aps,prb,onecolumn,nofootinbib,citeautoscript,10pt]{revtex4-2}
+
+
+\synctex=1
+
+
+\usepackage{amsmath,amssymb}
+\usepackage{comment}
+
+\usepackage[tight]{subfigure}
+
+\usepackage[dvipsnames]{xcolor}
+\usepackage[papersize={8.5in,11in}]{geometry}
+\usepackage[colorlinks=true]{hyperref}
+\hypersetup{
+    bookmarks=true,         % show bookmarks bar?
+    unicode=false,          % non-Latin characters
+    pdftoolbar=true,        % show Acrobat
+    pdfmenubar=true,        % show Acrobat
+    pdffitwindow=false,     % window fit to page when opened
+    pdfstartview={FitH},    % fits the width of the page to the window
+    pdfkeywords={keyword1} {key2} {key3}, % list of keywords
+    pdfnewwindow=true,      % links in new window
+    colorlinks=true,       % false: boxed links; true: colored links
+    linkcolor=magenta, %red,          % color of internal links (change box color with linkbordercolor)
+    citecolor=blue,        % color of links to bibliography
+    filecolor=magenta,      % color of file links
+    urlcolor=blue           % color of external links
+}
+
+\geometry{top=1.2 cm, left= 1.2 cm, right= 1.2 cm, bottom= 1.2 cm}
+
+
+
+%========================= new packages for deletion ==================================
+\usepackage[normalem]{ulem}
+\usepackage{xcolor}
+
+\newcommand{\cdel}[1]{\textcolor{red}{\sout{#1}}}
+\newcommand{\cadd}[1]{\textcolor{blue}{#1}}
+\newcommand{\eqn}[1]{\textcolor{red}{(#1)}}
+\DeclareMathOperator{\arctanh}{arctanh}
+
+
+
+%========================= PACKAGES ==================================
+\usepackage{dcolumn}
+\usepackage{color}
+\usepackage{amssymb,amsmath}
+\usepackage{tabularx,graphicx}
+\usepackage{epstopdf}
+\usepackage{latexsym}
+\usepackage{colortbl}
+\usepackage{psfrag}
+\usepackage{bbm,bm,array,physics}
+\usepackage{dsfont}
+\usepackage{float, mathrsfs, upgreek}
+
+\def \nn{\nonumber \\}
+\def\*#1{\boldsymbol{#1}} %\bold font
+\newcommand{\at}[2][]{#1|_{#2}}
+\DeclareRobustCommand{\bs}[1]{\bm{#1}}
+
+\newcommand{\figuretag}[1]{%
+  \addtocounter{figure}{-1}%
+  \renewcommand{\thefigure}{#1}%
+}
+
+%=======================================================================
+%========================= ARTICLE STARTS HERE =========================
+%=======================================================================
+\begin{document}
+
+\noindent Dear Editor,\\
+\\ \noindent We submit the revised version of our manuscript BW14749, ``Magnetoconductivity of two-dimensional Dirac cones and gapped nodal-rings under impurity potentials in the ultraquantum limit''. We have addressed all the comments of the two referees. The comments are reproduced below in blue, followed by our responses. Changes in the manuscript are marked in red.
+\\\\ \noindent Sincerely,
+
+\noindent Ipsita Mandal and Sanskar Sharma
+
+\vspace{0.5 cm}
+
+\section{Response to Referee 1}
+
+\subsection{Physical issues}
+
+\begin{enumerate}
+
+\item \textcolor{blue}{The conductivity is evaluated using a bare-bubble approximation, without including vertex corrections. The validity of this approximation should be discussed more carefully, particularly for the Gaussian and Yukawa impurity potentials, where scattering is momentum dependent. A clearer justification of this approximation, ideally supported by an estimate of their importance in the parameter regimes considered is necessary.}
+
+We have taken this comment as the starting point of a substantial extension. The revised manuscript treats the vertex corrections in two steps, and the comparison with the bare bubble is now a central result for both systems.
+
+First, Sec.~III.D introduces the diagrams (new Fig.~3), the Bethe--Salpeter equations for the dressed current vertices [Eq.~(38)], and the conductivity with the dressed vertices [Eq.~(39)]. After the disorder average, the ladder rung is an integral over $\boldsymbol q$ of $\mathcal U(\boldsymbol q)\,\mathcal U(-\boldsymbol q)\,\Phi_{nn'}(\boldsymbol q)\,\Phi^*_{n\pm1,n'\pm1}(\boldsymbol q)$ times pseudospin overlaps [Eq.~(40)], where $\Phi$ is the LL form factor. For pointlike impurities, the orthogonality of the form factors makes every rung vanish, and the bare bubble is exact within the SCBA for the GNR. We have confirmed numerically that all rungs between seven orbitals of both branches vanish. For the Gaussian potential, the rungs are not small. At $\rho=25.4$, the largest rung is $90$ per cent of the largest kernel $K_{nn'}$.
+
+Second, since the ladder series is only one class of corrections, we evaluate the conductivities exactly for explicit impurity configurations (Sec.~III.E). We diagonalise the Hamiltonian with random impurities on a torus with $N_\phi$ flux quanta, projected onto seven orbitals of both branches around $n_g$ for the GNR, and onto the zero mode and the levels $(n,\pm)$ with $n\le3$ for the Dirac cone. The longitudinal and the full Hall conductivities follow from the exact eigenstates, with a broadening $\eta$ that plays the role of a dephasing rate. The broadening must be Gaussian rather than Lorentzian. A Lorentzian assigns to the states of the neighbouring bands the weight $2\,\eta/D^2$ at the chemical potential, and since the velocity between such a state and an LLL state at $\upmu$ is proportional to their energy difference $D$, these pairs add an artificial contribution linear in $\eta$, of the same form as the neighbour tails of the bare bubble. We have verified this contribution against the exact intra-band conductivity to within $1$ per cent. This exact diagonalisation (ED) contains the self-energy beyond the SCBA and all the vertex corrections. We have checked its convergence in $N_\phi$ and in the size of the window, and its dependence on the line shape (new Appendix~F with the new Figs.~19 and 20).
+
+The results are in Sec.~V.E (GNR, new Fig.~9) and Sec.~VI.E (Dirac cone, new Fig.~11). For the GNR with $\Delta=15$ meV and $\rho$ between $20$ and $30$, we find the following.
+For the Gaussian and Yukawa potentials, the exact $\sigma_{xx}$ is about an order of magnitude smaller than the bare bubble, and it hardly depends on $\eta$. For short-ranged impurities, it lies within a factor of about two of the bare bubble. The reason is an exact decomposition of the velocity, $\boldsymbol v=i\,[\mathcal W,\boldsymbol R]+i\,[H,\boldsymbol r_{\rm c}]$, into the drift of the guiding centre $\boldsymbol R$ in the impurity potential and a kinetic part whose matrix elements are proportional to the energy difference of the two states. The dc conductivity is carried by the drift, which the bare bubble does not contain, whereas the bare bubble obtains $\sigma_{xx}$ from the Lorentzian tails of the neighbouring levels. Neither the exact result nor the bare bubble with the matrix self-energy (see point~2) has minima of $\sigma_{xx}$ at odd $\rho$. In the exact states, to first order in the impurity potential, the detunings and the pseudospin factors of the neighbouring levels cancel, and the velocity between two states of the LLL reduces to the guiding-centre drift in the projected potential. The steps of the bare bubble at $\rho=2N$ become peaks of $\sigma_{xx}$, up to $1.65$ times the baseline, and these peaks remain the transport signature of the GNR. The exact total Hall conductivity at the centre of the LLL stays at $e^2/4\,\pi$ for the long-ranged potentials, without the deviations of the bare bubble. For short-ranged impurities, it alternates with $\rho$ with the sign of the Fermi-surface part of the bare bubble and a larger amplitude. We trace this to the energy dependence of the Hall weight of the individual exact states, which enters through the detunings of the neighbouring levels and survives only when the projected potentials of neighbouring orbitals are uncorrelated, as for white noise. A sequence of Gaussian potentials with fixed $n_{\rm imp}\,V_0^2$ and $R$ decreasing from $2$ to $0.5$ nm confirms the continuous crossover between the two cases.
+For the Dirac cone at charge neutrality, the exact $\sigma_{xx}$, $0.16$--$0.51\,e^2/h$, lies between $0.55$ and $2.8$ times the bare bubble, and for the Gaussian potential it grows with the range, whereas the bare bubble falls. The range dependence of the magnetoresistance predicted by the bare bubble, in our calculation and in Ref.~\cite{dirac-qtm}, is therefore not borne out. The exact Hall conductivity rises towards $\pm\,e^2/4\,\pi$ faster than in the SCBA for $\upmu\lesssim\Gamma_0$.
+
+The SCBA contains only the second moment of the potential, and the ED uses impurities of random sign, which leave all the SCBA kernels unchanged. We have repeated the scans with impurities of equal sign. The longitudinal conductivities change by a median of at most $5$ per cent, and the structure at odd $\rho$ is unchanged. The Hall conductivity at the centre of the LLL of the GNR is lower, and that of the Dirac cone at charge neutrality no longer vanishes (Secs.~V.E and VI.C).
+
+The abstract, the introduction, and the summary now state these results, and the caption of the bare-bubble Fig.~12 for the Gaussian and Yukawa potentials refers to Sec.~V.E for the comparison. The codes and data of the ED are included with the resubmission.
+
+\item \textcolor{blue}{The calculation retains the effective LLL and its nearest neighboring levels. While this truncation may be justified for a conventional Dirac cone, the non-monotonic Landau-level spectrum of the GNR system makes its validity less obvious. In particular, depending on the magnetic field, other levels may also be relatively close in energy to the chemical potential. We ask the authors to provide a clearer justification for this truncation and, if possible, some numerical evidence that including additional Landau levels does not qualitatively change the main results.}
+
+We have performed two checks, reported in Secs.~V.D, VI.D, and V.E.
+
+In preparing these checks, we found that the previous version, like Ref.~\cite{dirac-qtm}, kept only the diagonal elements of the self-energy of the levels neighbouring the LLL, and argued that the off-diagonal elements are of second order. This was incorrect. After the impurity average, the self-energy is diagonal in the orbital index but, for each orbital, a $2\times2$ matrix in the branch index. Within the truncation, it is proportional to the projector onto the pseudospinor of the LLL [new Eqs.~(21) and (22) of Sec.~III.B]. Its off-diagonal elements are of the same size as the diagonal ones, and they describe the interference of the two levels of an orbital, which enters the spectral function at first order. We have therefore redone all the bare-bubble results with the full $2\times2$ self-energy (Secs.~III.B and IV.B and Appendix~C), and regenerated all the bare-bubble figures and the bare-bubble curves of Figs.~9 and 11. The ED results are unaffected. The main consequences are as follows. For the GNR, $\sigma_{xx}$ follows from the closed form of Eq.~(56). For weak broadening and white noise, it equals $(e^2/\pi^2)\,(n_g+1/2)$, the SCBA value at the centre of a broadened Landau level~\cite{ando-uemura}, and the bare bubble forms a staircase that steps up at $\rho=2N$, without the minima at odd $\rho$ of the previous version, which were an artefact of the diagonal treatment. The Fermi-surface part of the Hall conductivity keeps its sign structure, with the leading term of Eq.~(57). For the Dirac cone, $\sigma_{xx}=(e^2/\pi^2)\,\Gamma_1/\Gamma_0$ at charge neutrality, twice the diagonal result and independent of the disorder strength, and the total Hall conductivity becomes a universal function of $\upmu/\Gamma_0$ [Eq.~(C10)].
+
+We then solved the SCBA without truncation, with the full $2\times2$ self-energies of eleven orbitals around $n_g$ and all their levels as intermediate states, and summed the bare bubble over all the connected pairs (Sec.~V.D and the new Appendix~E with the new Figs.~17 and 18). The comparison shows that the accuracy of the truncation is governed by a single parameter, the ratio of the LLL linewidth to the detuning of the closest other level. When this ratio is small, the two versions agree closely for all three potentials. When another level comes within the linewidth, the untruncated SCBA raises $\sigma_{xx}$ substantially and reduces $\sigma^{\rm I}_{yx}$ strongly, without changing its sign. The increase comes from pairs of levels that are both close to the chemical potential and do not contain the LLL. This happens near $\rho=2N$, near odd $\rho$ for the smallest gap, and over most of the field range for strong pointlike disorder. In this regime, the SCBA itself is not controlled, and the difference marks its limit rather than a defect of the truncation. For the Dirac cone, the closest levels lie at $\pm\,\omega_B$, far outside the linewidth, and the untruncated SCBA leaves the conductivities practically unchanged (Sec.~VI.D and the new Table~II).
+
+Second, the ED described under point~1 contains all the levels of its window with no approximation of the self-energy, and enlarging the window from seven to nine orbitals of both branches changes its longitudinal and Hall conductivities by at most $4$ and $8$ per cent in individual realisations, and their averages over $12$ realisations by at most $1$ and $2$ per cent. We conclude that, when the linewidth is comparable to the level spacing, the limitation lies in the SCBA itself rather than in the truncation, and that the magnitudes are then reliable only to within a factor of about two. The ED is the benchmark in this regime. This is now stated in the manuscript.
+
+\item \textcolor{blue}{The manuscript calculates the disorder-broadened Fermi-surface contribution, $\sigma_{xy}^{I}$ to the Hall conductivity. The authors correctly point out in the concluding section and Appendix B that the full Hall response also contains the Fermi-sea contribution. This distinction is important, and we suggest making this distinction more explicit throughout the manuscript, particularly in the abstract and in the discussion of the main results, so that the reported Hall response is not confused with the full Hall conductivity.}
+
+The revised manuscript keeps the two parts apart throughout. The abstract now refers to the Fermi-surface (Kubo--Bastin) part wherever the oscillations and the sign changes are described, and states the total separately. Sec.~V.B is now titled ``Fermi-surface part of the Hall conductivity'', and the figures and equations of that section carry the superscript I. The Fermi-sea part $\sigma^{\rm II}_{yx}$ is now evaluated at the same broadening in the main text (Sec.~V.C and Appendix~B). At the centre of a non-degenerate LLL, it cancels the terms of $\sigma^{\rm I}_{yx}$ that grow as the inverse linewidth, and the total is $e^2/4\,\pi$, up to corrections of the order of the ratio of the linewidths to the level spacings. Fig.~7 shows $\sigma^{\rm I}_{yx}$, $\sigma^{\rm II}_{yx}$, and the total for pointlike impurities, and Figs.~14 and 15 in the appendices do so for the Gaussian and Yukawa potentials. The ED of Sec.~V.E confirms that the exact total Hall conductivity at the centre of the LLL is $e^2/4\,\pi$ for the Gaussian and Yukawa potentials. For the Dirac cone, the Fermi-sea part was not evaluated in the submitted version. The revised manuscript adds it, and gives the total Hall conductivity away from charge neutrality (Fig.~10 and Appendix~C.2).
+
+\item \textcolor{blue}{The results are obtained versus varying magnetic field over wide range, while the chemical potential is kept in the ultraquantum regime. A clearer discussion of the physical conditions required to maintain this situation is necessary. What range of carrier densities or experimental tuning would be required to keep the chemical potential locked to the LLL?}
+
+We have added this discussion at the beginning of Sec.~V. The LLL of the GNR lies above the gap. The charge-neutral system therefore has its chemical potential in the gap, and the LLL is populated by electron doping. The results are evaluated at the centre of the broadened LLL, where it is half-filled. The electron density measured from charge neutrality is then $\varrho_e=e\,B/4\,\pi$, i.e., $1.21\times10^{10}$ cm$^{-2}$ per Tesla, or $1.6$--$4.1\times10^{11}$ cm$^{-2}$ across the field window of 13.5--33.8 T of our figures. Following the curves at a fixed position of the chemical potential within the LLL thus requires a gate voltage that tracks the field and keeps the filling $\varpi_{n_g,+}=2\,\pi\,\varrho_e/(e\,B)$ of the LLL at $1/2$. At a fixed density, the chemical potential stays inside the broadened LLL, pinned by its density-of-states (DOS), for $0<\varpi_{n_g,+}<1$, i.e., for $B>\varrho_e/(2.42\times10^{10}\,{\rm cm^{-2}\,T^{-1}})$, but it moves across the LLL as $B$ varies, and our curves apply at the field where $\varpi_{n_g,+}=1/2$. In both cases, the temperature and the linewidths must be small compared with the spacings to the connected levels. The manuscript quotes the LLL linewidths, $7$--$19$ meV at $\rho=25$ for our parameters, against spacings of a few tens of meV except close to $\rho=2N$. For the Dirac cone at charge neutrality, no tuning is needed, because particle--hole symmetry pins the chemical potential to the centre of the zero mode at every field.
+
+\end{enumerate}
+
+\subsection{Presentation issues}
+
+\begin{enumerate}
+
+\item[(a)] \textcolor{blue}{There appears to be an inconsistency between the asymptotic behavior stated in Sec. V.C and those derived in Appendix C, Eq. (C11), for the Dirac-cone case and Gaussian disorder potential. In particular, for $R \gg l_B$, the main text reports $\rho_{xx} \propto B^{1/2}$, whereas Appendix C gives $\rho_{xx}\propto B$. We ask the authors to check this result and clarify the discrepancy.}
+
+The referee is right. Appendix~C of the previous version is correct, and for $R\gg\ell_B$ the resistivity grows linearly in $B$. The statement $\rho_{xx}\propto B^{1/2}$ in Sec.~V.C of the previous version was wrong. It is the dependence obtained in Ref.~\cite{dirac-qtm}, not ours. The $\sqrt{B}$ growth of that reference follows from its self-consistent treatment of the neighbouring levels, which gives the neighbour linewidth $\sqrt{\vartheta_1}$ instead of $\vartheta_1/\Gamma_0$. Sec.~VI.A now states that our resistivity grows linearly in $B$ and attributes the $\sqrt B$ dependence explicitly to Ref.~\cite{dirac-qtm}. The summary of the asymptotic field dependences, formerly Eq.~(C11), is now Eq.~(65) of Sec.~VI.A. It is unchanged, except that the resistivity for the Yukawa potential with the RPA screening is now field-independent (see the next point). Sec.~VI.E adds that the exact diagonalisation does not confirm the strong range dependence of the bare-bubble resistivity.
+
+\item[(b)] \textcolor{blue}{Although the title and introduction give comparable prominence to Dirac cones and GNR systems, the main new results and much of the discussion concern the GNR case. The Dirac-cone results largely serve as a comparison with GNR. We suggest making the scope of the manuscript clearer and considering whether the presentation could be organized to emphasize the GNR results, while retaining the Dirac case as a useful reference point.}
+
+We agree that the GNR was the main subject of the submitted version, in which the Dirac cone served mainly as a reference. Since then, we have extended the calculations for the Dirac cone. In particular, the submitted version did not contain the Fermi-sea contribution for the Dirac cone, and the revised manuscript now evaluates it at the same SCBA broadening as the Fermi-surface part. Together with the corrected longitudinal conductivity, this gives the total Hall conductivity of the Dirac cone within the broadened zero mode. With these new results, the Dirac cone is no longer only a reference point, and the revised manuscript treats the two systems on an equal footing. We have made this scope explicit.
+
+For the Dirac cone, we identify two errors in the SCBA treatment of Ref.~\cite{dirac-qtm}, which also keeps only the diagonal self-energy (point~2 above). That work solves the self-energy of the levels neighbouring the zero mode self-consistently, although these levels acquire their linewidths by scattering into the zero mode, and it counts each pair formed by the zero mode and a neighbour only once in the Kubo formula. Its Yukawa result also contains a sign error. Correcting these errors and keeping the matrix self-energy gives $\sigma_{xx}=(e^2/\pi^2)\,\vartheta_1/\vartheta_0$ at charge neutrality, independent of the disorder strength. This changes the clean-limit conductivity for pointlike disorder by a factor of $2\,\sqrt2$, and it changes the field dependence for a Gaussian potential. For $R\gg\ell_B$, the resistivity grows linearly in $B$, instead of as $\sqrt B$, and for $R\ll\ell_B$, the slope of the linear-in-$B$ correction is positive for every disorder strength. For the Yukawa potential with the RPA screening, the resistivity becomes field-independent. The new Fermi-sea calculation gives the total Hall conductivity of the Dirac cone away from charge neutrality (Sec.~VI.C and Appendix~C.2). Beyond these corrections, the exact diagonalisation of Sec.~VI.E shows that the SCBA bare bubble, on which Ref.~\cite{dirac-qtm} and our corrected formula both rest, misrepresents the dependence of the longitudinal conductivity at charge neutrality on the range of the potential. The comparison covers white-noise, Gaussian, and Yukawa disorder.
+
+The introduction now states the new results for each system, and the results are organised in two sections of equal standing. Sec.~V presents the GNR, and the new Sec.~VI presents the Dirac cone, which the previous version treated mainly in an appendix. Sec.~VI contains the linewidths, the longitudinal conductivity and its field dependence for the three potentials, the comparison with Ref.~\cite{dirac-qtm}, the Fermi-surface part and the total of the Hall conductivity, the truncation of the self-energy, and the exact diagonalisation. Its subsections follow those of Sec.~V one-to-one, with the same titles, and the comparison of the two systems now opens the summary (Sec.~VII). Appendix~C retains only the derivations.
+
+\item[(c)] \textcolor{blue}{The manuscript is rather long, and some of the technical details interrupt the flow of the physical discussion. We suggest moving some of the intermediate derivations and less essential algebra to the appendices or supplementary material. For example, the general discussion of the Kubo formalism and its spectral representation at the beginning of Sec. III, while at the end just the Kubo-Bastin form is used, looks unnecessary. This part may be shortened if the relevant expressions can be introduced more directly. This would help the reader focus on the physical ideas and the main findings.}
+
+We have shortened the beginning of Sec.~III, which now introduces the Kubo--Bastin form directly after stating the geometry. The Kubo and Kubo--Greenwood formulae are collected in Appendix~A, together with the derivation of the spectral form that we use.
+
+\item[(d)] \textcolor{blue}{Figures 3--8 contain many panels showing similar parameter variations for different impurity potentials and conductivity components. Although these plots provide a comprehensive numerical survey, several panels appear to show rather similar information. We suggest selecting a smaller number of representative plots for the main text and moving some of the additional parameter scans to the supplementary material. In addition, the Landau-level curves shown in the background of several figures sometimes make the conductivity features harder to distinguish. A less crowded presentation would improve readability.}
+
+The Landau-level curves have been removed from the conductivity figures, which now show only light vertical lines at $\rho=2N$. Following the suggestion of the referee, the results section now shows only the representative case of pointlike impurities for each quantity: $\sigma_{xx}$ (Fig.~5), the Fermi-surface part of $\sigma_{yx}$ (Fig.~6), and its Fermi-sea part and total (Fig.~7). The corresponding figures for the Gaussian and Yukawa potentials, which are qualitatively similar, have been moved to the appendices (Figs.~12--15). The main text still discusses their differences from the pointlike case. We have kept the appendices within the paper rather than a separate supplementary file, to keep all results in a single document. The three potentials now appear side by side in the main text only once, in Fig.~9. This figure compares the bare bubble with the exact diagonalisation for all three potentials in six panels, and it carries the main new result of the revision. We have not moved the appendix figures back. The positions of the minima, jumps, and sign changes of the bare bubble are fixed by the Landau-level spectrum and are the same for the three potentials. The pointlike case therefore shows the mechanism. Moreover, Fig.~9 shows that for the long-ranged potentials the minima at odd $\rho$ are absent in the exact result and the bare-bubble $\sigma_{xx}$ is about ten times too large. The full bare-bubble scans for these potentials therefore belong with the reference material of the appendices, and Sec.~V.E points to them. A new paragraph at the end of Sec.~V.E states why we keep the bare-bubble figures. They place all the special points of the non-monotonic Landau spectrum and the sign pattern of the Fermi-surface Hall term correctly, for all gaps and potentials over the full range of $\rho$, while the exact diagonalisation determines the transport signatures at these points.
+
+\item[(e)] \textcolor{blue}{A few quantities are introduced or used before being clearly defined. We suggest checking the order in which the relevant parameters and notation are introduced, so that readers can follow the discussion without having to look ahead or search through later sections.}
+
+We have checked the order of definitions. The geometry, the current operator, and the conductivity components are now defined at the beginning of Sec.~III, and $\mathcal U(\boldsymbol q)$ is defined where the impurity correlator is introduced. The spacings $\Delta_\pm$ are defined before they are used [Sec.~IV], and the LLL index $n_g$ and $\rho$ are defined in Sec.~II.
+
+\item[(f)] \textcolor{blue}{Several typos and unidentified cross-references to equations appear throughout the manuscript and should be corrected.}
+
+We have proofread the manuscript carefully and corrected the typographical errors and the unresolved cross-references to equations.
+
+\end{enumerate}
+
+\section{Response to Referee 2}
+
+\begin{enumerate}
+
+\item \textcolor{blue}{Is Yukawa impurity realistic? How does one generate it?}
+
+It is generated by charged impurities, such as ionised dopants, charged adsorbates, or charge traps in the substrate or the gate dielectric. Their Coulomb field is screened by the carriers of the 2D system and by nearby metallic gates. The Thomas--Fermi form of the screened Coulomb potential of a 2D electron system, $2\,\pi\,e^2/\{\epsilon\,(q+q_{\rm TF})\}$, has the same two limits as the Yukawa form, namely the bare Coulomb form at large $q$ and a constant at small $q$. We use the Yukawa form to allow a direct comparison with Ref.~\cite{dirac-qtm}. The screening length is treated as a phenomenological parameter, with the range of Table~I estimated from the carrier densities of Refs.~\cite{adam-graphene, dassarma-graphene}. We have added this explanation after Eq.~(35).
+
+\item \textcolor{blue}{It is not clear to me what is the geometry for the calculation of the conductivity. What is the definition of $j_\nu$ in the first term on the RHS of Eq. 13?}
+
+The geometry is now stated at the beginning of Sec.~III. We consider a rectangular sample of area $\mathcal V=L_x\,L_y$ in the $xy$-plane, with $\boldsymbol B$ along $\hat{\boldsymbol z}$. Periodic boundary conditions are imposed along $x$, which the Landau gauge allows, because it preserves the translational invariance along $x$. A uniform dc electric field along $\hat{\boldsymbol \nu}$ drives the current density along $\hat{\boldsymbol \mu}$, and we consider bulk transport only. The operator $j_\mu=-e\sum_i v_{\mu,i}$ is the $\mu$-component of the total current operator, with $\boldsymbol v=\nabla_{\boldsymbol k}H(\boldsymbol k)$. In the Kubo formula [now Eq.~(A1)], $j_\nu(-i\,\lambda)=e^{\lambda\,\mathcal H}\,j_\nu\,e^{-\lambda\,\mathcal H}$ is its $\nu$-component evolved in imaginary time. We have also added Fig.~2, reproduced below, which shows this geometry.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.45\linewidth]{setup}
+\figuretag{2}
+\caption{Geometry of the transport calculation. The 2D sample of size $L_x\times L_y$ lies in the $xy$-plane. The field $\boldsymbol B=B\,\hat{\boldsymbol z}$ is perpendicular to the plane, and the dc electric field $\boldsymbol E=E\,\hat{\boldsymbol x}$ drives the longitudinal current $j_x$, determined by $\sigma_{xx}$, and the Hall current $j_y$, determined by $\sigma_{yx}$.}
+\end{figure}
+
+\item \textcolor{blue}{Regarding Eq. 15, what happens if the energies are degenerate, $E_n=E_m$?}
+
+The ratio $(f_n-f_m)/(E_m-E_n)$ is then understood as its limit, $-\partial_E f$ at $E=E_n$, which is finite. Such pairs contribute to ${\rm Re}[\sigma_{xx}(\omega)]$ only at $\omega=0$, as a Drude-like weight. In the clean LL problem, the velocity connects only orbitals with $|\tilde n-n|=1$. The only degenerate pairs of this kind are the two members of the degenerate LLL at $\rho=2N$, for which the velocity matrix element vanishes ($\mathcal Q^{++}_{n_1n_2}=0$), and no such weight arises. In any case, the Kubo--Bastin form that we use contains no energy denominators, and the degeneracies of the clean spectrum require no special treatment. We have added this remark below Eq.~(A2).
+
+\item \textcolor{blue}{As far as I understand, in disordered system, the states between LL aren localized. Is this property taken into account in the calculation of the conductivity?}
+
+The SCBA does not describe Anderson localisation, but the exact diagonalisation that we have added in the revised manuscript does (Secs.~III.E, V.E, and VI.C). In a disordered LL, the states in the tails are localised and only those at the centre are extended. At $T=0$ in an infinite sample, $\sigma_{xx}$ therefore vanishes except at the LL centre, and $\sigma_{yx}$ is quantised on the plateaux. In the ED, the finite sample and a dephasing width $\eta$ cut off this critical regime, as the temperature does in experiment. With a Gaussian broadening, the median change of the exact $\sigma_{xx}$ of the GNR between $\eta=1$ and $0.5$ meV is $2$ to $6$ per cent, and this cutoff does not affect our results at these widths. For the Dirac cone, the exact Hall conductivity rises towards its plateaux much faster than in the SCBA, because the DOS of the zero mode is more sharply peaked than the Lorentzian of the SCBA. The total Hall conductivity of $e^2/4\,\pi$ at the centre of a non-degenerate LLL coincides with the value $\frac12\,e^2/h$ at the critical point of the plateau transition, and the ED confirms this value for the GNR with long-ranged disorder.
+
+\item \textcolor{blue}{In Eq. (22) u({\bf q}) is not defined. I guess it is the Fourier transform of the impurity potential u({\bf r}).}
+
+The referee's understanding is correct. The quantity is the Fourier transform of the isotropic impurity potential. It is now denoted by $\mathcal U(\boldsymbol q)$ and defined immediately below the impurity correlator [Eq.~(14)].
+
+\item \textcolor{blue}{In eq.(24) $\Sigma_n$ depends also on $k_x$ no?}
+
+The self-energy does not depend on $k_x$. The disorder average restores translational invariance, and the kernel $K_{nn'}$ of Eq.~(16) depends on $k_x$ only through the difference $k_x-k_x'$, which is integrated over. We show this explicitly. In the Landau gauge, $\langle\boldsymbol r|k_x,n\rangle=e^{i\,k_x x}\,\phi_n(y-\ell_B^2\,k_x)/\sqrt{L_x}$. Writing $V(\boldsymbol r)=\int\frac{d^2\boldsymbol q}{(2\,\pi)^2}\,\mathcal U(\boldsymbol q)\,e^{-i\,\boldsymbol q\cdot\boldsymbol r}$, the $x$-integral of each Fourier component in Eq.~(15) gives the Kronecker delta $\delta_{q_x,\,k_x-k_x'}$, and the $y$-integral gives the form factor
+\begin{align*}
+I^{n',n}(k_x',k_x;q_y)=\int dy\,e^{-i\,q_y\,y}\,\phi_{n'}(y-\ell_B^2\,k_x')\,\phi_n(y-\ell_B^2\,k_x)\,.
+\end{align*}
+Averaging with the correlator of Eq.~(14), we obtain
+\begin{align*}
+\mathcal{M}_{k_x, k_x'}^{n, n'}=\frac{n_{\rm imp}}{L_x}\int\frac{dq_y}{2\,\pi}\;\mathcal U(\boldsymbol q)\,\mathcal U(-\boldsymbol q)\,\bigl|I^{n',n}(k_x',k_x;q_y)\bigr|^2\,,\quad q_x=k_x-k_x'\,.
+\end{align*}
+The shift $y\to y+\ell_B^2\,k_x'$ gives
+\begin{align*}
+I^{n',n}(k_x',k_x;q_y)=e^{-i\,q_y\,\ell_B^2\,k_x'}\int dy\,e^{-i\,q_y\,y}\,\phi_{n'}(y)\,\phi_n\big(y-\ell_B^2\,q_x\big)\,.
+\end{align*}
+The phase drops out of $|I^{n',n}|^2$, which therefore depends on $k_x$ and $k_x'$ only through $q_x$. Changing the integration variable in Eq.~(16) from $k_x'$ to $q_x=k_x-k_x'$, we find
+\begin{align*}
+K_{nn'}=L_x\int\frac{dk_x'}{2\,\pi}\,\mathcal{M}_{k_x, k_x'}^{n, n'}
+=n_{\rm imp}\int\frac{d^2\boldsymbol q}{(2\,\pi)^2}\,\mathcal U(\boldsymbol q)\,\mathcal U(-\boldsymbol q)\,
+\bigg|\int dy\,e^{-i\,q_y\,y}\,\phi_{n'}(y)\,\phi_n\big(y-\ell_B^2\,q_x\big)\bigg|^2\,,
+\end{align*}
+in which $k_x$ no longer appears. For white noise, $\mathcal U=V_0$, Parseval's theorem reduces this to $$ K_{nn'}=n_{\rm imp}\,V_0^2\int\frac{dq_x}{2\,\pi}\int dy\,\phi_{n'}^2(y)\,\phi_n^2(y-\ell_B^2\,q_x)=n_{\rm imp}\,V_0^2/(2\,\pi\,\ell_B^2)$$ for every pair $(n,n')$, by the normalisation of the oscillator functions. For the two-band Hamiltonians, each spinor component contributes a form factor of the same structure, with coefficients that do not involve $k_x$, and the same argument applies. Since $K_{nn'}$ is independent of $k_x$, so are $\Sigma_n$ and $G_n$, which are functions of $E$ alone. This is the usual independence of the SCBA self-energy of the guiding centre. The manuscript states it below Eq.~(16).
+
+\item \textcolor{blue}{Three rows above Eq.(25), change if the LLL by of the `LLL}
+
+This typographical error has been corrected in the revised manuscript.
+
+\item \textcolor{blue}{What is the reason for the + - symmetry in Fig. 1?}
+
+It is a chiral symmetry. The matrix $\sigma_y$ anticommutes with $H_{\rm GNR}(\boldsymbol k)$, which contains only $\sigma_x$ and $\sigma_z$. Since $\sigma_y$ acts on the pseudospin alone, it also anticommutes with $a_n\,\sigma_x+\Delta\,\sigma_z$ in each $n$-sector. It therefore maps $|k_x,n,+\rangle$ onto $|k_x,n,-\rangle$, and $E_{n,-}=-E_{n,+}$. We have added this explanation in Sec.~II.B.
+
+\item \textcolor{blue}{Usually, the passage between local states outside LL to the LL is marked by critical exponent. Is it relevant to the present case?}
+
+This is the critical behaviour of the plateau transition. The localisation length diverges at the LL centre as a power of the distance in energy, with the exponent $2.6$, and the width of the $\sigma_{xx}$ peak shrinks as a power of the temperature, whose exponent is set by that of the localisation length and by that of the inelastic scattering rate. These properties lie beyond the mean-field SCBA, and they become relevant at temperatures low enough for the phase-coherence length to exceed the localisation length near the centre. The exact diagonalisation of the revised manuscript works at a finite dephasing rate and sample size, which cut off the critical regime (see our response to point~4). A finite-size scaling analysis of the critical regime is beyond the scope of this work. We have added this statement, with references, to Sec.~V.E.
+
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{List of changes}
+
+Secs.~III.B and IV.B now treat the self-energy of each orbital as a $2\times2$ matrix in the branch index, and all the bare-bubble results, figures, and closed forms of Secs.~IV--VI and Appendix~C have been recomputed accordingly. The abstract now distinguishes the Fermi-surface part of the Hall conductivity from the total and states the results of the exact diagonalisation and of the untruncated SCBA. The introduction states the new results for each of the two systems, including where the bare bubble fails. The results for the Dirac cone, previously in Sec.~V.D and Appendix~C, now form the new Sec.~VI, and Appendix~C retains only the derivations. Sec.~II.B explains the chiral symmetry behind $E_{n,-}=-E_{n,+}$. Sec.~III defines the geometry and the current operator, with the new Fig.~2, and the general Kubo formalism has been moved to Appendix~A, which also treats degenerate states. The statement on vertex corrections in Sec.~III.A has been replaced, and Sec.~III.C explains the physical origin of the Yukawa potential. The new Sec.~III.D introduces the diagrams (new Fig.~3), the Bethe--Salpeter equations, and the ladder rung, and the new Sec.~III.E describes the exact diagonalisation with explicit impurities. Sec.~V opens with a paragraph on the carrier density, the gate tuning, and the temperature required for the ultraquantum regime. Sec.~V.B has been retitled, and the statements on the range dependence in Secs.~V.A, V.B, and VII have been qualified. The new Sec.~V.D reports the untruncated SCBA, and the new Sec.~V.E compares the exact diagonalisation with the bare bubble for the GNR (new Fig.~9), including the drift mechanism, the structure at odd $\rho$, the peaks at $\rho=2N$, the total Hall conductivity and its dependence on the range of the potential, localisation, and impurities of equal sign. The new Sec.~VI.E does the same for the Dirac cone (new Fig.~11), and the new Sec.~VI.D reports the untruncated SCBA for the Dirac cone. The new Appendix~E (new Figs.~17 and 18 and Table~II) gives the details of the untruncated SCBA for both systems, and the new Appendix~F (new Figs.~19--21) collects the convergence, line-shape, and mechanism tests of the exact diagonalisation. The new Appendix~D shows that the Hall conductivity of the exact diagonalisation at the centre of the LLL depends on the definition of that centre within about $0.15$ of $\rho=2N$ (new Fig.~16). The summary (Sec.~VII) has been rewritten accordingly. The figures of $\sigma_{xx}$, $\sigma^{\rm I}_{yx}$, and the total Hall conductivity for the Gaussian and Yukawa potentials have been moved from Sec.~V to the appendices, and the results section retains the pointlike case. Sec.~IV has been retitled to reflect that it also gives the conductivity of the GNR. The statement $\rho_{xx}\propto B^{1/2}$ for the Dirac cone has been corrected, the language has been tightened throughout, and typos and cross-references have been fixed.
+
+
+\bibliography{ref_nr_ll}
+
+\end{document}

@@ -1,9 +1,0 @@
-[Bastin Sign Check] rho=25.40, eB=1574.8031 eV^2 (26.62 T), n_g=12
-  pointlike : KB=-3.219868e+02 | Streda_1/G=-3.219868e+02 | sign_match=True | rel_diff=2.19e-10
-  gaussian  : KB=-8.520175e+02 | Streda_1/G=-8.520175e+02 | sign_match=True | rel_diff=2.02e-10
-  yukawa    : KB=-5.685722e+02 | Streda_1/G=-5.685722e+02 | sign_match=True | rel_diff=2.06e-10
-
-[rho = 2*12 Check] Q_{n2,n1}^{++} = -2.22e-16, E_n1 - E_n2 = 1.73e-16 eV
-  pointlike : sum KB=+4.885150e+01, sum Streda_1/G=+4.885150e+01, rel_diff=6.9e-09, total/target=1.0002893605
-  gaussian  : sum KB=+1.634509e+02, sum Streda_1/G=+1.634509e+02, rel_diff=5.6e-09, total/target=1.0007888236
-  yukawa    : sum KB=+1.080400e+02, sum Streda_1/G=+1.080400e+02, rel_diff=5.6e-09, total/target=1.0005255052
